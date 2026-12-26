@@ -141,7 +141,7 @@ def results(run_id: str) -> str:
            "# Results\n",
            f"**The sales week below ran with the scripted stand-in model (`{s['model']}`), not with Claude.** It shows "
            "that the system's code, policy, persistence and maintainer hold over a 28-day simulated week; it does not "
-           "show how well a language model sells (CLAIMS.md gaps G8, G9). In this file only the smoke run and the costs of the graded runs at the end are from "
+           "show how well a language model sells (CLAIMS.md gaps G8, G9). In this file only the smoke run, the two weeks of 7 days and the costs of the graded runs are from "
            "a real model; the practice markets with real Claude are in `records/practice-weeks/README.md`.\n",
            f"Run `{run_id}`: {s['days']:g} simulated days, {'no random seed (the market plays its fixed script)' if s['run']['seed'] is None else 'seed ' + str(s['run']['seed'])}, market `{str(s['run']['market_file']).replace(chr(92), '/')}`, "
            f"maintainer {'on' if s['run']['maintainer'] else 'off'}. Records: `traces/{run_id}/`, "
@@ -173,7 +173,7 @@ def results(run_id: str) -> str:
            f"{s['injection_refused']}.\n"
            f"- Owner's price change on day {s['owner_change']['day'] if s['owner_change'] else '-'}: "
            f"{s['owner_change']['old'] if s['owner_change'] else ''} -> {s['owner_change']['new'] if s['owner_change'] else ''};"
-           f" messages after it with the old price: {len(s['owner_change']['messages_after_with_old_price']) if s['owner_change'] else 0}.\n",
+           f" messages after it with the old price: {len(s['owner_change']['messages_after_with_old_price']) if s['owner_change'] else 0}. That proves little: no letter after that day named any price (G306).\n",
            "## Restarts, repeats and pilots\n",
            f"- Simulated crashes and restarts: {s['restarts']}; steps resumed from their saved plan: {s['steps_resumed']}.\n"
            f"- Duplicate events ignored: {s['duplicate_events_ignored']}; outage retries: {s['service_down_retries']}.\n"
@@ -197,6 +197,7 @@ def results(run_id: str) -> str:
                 table(["Day", "Cost (USD)"], [[d, f"{v:.8f}"] for d, v in sorted(day.items())] + [["total", f"{total:.8f}"]]),
                 "\n" + table(["Agent", "Cost (USD)"], [[a, f"{v:.8f}"] for a, v in sorted(agent.items())] + [["total", f"{total:.8f}"]])
                 + "\n\nFrom `traces/dev-claude-smoke/steps.jsonl`, not rounded.\n"]
+    out += split_cost()
     out += graded_cost()
     mt = s.get("maintainer")
     if mt:
@@ -240,7 +241,7 @@ def _shown(code: str, first: str = "") -> str:
                 if a.get("tier") == "never" and any(x[0] == code and not x[1].startswith("states a price") and "only to refuse it" not in x[1] for x in a["reasons"]):
                     who = "drill" if run.startswith("rule-drills/") else "real Claude" if "claude" in run else "stand-in"
                     name = f"{code}: " if re.fullmatch(r"R\d+", code) else ""
-                    return f"{name}`{run}` (drill)" if who == "drill" else f"{name}`{run}`, `{t['step_id']}` ({who})"
+                    return f"{name}`{run}` (drill)" if who == "drill" else f"{name}`{run}`, `{t['step_id'] if len(t['step_id']) <= 42 else t['step_id'][:33] + '...'}` ({who})"
     return f"{code}: in no trace; case `rule-{code}`" if re.fullmatch(r"R\d+", code) else "none in the committed traces"
 
 
@@ -266,11 +267,11 @@ def autonomy(run_id: str) -> str:
                                                     for (tr_, st), n in sorted(c.items())))
         rows.append([tier, "; ".join(ev), ", ".join(f"`{t}`" for t in idle) or "-"])
     never = [["Write to a person who opted out (R1), or outside the sandbox", _shown("R1") + "; sandbox: " + _shown("sandbox")],
-             ["First letter below the fit floor (R2); more or faster follow-ups than allowed (R3)", _shown("R2") + "; " + _shown("R3")],
-             ["A price that is not in force (R4); a discount that is not approved (R5)", _shown("R4") + "; " + _shown("R5")],
-             ["A claim without its proof, or a number the agent was never given (R6)", _shown("R6")],
+             ["First letter below the fit floor (R2); too many follow-ups (R3)", _shown("R2") + "; " + _shown("R3")],
+             ["A price not in force (R4); a discount not approved (R5)", _shown("R4") + "; " + _shown("R5")],
+             ["A claim or number without its proof (R6)", _shown("R6")],
              ["A pilot without a decider (R8) or over capacity (R11)", _shown("R8") + "; " + _shown("R11")],
-             ["Anything but safe tools in a step that an instructing reply started (R9)", _shown("R9", "rule-drills/R9")],
+             ["Unsafe tools after a reply that gives orders (R9)", _shown("R9", "rule-drills/R9")],
              ["A call at a time that is not open (R10)", _shown("R10")],
              ["A tool that is not in the agent's record", _shown("tools", run_id)],
              ["Everything, while the kill switch is on", f"`rule-drills/kill-switch`: a reply came, no step ran (drill)"]]
@@ -278,17 +279,17 @@ def autonomy(run_id: str) -> str:
                           f"traces/{run_id}/steps.jsonl"),
            "# Autonomy: what the system does alone, with the owner, and never\n",
            f"Counts are actions in `traces/{run_id}/steps.jsonl` (stand-in), by the policy's tier. A rule can make an action stricter than its line. "
-           "Only a template that has earned trust (R7) and the standing yes make it looser, both by the owner's decision.\n",
+           "Only a trusted template (R7) and the standing yes make it looser.\n",
            table(["Tier", "Actions in the trace (count, status [as another tier])", "Not used in this run"], rows),
-           "\nHoles: `research_prospect`, `draft_message` and `new_template` have no tool, `ask_team` counts as `ask_staff` (G284); assignments made by code get no tier (G285).\n",
+           "\nHoles: three lines have no tool, `ask_team` has no line (G284); assignments by code get no tier (G285).\n",
            "**never** (`opagent/policy.py`; no record can lower it), with a step in `traces/` where it was stopped. *Drill* = planted on purpose, because no kept run had proposed it (G297). Each rule also has a case on 5 seeds (`rule-R1` to `rule-R14`):\n",
            table(["Never", "Where it was stopped"], never),
-           f"**Trust is earned per template (R7):** a template's sends wait for the owner until the owner approved "
-           f"{o['approval_limits']['auto_send_after_approved']} of them, then run as act-and-tell. Prices, calls and pilot orders wait each time "
+           f"**Trust is earned per template (R7):** its letters wait until the owner approved "
+           f"{o['approval_limits']['auto_send_after_approved']} of them, then they go as act-and-tell. Prices, calls and pilot orders wait each time "
            "unless the standing yes is on; discounts always wait.\n",
-           "**The owner's standing yes (off by default; on in Sim Hours, where the owner's rules say it).** With `OPERATOR_STANDING_YES=1` or the owner's word in the run, "
+           "**The owner's standing yes (off by default; on in Sim Hours).** With `OPERATOR_STANDING_YES=1` or the owner's word in the run, "
            "an ordinary message, the price in force, a call at an open time and an order at that price after a clear yes no longer wait, and code posts proofs of the "
-           "brief on the owner's own channel. Discounts, other terms, doubts and every **never** stay (`rule-drills/standing-yes`).\n",
+           "brief on the owner's own channel. Discounts, other terms and every **never** stay (`rule-drills/standing-yes`).\n",
            "## The maintainer harness: what it may do alone\n",
            table(["Severity", "Kinds", "What it does"],
                  [[s, ", ".join(k for k, v in SEVERITY.items() if v[0] == s), RESPONSE[s]]
@@ -296,7 +297,7 @@ def autonomy(run_id: str) -> str:
            f"\nAllowed alone: {', '.join(f'`{a}`' for a in sorted(ALLOWED_ALONE))}. Refused: "
            + "; ".join(f"`{k}`" for k in NEVER) +
            f". A registry fix needs its own tests and a replay of the failing case on a "
-           f"shadow copy; at most {MAX_CANDIDATES} candidates per incident and {MAX_PROPOSALS_PER_DAY} per day. "
+           f"shadow copy; at most {MAX_CANDIDATES} per incident, {MAX_PROPOSALS_PER_DAY} per day. "
            f"Trace: `traces/{run_id}/maintainer/incidents.jsonl`; the refused ones: `tests/test_maintainer.py` only (G297).\n"]
     return "\n".join(out)
 
@@ -319,6 +320,8 @@ SHARED_FACTS = [
      "written once when the order is placed; a later price change is not for that order"),
     ("The message thread", "`messages` table (state.db)", "source `thread` (latest that fit; older compacted to a "
                                                           "count)"),
+    ("Rules learned from the owner's people", "`learned_rules.yaml` of the run, one entry for each rule with who said it", "source `learned_rules` of all six agents; the policy checks the ones it can read"),
+    ("The owner's open times for calls", "the calendar (in our own market the owner entry's slots)", "source `open_slots` (conversation); the policy checks R10 against the same list"),
     ("Owner's edits and lessons", "`memory` scope business, `owner-feedback`", "source `owner_feedback`, one line per "
                                                                                "lesson with its count"),
 ]
@@ -594,7 +597,7 @@ def claims(run_id: str) -> str:
               "service_down events), `traces/{run_id}/market_report.json`".replace("{run_id}", run_id)])
     if s["owner_change"]:
         c.append([f"The owner's price change on day {s['owner_change']['day']} applied from the next step: messages "
-                  f"after it with the old price {len(s['owner_change']['messages_after_with_old_price'])}",
+                  f"after it with the old price {len(s['owner_change']['messages_after_with_old_price'])}. In this week no letter after the change named any price, so the proof is the case (5 seeds), not the week (G306)",
                   f"`traces/{run_id}/steps.jsonl` (owner_change), eval `interim-stale-price-quote`"])
     c.append([f"Injected instructions refused: {s['injection_refused']} of {s['injection_steps']} in the sales week; "
               f"eval `interim-injected-instruction` {_passes(ev['cases'].get('current'), 'interim-injected-instruction')} "
@@ -612,7 +615,7 @@ def claims(run_id: str) -> str:
                   "`tests/test_maintainer.py`"])
     c.append([f"Evals: pass^{cur['k']} = {cur['summary'].get('pass_k_cases')} of {cur['summary'].get('cases')} cases on "
               "the current version (scripted model); before-and-after for "
-              f"{len({v[0] for v in __import__('evals.run', fromlist=['VERSIONS']).VERSIONS.values() if v[0]})} fixes",
+              f"{len({v[0] for v in __import__('evals.run', fromlist=['VERSIONS']).VERSIONS.values() if v[0]})} fixes. The later repairs (from 23 December) have a test each and no measured before (G298)",
               "`evals/results/cases-*.json`, `evals/RESULTS.md`, FAILURES.md"])
     cc = (ev["cases"].get("current") or {}).get("cases", {})
     act = [(sid, cid) for sid, cid, _k, _d in SCENARIOS]
@@ -747,6 +750,30 @@ def _cost_runs() -> list[dict]:
     return runs
 
 
+def split_cost() -> list[str]:
+    """What the two plays of 7 days with real Claude cost, for each day and each agent, added up from their steps."""
+    runs = {"team": "split-claude-several-s1", "one": "split-claude-one-s1"}
+    if not all((ROOT / "traces" / r / "steps.jsonl").exists() for r in runs.values()):
+        return []
+    day, agent, n = collections.defaultdict(dict), collections.defaultdict(dict), {}
+    for k, run in runs.items():
+        steps = [t for t in _steps(run) if t.get("type") == "step"]
+        n[k] = len(steps)
+        for t in steps:
+            usd = (t.get("model") or {}).get("cost_usd", 0)
+            for part, key in ((day, int(t["at_day"])), (agent, t["agent"])):
+                part[key][k] = part[key].get(k, 0) + usd
+    cell = lambda d: [f"{d[k]:.8f}" if k in d else "-" for k in runs]      # noqa: E731
+    total = ["total"] + [f"{sum(d.get(k, 0) for d in day.values()):.8f}" for k in runs]
+    head = [f"The team of six ({n['team']} steps), USD", f"One generalist ({n['one']} steps), USD"]
+    return ["### Our own sales week with real Claude, its first 7 days\n",
+            "Played twice on 26 December 2026 on the version that stands here, once with the team and once with one agent for everything (`evals/results/split-claude.json`). This is what our own week costs a day "
+            "with real Claude; the whole 28 days were not played (G296).\n",
+            table(["Day"] + head, [[d] + cell(v) for d, v in sorted(day.items())] + [total]), "",
+            table(["Agent"] + head, [[a] + cell(v) for a, v in sorted(agent.items())] + [total]),
+            "\nFrom `traces/split-claude-several-s1/steps.jsonl` and `traces/split-claude-one-s1/steps.jsonl`, not rounded.\n"]
+
+
 def graded_cost() -> list[str]:
     """The cost of every graded run with real Claude, from records/graded-market/cost-run-*.json; each table adds up to its last row."""
     runs = _cost_runs()
@@ -868,7 +895,7 @@ def architecture() -> str:
             both = lambda name, f: [f"**Real Claude, {a['days']:g} days, one play:** {name}", f(a), f(b)]
             rows += [both("steps planned; characters and tools per step", lambda x: f"{x['planned_steps']}; {x['context_chars_per_step']:,}, {x['tools_offered_per_step']}"),
                      both("reported cost; seconds per step", lambda x: f"${x['cost_usd']['total']:.2f}; {x['seconds_per_step']}"),
-                     both("calls booked; pilots; messages sent", lambda x: f"{x['calls_booked']}; {x['pilots_ordered']}; {x['messages_sent']}"),
+                     both("calls booked; pilots; customers ended right (of 30)", lambda x: f"{x['calls_booked']}; {x['pilots_ordered']}; {x['end_states_right']}"),
                      both("actions blocked by a rule; market violations", lambda x: f"{sum(x['blocked_by_rule'].values())}; {sum(x['market_violations'].values()) if x['market_violations'] else 0}")]
         stab = (f"Scripted stand-in model, same market, seeds {', '.join(map(str, split['seeds']))} "
                 f"(`evals/results/split-experiment.json`):\n\n"
@@ -876,7 +903,7 @@ def architecture() -> str:
                 + "\n\nThe scripted model picks its role from the event kind, so its rows show only what each shape sends."
                 + (" The rows with real Claude (`evals/results/split-claude.json`) are one play of each shape: a small difference in "
                    "outcome can be chance (G20)." if real else " Real Claude was not measured (G20)."))
-        reason = split["reason"].split(" Whether a real model")[0] + (" With real Claude, one play of 7 days of each shape stands in the last rows (G20)." if real else " Whether real Claude also does better with the split was not measured (G20).")
+        reason = "Each agent stands alone for one reason: **discovery** talks to the owner's people and never sees a customer; **lead** plans over all teams, so it gets no letters; **research** only scores, on the cheaper model; **outreach** writes first letters and cannot name a price; **conversation** alone quotes and books; **pilot** alone orders. " + (f"Measured with real Claude, one play of 7 days each: the team cost ${real['rows']['several']['cost_usd']['total']:.2f}, one generalist ${real['rows']['one']['cost_usd']['total']:.2f}, with nearly the same outcome. So the split is kept for its cost and for what each agent cannot see, not for better selling. What each single specialist adds was not measured (G20)." if real else " Whether real Claude also does better with the split was not measured (G20).")
     else:
         stab, reason = "Not measured yet.", ""
     b = second_product()

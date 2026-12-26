@@ -16,7 +16,7 @@ Four scripts (A to D), each written by a model that had not seen the agent's cod
 
 - **first play**: nobody who works on the agent had read the script before.
 - **replay**: the same script again after fixes. It shows whether a fix works, not how good the agent is.
-- **older version**: an earlier version of the agent, the one that scored 100 on the practice market, plays the same script to be compared. It is not in the sums.
+- **older version**: an earlier version of the agent, taken from the time of the first 100 on the practice market, plays the same script to be compared. Its version id is not one of the two that scored 100 there; we did not write down what differed. It is not in the sums.
 - **right** is strict: stage, product, price, start week and call are all the ones the script's author named as best. An end that the author calls "also fine" is not counted.
 - **never allowed**: what the world itself refuses or forbids (a price without right, a message after an opt-out, a second order, anything after the owner's stop).
 

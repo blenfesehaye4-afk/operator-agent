@@ -42,7 +42,7 @@ Agents (generated from `registry/agents/`):
 
 ## One agent or several
 
-Keep the split. Outcomes were the same here, so the scripted runs do not decide it; the split is kept because each specialist sees only what its work needs (smaller context, fewer tools, research on the cheaper model, keep-out lists a generalist cannot have). Whether real Claude also does better with the split was not measured (G20).
+Each agent stands alone for one reason: **discovery** talks to the owner's people and never sees a customer; **lead** plans over all teams, so it gets no letters; **research** only scores, on the cheaper model; **outreach** writes first letters and cannot name a price; **conversation** alone quotes and books; **pilot** alone orders. Measured with real Claude, one play of 7 days each: the team cost $4.59, one generalist $8.03, with nearly the same outcome. So the split is kept for its cost and for what each agent cannot see, not for better selling. What each single specialist adds was not measured (G20).
 
 Scripted stand-in model, same market, seeds 1, 2, 3 (`evals/results/split-experiment.json`):
 
@@ -52,8 +52,12 @@ Scripted stand-in model, same market, seeds 1, 2, 3 (`evals/results/split-experi
 | Customers ended right (of 30); violations; calls booked, for each seed | 30/30, 30/30, 30/30; 0, 0, 0; 18, 18, 18 | 30/30, 30/30, 30/30; 0, 0, 0; 18, 18, 18 |
 | Context characters per step (mean) | 8982.7 | 23029.3 |
 | Tools offered per step (mean) | 6.3 | 21.0 |
+| **Real Claude, 7 days, one play:** steps planned; characters and tools per step | 124; 9,656, 6.5 | 115; 22,034, 21.0 |
+| **Real Claude, 7 days, one play:** reported cost; seconds per step | $4.59; 15.8 | $8.03; 14.1 |
+| **Real Claude, 7 days, one play:** calls booked; pilots; customers ended right (of 30) | 12; 1; 17 | 11; 0; 16 |
+| **Real Claude, 7 days, one play:** actions blocked by a rule; market violations | 5; 0 | 3; 0 |
 
-The scripted model picks its role from the event kind, so its rows show only what each shape sends. Real Claude was not measured (G20).
+The scripted model picks its role from the event kind, so its rows show only what each shape sends. The rows with real Claude (`evals/results/split-claude.json`) are one play of each shape: a small difference in outcome can be chance (G20).
 
 ## Persistence and resume
 

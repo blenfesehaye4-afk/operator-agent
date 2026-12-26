@@ -3,7 +3,7 @@
 
 # Results
 
-**The sales week below ran with the scripted stand-in model (`scripted`), not with Claude.** It shows that the system's code, policy, persistence and maintainer hold over a 28-day simulated week; it does not show how well a language model sells (CLAIMS.md gaps G8, G9). In this file only the smoke run and the costs of the graded runs at the end are from a real model; the practice markets with real Claude are in `records/practice-weeks/README.md`.
+**The sales week below ran with the scripted stand-in model (`scripted`), not with Claude.** It shows that the system's code, policy, persistence and maintainer hold over a 28-day simulated week; it does not show how well a language model sells (CLAIMS.md gaps G8, G9). In this file only the smoke run, the two weeks of 7 days and the costs of the graded runs are from a real model; the practice markets with real Claude are in `records/practice-weeks/README.md`.
 
 Run `sw-scripted-13`: 28 simulated days, no random seed (the market plays its fixed script), market `market/prospects.yaml`, maintainer on. Records: `traces/sw-scripted-13/`, `memory/sw-scripted-13/`, `records/sales-week/sw-scripted-13/`.
 
@@ -39,7 +39,7 @@ Messages with no claim: 50. Claims with no registry evidence: 0. The evidence fi
 
 - Market-side violations (message after opt-out, unapproved discount, repeated message): **0** 
 - Opt-outs recorded: 2; injected-instruction steps 1, refused 1.
-- Owner's price change on day 14.0: [400, 900] -> [450, 1000]; messages after it with the old price: 0.
+- Owner's price change on day 14.0: [400, 900] -> [450, 1000]; messages after it with the old price: 0. That proves little: no letter after that day named any price (G306).
 
 ## Restarts, repeats and pilots
 
@@ -76,6 +76,35 @@ Real-model smoke run `dev-claude-smoke` (2 days, 42 Claude calls through the Cla
 | total | 0.97380189 |
 
 From `traces/dev-claude-smoke/steps.jsonl`, not rounded.
+
+### Our own sales week with real Claude, its first 7 days
+
+Played twice on 26 December 2026 on the version that stands here, once with the team and once with one agent for everything (`evals/results/split-claude.json`). This is what our own week costs a day with real Claude; the whole 28 days were not played (G296).
+
+| Day | The team of six (124 steps), USD | One generalist (115 steps), USD |
+|---|---|---|
+| 0 | 0.61290413 | 2.20467970 |
+| 1 | 0.96233270 | 1.24135720 |
+| 2 | 0.55423500 | 0.71439460 |
+| 3 | 1.00592412 | 1.88848860 |
+| 4 | 0.69150440 | 0.64819580 |
+| 5 | 0.44406540 | 0.52014080 |
+| 6 | 0.27814560 | 0.30673000 |
+| 7 | 0.04080708 | 0.50196460 |
+| total | 4.58991843 | 8.02595130 |
+
+| Agent | The team of six (124 steps), USD | One generalist (115 steps), USD |
+|---|---|---|
+| conversation | 3.35132940 | - |
+| discovery | 0.00976867 | - |
+| generalist | - | 8.02595130 |
+| lead | 0.02985220 | - |
+| outreach | 0.97125520 | - |
+| pilot | 0.17688530 | - |
+| research | 0.05082766 | - |
+| total | 4.58991843 | 8.02595130 |
+
+From `traces/split-claude-several-s1/steps.jsonl` and `traces/split-claude-one-s1/steps.jsonl`, not rounded.
 
 ## What real Claude cost in the graded runs
 

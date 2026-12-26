@@ -14,7 +14,8 @@
 - **What needs you, the owner:** (1) read and sign the entries that carry your signature unread, and the second product, which the
   builder signed (G280); (2) say how good is good enough: on our own unseen months about half of the customers reach the best end
   (G206), and the scores of the graded market after the first run are for a market the agent was repaired on; (3) decide whether
-  letters may go out without your look after three approved ones (R7), or only after more.
+  letters may go out without your look after three approved ones (R7), or only after more;
+  (4) say no to a pilot order when the warning says that the customer was not told the price (G305).
 - Each open gap above is a real gap: the counts come from the eval results or the run that found it.
 - Decisions that are yours, not the agents': the daily amount for the model (R13; in a market with more teams the
   endpoint lets it grow, G88), a full 28-day sales week of our own with real Claude, and any write to Sim Hours

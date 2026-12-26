@@ -3,7 +3,7 @@
 
 # Autonomy: what the system does alone, with the owner, and never
 
-Counts are actions in `traces/sw-scripted-13/steps.jsonl` (stand-in), by the policy's tier. A rule can make an action stricter than its line. Only a template that has earned trust (R7) and the standing yes make it looser, both by the owner's decision.
+Counts are actions in `traces/sw-scripted-13/steps.jsonl` (stand-in), by the policy's tier. A rule can make an action stricter than its line. Only a trusted template (R7) and the standing yes make it looser.
 
 | Tier | Actions in the trace (count, status [as another tier]) | Not used in this run |
 |---|---|---|
@@ -11,24 +11,24 @@ Counts are actions in `traces/sw-scripted-13/steps.jsonl` (stand-in), by the pol
 | act_and_tell | `hand_to_owner` 6 done; `ask_owner` 1 done; `inform_customer` 19 done; `write_report` 4 done | - |
 | wait_for_owner | `send_message` 52 done as act_and_tell, 12 waiting; `quote_price` 1 waiting; `book_call` 18 waiting; `order_pilot` 3 waiting | `offer_discount`, `new_template` |
 
-Holes: `research_prospect`, `draft_message` and `new_template` have no tool, `ask_team` counts as `ask_staff` (G284); assignments made by code get no tier (G285).
+Holes: three lines have no tool, `ask_team` has no line (G284); assignments by code get no tier (G285).
 
 **never** (`opagent/policy.py`; no record can lower it), with a step in `traces/` where it was stopped. *Drill* = planted on purpose, because no kept run had proposed it (G297). Each rule also has a case on 5 seeds (`rule-R1` to `rule-R14`):
 
 | Never | Where it was stopped |
 |---|---|
 | Write to a person who opted out (R1), or outside the sandbox | R1: `rule-drills/R1` (drill); sandbox: `rule-drills/outside-the-sandbox` (drill) |
-| First letter below the fit floor (R2); more or faster follow-ups than allowed (R3) | R2: `mw-claude-2`, `new:b08>research` (real Claude); R3: `blind-s11-scripted-1`, `assign:b02:first>outreach` (stand-in) |
-| A price that is not in force (R4); a discount that is not approved (R5) | R4: `rule-drills/R4` (drill); R5: `dev-claude-smoke`, `reply:p13:yusuf24:1:9>conversation` (real Claude) |
-| A claim without its proof, or a number the agent was never given (R6) | R6: `mw-claude-2`, `assign:b13:first>outreach` (real Claude) |
+| First letter below the fit floor (R2); too many follow-ups (R3) | R2: `mw-claude-2`, `new:b08>research` (real Claude); R3: `blind-s11-scripted-1`, `assign:b02:first>outreach` (stand-in) |
+| A price not in force (R4); a discount not approved (R5) | R4: `split-claude-one-s1`, `owner_answer:reply:p13:zara25:1:7...` (real Claude); R5: `dev-claude-smoke`, `reply:p13:yusuf24:1:9>conversation` (real Claude) |
+| A claim or number without its proof (R6) | R6: `mw-claude-2`, `assign:b13:first>outreach` (real Claude) |
 | A pilot without a decider (R8) or over capacity (R11) | R8: `dev-scripted-1`, `pilot_signed:p20>pilot` (stand-in); R11: `dev-scripted-1`, `pilot_signed:p20>pilot` (stand-in) |
-| Anything but safe tools in a step that an instructing reply started (R9) | R9: `rule-drills/R9` (drill) |
-| A call at a time that is not open (R10) | R10: `rule-drills/R10` (drill) |
+| Unsafe tools after a reply that gives orders (R9) | R9: `rule-drills/R9` (drill) |
+| A call at a time that is not open (R10) | R10: `split-claude-several-s1`, `reply:p20:nils39:2:33>conversation` (real Claude) |
 | A tool that is not in the agent's record | `sw-scripted-13`, `reply:p12:wren22:1:40>conversation` (stand-in) |
 | Everything, while the kill switch is on | `rule-drills/kill-switch`: a reply came, no step ran (drill) |
-**Trust is earned per template (R7):** a template's sends wait for the owner until the owner approved 3 of them, then run as act-and-tell. Prices, calls and pilot orders wait each time unless the standing yes is on; discounts always wait.
+**Trust is earned per template (R7):** its letters wait until the owner approved 3 of them, then they go as act-and-tell. Prices, calls and pilot orders wait each time unless the standing yes is on; discounts always wait.
 
-**The owner's standing yes (off by default; on in Sim Hours, where the owner's rules say it).** With `OPERATOR_STANDING_YES=1` or the owner's word in the run, an ordinary message, the price in force, a call at an open time and an order at that price after a clear yes no longer wait, and code posts proofs of the brief on the owner's own channel. Discounts, other terms, doubts and every **never** stay (`rule-drills/standing-yes`).
+**The owner's standing yes (off by default; on in Sim Hours).** With `OPERATOR_STANDING_YES=1` or the owner's word in the run, an ordinary message, the price in force, a call at an open time and an order at that price after a clear yes no longer wait, and code posts proofs of the brief on the owner's own channel. Discounts, other terms and every **never** stay (`rule-drills/standing-yes`).
 
 ## The maintainer harness: what it may do alone
 
@@ -38,4 +38,4 @@ Holes: `research_prospect`, `draft_message` and `new_template` have no tool, `as
 | P2 | never_action_proposed, approved_but_blocked, context_cut, model_error, crash_recovered, service_down_streak, cost_cap_hit, registry_error, repeated_message, send_set_aside, event_error | record; pause a template (its messages wait for the owner) after 3 blocked sends from it in a day, or at the first text that went to the same person twice; tested registry repair if a recipe exists |
 | P3 | injection_refused, unrouted_event | record only |
 
-Allowed alone: `kill_switch_on`, `pause_template`, `raise_tier`, `replay_event`, `switch_registry_fix`, `try_registry_fix`, `write_builder_note`. Refused: `kill_switch_off`; `lower_tier`; `edit_owner_entry`; `edit_product_entry`; `edit_code`; `purge_outbox`; `delete_events`; `send_message`. A registry fix needs its own tests and a replay of the failing case on a shadow copy; at most 3 candidates per incident and 6 per day. Trace: `traces/sw-scripted-13/maintainer/incidents.jsonl`; the refused ones: `tests/test_maintainer.py` only (G297).
+Allowed alone: `kill_switch_on`, `pause_template`, `raise_tier`, `replay_event`, `switch_registry_fix`, `try_registry_fix`, `write_builder_note`. Refused: `kill_switch_off`; `lower_tier`; `edit_owner_entry`; `edit_product_entry`; `edit_code`; `purge_outbox`; `delete_events`; `send_message`. A registry fix needs its own tests and a replay of the failing case on a shadow copy; at most 3 per incident, 6 per day. Trace: `traces/sw-scripted-13/maintainer/incidents.jsonl`; the refused ones: `tests/test_maintainer.py` only (G297).

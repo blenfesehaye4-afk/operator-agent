@@ -584,3 +584,13 @@ The grade says which events were lost, not why. The first cause is proven from o
 **What the grade did not count.** One customer's second letter about a discount got no answer. Our own check stopped every version of it and the backup letter (G292), and the notes of what those letters promised were kept (G293). Both are open. The records of the run without the market's own words: `records/graded-market/stopped-letters-of-run-3.json`.
 
 **What it does not show.** That the agent would do as well on a new market: it had been repaired on this one after run 1.
+
+## 2026-12-26 (Saturday, evening): the last review and the comparison with real Claude
+
+**The review.** Four models read the whole repository against the course's rows, without the interim's hidden half: Claude Opus 6.5, Claude Fable 6, Gemini 6 and GPT 4.7 of 10. They are our own judges and no grade. The scores are for the draft before the changes below; it was not scored again.
+
+**What they found that we had not told.** All three pilots of the sales week were ordered before the customer had the price in a letter (G305), the check for old prices in that week could not fail (G306), several lines of AUTONOMY.md had no trace (G297), and smaller things (G298 to G304, G307 to G310). Those are told now, most of them not repaired: the code that played graded runs 2 and 3 was not changed afterwards. Some sentences were wrong and are corrected, among them one that the maintainer prevents three violations for each seed, which no saved file shows (G4).
+
+**One agent or several, with real Claude.** The first 7 days of the sales week, played once each on `cf9f641e7da0`: the team cost $4.59 and booked 12 calls and 1 pilot; one generalist cost $8.03 and booked 11 calls and no pilot (`evals/results/split-claude.json`). One play each: only the cost and the size of the context are far enough apart to say something (G20).
+
+**Tests.** 5,600 passed. In the last full run one test of a time limit failed on the busy computer; its file passed when it was run again by itself (G304).

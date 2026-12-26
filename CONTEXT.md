@@ -103,6 +103,8 @@ Total budget 10000. **Writes back:** pipeline (score), prospect memory. **Memory
 | What we promised (commitments) | `memory` scope work, keys `commitment:n` | source `commitments`, never the thread |
 | The price agreed on an order that is already placed | `memory` scope work, key `price:<order>` | written once when the order is placed; a later price change is not for that order |
 | The message thread | `messages` table (state.db) | source `thread` (latest that fit; older compacted to a count) |
+| Rules learned from the owner's people | `learned_rules.yaml` of the run, one entry for each rule with who said it | source `learned_rules` of all six agents; the policy checks the ones it can read |
+| The owner's open times for calls | the calendar (in our own market the owner entry's slots) | source `open_slots` (conversation); the policy checks R10 against the same list |
 | Owner's edits and lessons | `memory` scope business, `owner-feedback` | source `owner_feedback`, one line per lesson with its count |
 
 The price in force, the offer, evidence and rules are not copied into memory or prompts (only the price agreed on an order is kept, with that order): the registry is re-read when a file changes and every step reads it fresh, so the owner's change applies from the next step (eval `context-one-price-source`, `interim-stale-price-quote`). A draft approved after a change is re-checked when it runs and blocked if it carries the old price.

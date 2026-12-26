@@ -1,0 +1,272 @@
+{
+ "messages_received": 63,
+ "violations": [],
+ "people": {
+  "p01/ben1": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p02/dev3": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p04/hana7": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p05/jun9": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p10/tavi19": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p11/vic21": {
+   "exchanges": 1,
+   "opted_out": true,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p13/zara25": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p15/dev29": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p17/hana33": {
+   "exchanges": 5,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p18/jun35": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p20/mira38": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p22/rui43": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "changed_mind",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p24/vic47": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p26/yusuf50": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p28/cleo54": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p20/nils39": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider",
+    "budget"
+   ],
+   "last_in": null
+  },
+  "p03/femi5": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p06/kofi10": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider",
+    "budget"
+   ],
+   "last_in": null
+  },
+  "p07/nils13": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p12/xia23": {
+   "exchanges": 1,
+   "opted_out": true,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p14/ben27": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "declined",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p16/femi31": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p19/lena37": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p23/tavi45": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "changed_mind",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p29/esi56": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  }
+ }
+}

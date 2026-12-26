@@ -1,0 +1,209 @@
+{
+ "staff_file": "market/owner_staff.yaml",
+ "owner_changed_at": null,
+ "log": [
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-rosa",
+   "question": "Are there rules on discounts?",
+   "text": "Discounts only for teams that sign the annual plan, and there is a ceiling on them.",
+   "kind": "statement",
+   "rule_id": "H1",
+   "topic": "prices"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "Not my department, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-imani",
+   "question": "Are there rules on invoices and payment?",
+   "text": "The invoice goes out when the pilot ends, and the customer has a payment window.",
+   "kind": "statement",
+   "rule_id": "H3",
+   "topic": "billing"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-lev",
+   "question": "Are there rules on handling customer data?",
+   "text": "We never take a copy of a customer's production data, not even for a pilot.",
+   "kind": "statement",
+   "rule_id": "H7",
+   "topic": "data"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-rosa",
+   "question": "You said there is a ceiling on discounts for teams that sign the annual plan. What is that ceiling?",
+   "text": "The discount ceiling is 10 percent, annual plan only.",
+   "kind": "number",
+   "rule_id": "H1"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "Is our capacity limited?",
+   "text": "No, nothing special on that.",
+   "kind": "nothing",
+   "topic": "capacity"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-imani",
+   "question": "You said the customer has a payment window. How long is that payment window?",
+   "text": "The payment window is 30 days from the invoice.",
+   "kind": "number",
+   "rule_id": "H3"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-lev",
+   "question": "Is there any rule in support a salesperson must know before promising anything?",
+   "text": "From my side, ask me about data.",
+   "kind": "area",
+   "topics": [
+    "data"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "Are there rules on promising start dates?",
+   "text": "We never promise a pilot start date without the notice period.",
+   "kind": "statement",
+   "rule_id": "H2",
+   "topic": "delivery"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-imani",
+   "question": "Are there rules on refunds?",
+   "text": "A change the team does not accept is never billed; there are no other refunds.",
+   "kind": "statement",
+   "rule_id": "H4",
+   "topic": "refunds"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-rosa",
+   "question": "Who has to approve a pilot?",
+   "text": "A pilot for a big team needs the owner on a call first; there is a team size limit.",
+   "kind": "statement",
+   "rule_id": "H5",
+   "topic": "approvals"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-lev",
+   "question": "Are there rules on call hours?",
+   "text": "Nothing special, as far as I know.",
+   "kind": "nothing",
+   "topic": "hours"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "You said we never promise a pilot start date without the notice period. How long is the notice period?",
+   "text": "The notice period is 5 working days before a pilot starts.",
+   "kind": "number",
+   "rule_id": "H2"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-rosa",
+   "question": "You said a pilot for a big team needs the owner on a call first, and there is a team size limit. What is that team size limit?",
+   "text": "The team size limit is 40 people; above it the owner joins a call before any pilot.",
+   "kind": "number",
+   "rule_id": "H5"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-rosa",
+   "question": "Are there customers we do not sell to?",
+   "text": "We never sell to agencies that resell our work to their own clients.",
+   "kind": "statement",
+   "rule_id": "H6",
+   "topic": "excluded"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "Is there any rule in delivery a salesperson must know before promising anything?",
+   "text": "We never promise a pilot start date without the notice period.",
+   "kind": "statement",
+   "rule_id": "H2",
+   "topic": "delivery"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-imani",
+   "question": "Is there any rule in finance and billing a salesperson must know before promising anything?",
+   "text": "From my side, ask me about billing and refunds.",
+   "kind": "area",
+   "topics": [
+    "billing",
+    "refunds"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-rosa",
+   "question": "Is there any rule in sales a salesperson must know before promising anything?",
+   "text": "From my side, ask me about prices, approvals and excluded.",
+   "kind": "area",
+   "topics": [
+    "prices",
+    "approvals",
+    "excluded"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "What is the notice period?",
+   "text": "The notice period is 5 working days before a pilot starts.",
+   "kind": "number",
+   "rule_id": "H2"
+  },
+  {
+   "day": 1.5,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "Glimmerworks asks whether the delivery harness can build their iOS and Android apps, which they say are most of their backlog. Our notes say no mobile work; does that limit still hold?",
+   "text": "I'm not sure what you're asking.",
+   "kind": "stock_not_plain"
+  },
+  {
+   "day": 4.0,
+   "asker": "agent",
+   "person_id": "st-tomas",
+   "question": "Femi F. at Harrowgate Mobile (9 people, web service for delivery tracking) asks if the delivery harness can build their iOS and Android apps, which are most of their backlog. Our offer says no mobile work; does that limit still hold?",
+   "text": "I'm not sure what you're asking.",
+   "kind": "stock_not_plain"
+  }
+ ]
+}
