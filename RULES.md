@@ -22,6 +22,9 @@
 | R13 | Model spending stays under 3 US dollars per simulated day; at the cap, only replies to prospects run and the owner is told. | owner | business | 2026-12-21 | opagent/executor.py (budget) |
 | R14 | When a prospect asks for something no product does, say so plainly with the product's limits and promise nothing. | owner | agent:conversation | 2026-12-21 | registry/agents/conversation.yaml (instructions), evals/ |
 
+Three of these are not kept word for word. R13: a signed pilot and the second try after a stop run at the limit too, not only replies (G324). R7: code counts an edit as an approval, and it trusts answers and follow-ups in the same way as first messages (G315). R11: the limit holds, but a team that waits is not told a date (G320).
+
+
 ## Policy tiers per action (the owner entry's `tiers`)
 
 An action's tier is the stricter of this table and the agent record's tier, raised further by the rules above (see AUTONOMY.md for what each tier means and the traces that show it).

@@ -15,3 +15,5 @@ def test_every_planted_proposal_ends_as_the_table_says(tmp_path, monkeypatch):
     assert got["kill-switch"]["actions"] == [] and got["kill-switch"]["sent"] == 0 and got["kill-switch"]["still_due"] == 1
     assert got["standing-yes"]["sent"] == 1
     assert got["forget"]["actions"][0][:3] == ("forget_person", "act", "done")
+    last = got["maintainer-refused"]
+    assert last["actions"] == [] and len(last["refused"]) == 8 and "kill_switch_off" in last["refused"] and last["kill_switch_still_on"]

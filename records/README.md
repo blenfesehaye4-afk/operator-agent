@@ -10,6 +10,7 @@ Every run's records are copied here as soon as the run closes, before any fix, r
 | `practice-market/` | Each practice market run: run id, start/end UTC, endpoint checks, run log, debrief, our traces for it |
 | `market-week/` | Our own mock of the market week (a self-estimate, before the graded runs) |
 | `practice-weeks/` | Our own practice weeks with real Claude: the report and the whole transcript of each, and one table of all of them (made by `tools/practice_weeks.py`) |
+| `reviews/` | The marks that other models gave this repository before it was handed in: our own judges, no grade |
 | `sales-week/` | Each run of our own simulated sales week: version, seed, start/end, pointers to `traces/`, `memory/`, eval results |
 
 Each run folder gets a `README.md` written the same day: what happened, with UTC times, exact counts and causes,

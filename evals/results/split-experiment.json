@@ -114,7 +114,7 @@
    "show cost differences from model choice beyond the estimate: the scripted model costs nothing"
   ]
  },
- "reason": "Keep the split. Outcomes were the same here, so the scripted runs do not decide it; the split is kept because each specialist sees only what its work needs (smaller context, fewer tools, research on the cheaper model, keep-out lists a generalist cannot have). Whether a real model also does better split is untested until the student approves the real-Claude runs.",
+ "reason": "Keep the split. Outcomes were the same here, so the scripted runs do not decide it; the split is kept because each specialist sees only what its work needs (smaller context, fewer tools, research on the cheaper model, keep-out lists a generalist cannot have). Whether a real model also does better split is another file: evals/results/split-claude.json, one play of 7 days each.",
  "rates_from_smoke": {
   "source": "traces/dev-claude-smoke/steps.jsonl",
   "by_model": {

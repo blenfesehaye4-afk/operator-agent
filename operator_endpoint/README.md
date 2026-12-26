@@ -1,5 +1,7 @@
 # operator_endpoint: the operator agent's door to Sim Hours
 
+**Today (26 December 2026).** This door has played six practice markets and three graded markets of Sim Hours (`records/practice-market/README.md`, `records/graded-market/README.md`), on real Claude. The text from here to "What it does" and the review further down were written on 22 December, before the first connection, and are kept as they were; what the practice runs showed stands in the table near the end.
+
 The market week (opens Fri 25 Dec 06:00 UTC, due Sat 26 Dec 20:00 UTC) is graded from a Sim Hours run. The brief:
 "Register your agent under My agents → Endpoints with the operator contract, pass Check health and Check contract,
 and run the practice market before the graded one. The contract page in Sim Hours lists the exact tool names."
@@ -13,8 +15,8 @@ Sim Hours name lives in one file, `contract_map.yaml`: a confirmed name stands t
 `TODO-CONTRACT` (28 left; `python -m operator_endpoint.check_map` lists them). Filling them in is the job for the day the
 schemas can be read (FRIDAY_RUNBOOK.md); no code should need to change.
 
-**Status, honestly:** built and tested only against a local fake (`fake_world.py` + `fake_simhours.py`, with the
-fake's own tool names) and against our own practice weeks with real Claude (`docs/BUILD_LOG.md` B23). It has never talked to Sim Hours. The open contract risks are listed at the end; each is an
+**Status on 22 December:** built and tested only against a local fake (`fake_world.py` + `fake_simhours.py`, with the
+fake's own tool names) and against our own practice weeks with real Claude (`docs/BUILD_LOG.md` B23). It had never talked to Sim Hours then. The open contract risks are listed at the end; each is an
 assumption that the contract page will confirm or break.
 
 ## One session, as contract 1.0.0 opens it (B22)
@@ -171,7 +173,7 @@ The evidence is in results/test_run.md and results/planted_bugs.md.
    `OPERATOR_GET_MCP=describe`.
 4. **Settle window.** A provider slower than `OPERATOR_LOOKUP_SETTLE_S` (default 2 × world timeout = 90 s) can
    still cause a second copy.
-5. **Real Claude is unmeasured here.** Cost, timing and plan quality were not measured; no test made a real model
+5. **Real Claude is unmeasured here** (on 22 December; measured since in the practice and graded markets). Cost, timing and plan quality were not measured; no test made a real model
    call. A slow model only delays the worker: `inbox_pending` grows, and acknowledgements are not affected.
 6. **The run id must be readable** (point 14 below). Archive and refuse are tested with one process; they were not
    tested under concurrent run starts.
@@ -209,7 +211,7 @@ secret. `model_gate.EndpointModel` adds three limits:
 Model calls run only in the background worker. An event is stored and acknowledged before any model call, so a slow
 call never delays an acknowledgement (test: `test_a_slow_model_never_delays_an_acknowledgement`).
 `OPERATOR_MODEL=scripted` (no model calls) is only for the tests and the fake market, and every test sets it. No test
-here makes a real model call: Claude's timing, cost and plan quality on this market are unmeasured. The other
+here makes a real model call: Claude's timing and results on the real market are in `records/practice-market/` and `records/graded-market/`. The other
 settings are in `config.py` and in the table in FRIDAY_RUNBOOK.md.
 
 ## Expose it: cloudflared quick tunnel on the fixed port

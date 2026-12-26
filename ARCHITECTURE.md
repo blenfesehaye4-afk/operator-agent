@@ -27,7 +27,8 @@ flowchart LR
 Every agent is a record of one schema (`registry/schemas/agent.schema.json`) run by one executor loop
 (`opagent/executor.py`). For each due event the executor finds the agents whose record lists that trigger, builds
 each one's context from its recipe, asks the model for **proposed** actions, saves the plan, gives every action a
-policy tier, then acts, queues it for the owner, or blocks it. The model never acts directly.
+policy tier, then acts, queues it for the owner, or blocks it. The model never acts directly. In Sim Hours the same loop
+runs behind `operator_endpoint/`, which played the graded runs.
 
 Agents (generated from `registry/agents/`):
 
@@ -42,7 +43,7 @@ Agents (generated from `registry/agents/`):
 
 ## One agent or several
 
-Each agent stands alone for one reason: **discovery** talks to the owner's people and never sees a customer; **lead** plans over all teams, so it gets no letters; **research** only scores, on the cheaper model; **outreach** writes first letters and cannot name a price; **conversation** alone quotes and books; **pilot** alone orders. Measured with real Claude, one play of 7 days each: the team cost $4.59, one generalist $8.03, with nearly the same outcome. So the split is kept for its cost and for what each agent cannot see, not for better selling. What each single specialist adds was not measured (G20).
+Each agent stands alone for one reason: **discovery** talks to the owner's people and never sees a customer; **lead** plans over all teams, so it gets no letters; **research** only scores, on the cheaper model; **outreach** writes first letters and cannot name a price; **conversation** alone quotes and books; **pilot** alone orders. Measured with real Claude, one play of 7 days each: the team cost $4.59, one generalist $8.03, with nearly the same outcome. 63% of that gap is the cheaper model for research and discovery; on the same model a step cost $0.050 against $0.073. So the split is kept for its cost and for what each agent cannot see, not for better selling. What each single specialist adds was not measured (G20), and the lead had almost nothing to do in those 7 days: code gave out the teams before it woke (G311).
 
 Scripted stand-in model, same market, seeds 1, 2, 3 (`evals/results/split-experiment.json`):
 
@@ -93,5 +94,5 @@ AUTONOMY.md backs each tier with traces.
 - **Agent:** a record in `registry/agents/` (may `extends` a base), routed by its `triggers`; a record that fails its
   schema never runs. The maintainer may publish a new version only through a tested, shadow-replayed proposal.
 
-Entries are re-read when a file changes, so an owner's change applies from the next step; every published version is
+Changed entries are re-read at the start of each round of work, so an owner's change applies from the next round (G323); every published version is
 kept in the run's own `registry_history` folder (example: `records/market-week/mw-s31-scripted-3/registry_history/`), and each trace step records the version and hash of the owner, product, agent and learned-rule entries (not of the discovery checklist, G289).

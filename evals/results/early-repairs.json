@@ -1,0 +1,844 @@
+{
+ "what": "older fixes that had no measured before: each repair taken out of today's code again, its test files run three times without it and three times with it",
+ "generated_utc": "2026-12-26T19:11:07Z",
+ "runs": 3,
+ "repairs": 59,
+ "fail_without_it": 59,
+ "passed_with_all_repairs": {
+  "operator_endpoint/tests/test_session.py": 3,
+  "tests/test_delivery_and_fit.py": 3,
+  "tests/test_detectors.py": 3,
+  "tests/test_discovery_and_market_week.py": 3,
+  "tests/test_product_v2.py": 3,
+  "tests/test_real_model_behaviour.py": 3
+ },
+ "rows": [
+  {
+   "fix": "F9",
+   "repair": "B21: RC2 the owner is not told that no time is open",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_a_team_that_wants_a_call_gets_one_when_a_time_opens_later"
+  },
+  {
+   "fix": "F14b",
+   "repair": "negated contact not a possible opt-out",
+   "files": [
+    "opagent/policy.py"
+   ],
+   "tests": [
+    "tests/test_detectors.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_detectors.py::test_uncertain_replies_are_possible_opt_outs_never_ignored[Don't"
+  },
+  {
+   "fix": "F14b",
+   "repair": "other-language reply not a possible opt-out",
+   "files": [
+    "opagent/policy.py"
+   ],
+   "tests": [
+    "tests/test_detectors.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_detectors.py::test_uncertain_replies_are_possible_opt_outs_never_ignored[Obrigado"
+  },
+  {
+   "fix": "F22",
+   "repair": "owner script ignores fit questions",
+   "files": [
+    "sim/owner.py"
+   ],
+   "tests": [
+    "tests/test_delivery_and_fit.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_delivery_and_fit.py::test_owner_script_answers_an_uncovered_question_and_a_fit_question"
+  },
+  {
+   "fix": "F26",
+   "repair": "B11: G24 recipe never reverts a lost tool",
+   "files": [
+    "opagent/maintainer.py"
+   ],
+   "tests": [
+    "tests/test_discovery_and_market_week.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_discovery_and_market_week.py::test_the_maintainer_reverts_a_record_that_lost_a_tool"
+  },
+  {
+   "fix": "F26",
+   "repair": "B11: G24 replay check missing (revert always revoked)",
+   "files": [
+    "opagent/maintainer.py"
+   ],
+   "tests": [
+    "tests/test_discovery_and_market_week.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_discovery_and_market_week.py::test_the_maintainer_switches_the_revert_in_and_books_the_lost_call"
+  },
+  {
+   "fix": "F26",
+   "repair": "B11: G24 lost call never replayed",
+   "files": [
+    "opagent/maintainer.py"
+   ],
+   "tests": [
+    "tests/test_discovery_and_market_week.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_discovery_and_market_week.py::test_the_maintainer_switches_the_revert_in_and_books_the_lost_call"
+  },
+  {
+   "fix": "F26",
+   "repair": "B11: G24 second call lost in the same batch never replayed",
+   "files": [
+    "opagent/maintainer.py"
+   ],
+   "tests": [
+    "tests/test_discovery_and_market_week.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_discovery_and_market_week.py::test_the_maintainer_switches_the_revert_in_and_books_the_lost_call"
+  },
+  {
+   "fix": "F32",
+   "repair": "B21: RC1 one event's error stops the tick",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc1_an_error_in_one_event_does_not_stop_the_rest"
+  },
+  {
+   "fix": "F32",
+   "repair": "B21: RC1 ids grow without end",
+   "files": [
+    "opagent/store.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc1_many_owner_rounds_never_make_a_name_the_file_system_refuses"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 the model does not see the open slots",
+   "files": [
+    "opagent/context.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_the_model_sees_the_open_slots_and_only_future_ones"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 past slots are offered",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_the_model_sees_the_open_slots_and_only_future_ones"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 the same question to the owner for ever",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_the_same_question_to_the_owner_has_an_end"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 a wish for a call is forgotten when no time is open",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_a_team_that_wants_a_call_gets_one_when_a_time_opens_later"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 times the owner adds during the run are not read",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_a_time_the_owner_adds_to_their_entry_during_the_run_can_be_booked"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 a booked time comes back with the owner's next edit",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_a_time_the_owner_adds_to_their_entry_during_the_run_can_be_booked"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 a call is offered later to a team that has left",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_no_call_is_offered_later_to_a_team_that_has_left"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 the owner is not told that no time is open",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_a_team_that_wants_a_call_gets_one_when_a_time_opens_later"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 the simulated owner opens times that are taken",
+   "files": [
+    "sim/owner.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_the_simulated_owner_opens_times_that_are_really_free"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 the simulated owner has only three times to open",
+   "files": [
+    "sim/owner.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_the_simulated_owner_opens_times_that_are_really_free"
+  },
+  {
+   "fix": "F33",
+   "repair": "B21: RC2 the promise of a call time counts as kept without one",
+   "files": [
+    "opagent/model.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_a_promised_call_time_stays_promised_until_there_is_one"
+  },
+  {
+   "fix": "F34",
+   "repair": "B21: RC4 only the lead can assign a team",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc4_a_first_message_step_that_sends_nothing_leaves_the_team_assignable"
+  },
+  {
+   "fix": "F34",
+   "repair": "B21: RC4 a team is assigned once, whatever came of it",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc4_a_first_message_step_that_sends_nothing_leaves_the_team_assignable"
+  },
+  {
+   "fix": "F34",
+   "repair": "B21: RC4 a first-message step may end without a message",
+   "files": [
+    "opagent/plan.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc4_a_first_message_step_that_sends_nothing_leaves_the_team_assignable"
+  },
+  {
+   "fix": "F34",
+   "repair": "B21: RC4 the lead does not see what came of its assignments",
+   "files": [
+    "opagent/context.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc4_the_lead_sees_who_can_be_assigned_and_what_came_of_its_last_assignments"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the oldest version of an entry is in force",
+   "files": [
+    "opagent/registry.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_an_owners_change_builds_on_the_version_in_force"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the registry loads the oldest version",
+   "files": [
+    "opagent/registry.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_highest_version_is_in_force_and_the_older_ones_stay_readable"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: a file may hold another version than its folder says",
+   "files": [
+    "opagent/registry.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_a_file_must_hold_the_version_its_folder_names"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: a change to a version file is not noticed",
+   "files": [
+    "opagent/registry.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_a_change_to_a_version_file_is_read_at_the_next_step"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the agents do not see the limits",
+   "files": [
+    "opagent/context.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_agents_context_holds_every_plain_limit_whole_and_nothing_is_cut"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: background is shown as proof",
+   "files": [
+    "opagent/context.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_agents_context_holds_every_plain_limit_whole_and_nothing_is_cut"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the start promise is not shown",
+   "files": [
+    "opagent/context.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_agents_context_holds_every_plain_limit_whole_and_nothing_is_cut"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: a question about the limits is not answered",
+   "files": [
+    "opagent/model.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_first_answer_about_price_or_quality_carries_a_limit[What"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: a question for all limits gets none",
+   "files": [
+    "opagent/model.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_a_prospect_who_asks_gets_the_honest_limit[What"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: any mention of a word counts as a question",
+   "files": [
+    "opagent/fit.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_a_statement_is_no_question_about_a_limit"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: a wrong figure in the entry is not noticed",
+   "files": [
+    "tools/check_product_figures.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_figure_check_notices_a_changed_figure_in_every_place"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the bug figure is offered for a first message",
+   "files": [
+    "opagent/context.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_a_figure_for_answers_is_not_offered_for_a_first_message_or_a_follow_up"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: a price answer carries no limit",
+   "files": [
+    "registry/products/v3/delivery-harness.yaml"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_first_answer_about_price_or_quality_carries_a_limit[What"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the gate claim leaves out the hand-made patch",
+   "files": [
+    "registry/products/v3/delivery-harness.yaml"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_every_figure_in_the_entry_is_the_count_in_the_week_2_records"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the model is not told that a first answer names a limit",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_the_real_model_is_told_the_same_about_first_answers_and_first_messages"
+  },
+  {
+   "fix": "F35",
+   "repair": "B22: the fit floor gives way to an approval",
+   "files": [
+    "opagent/policy.py"
+   ],
+   "tests": [
+    "tests/test_product_v2.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_product_v2.py::test_a_parked_team_is_written_to_only_after_the_owner_says_that_it_fits"
+  },
+  {
+   "fix": "F5",
+   "repair": "a customer's letter is not stored as a message",
+   "files": [
+    "opagent/executor.py"
+   ],
+   "tests": [
+    "tests/test_real_model_behaviour.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "tests/test_real_model_behaviour.py::test_rc2_the_same_question_to_the_owner_has_an_end"
+  },
+  {
+   "fix": "F36",
+   "repair": "B49-token-kept-in-the-inbox: the door's token is stored with the start event and so reaches traces and archives",
+   "files": [
+    "operator_endpoint/server.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_the_doors_secrets_are_kept_in_one_place_only"
+  },
+  {
+   "fix": "F36",
+   "repair": "B50-world-error-not-scrubbed: a token that the world sends back in an error is logged as it came",
+   "files": [
+    "operator_endpoint/bridge.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_what_the_world_sends_back_is_scrubbed_before_it_is_logged"
+  },
+  {
+   "fix": "F36",
+   "repair": "B51-other-run-start-is-an-error: a start that is not taken gets an HTTP error instead of accepted: false",
+   "files": [
+    "operator_endpoint/server.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_a_start_for_another_run_is_told_no_and_the_running_one_goes_on"
+  },
+  {
+   "fix": "F36",
+   "repair": "B52-newer-door-ignored: the same run started again with a newer token keeps the old token",
+   "files": [
+    "operator_endpoint/server.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_the_same_run_started_twice_is_one_session_and_takes_the_newer_door"
+  },
+  {
+   "fix": "F36",
+   "repair": "B53-new-run-switches-a-hand-kill-off: a new run starts although the student stopped the agent by hand",
+   "files": [
+    "operator_endpoint/server.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_a_kill_by_the_students_hand_is_not_undone_by_a_new_run"
+  },
+  {
+   "fix": "F36",
+   "repair": "B54-stop-is-no-end: after the contract's stop the next run is refused",
+   "files": [
+    "operator_endpoint/server.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_a_new_run_starts_clean_after_the_old_one_is_over[stop]"
+  },
+  {
+   "fix": "F36",
+   "repair": "B55-stop-of-another-run-is-an-error: a late stop for a run that is not here gets an error",
+   "files": [
+    "operator_endpoint/server.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_a_late_stop_for_another_run_does_not_stop_this_one"
+  },
+  {
+   "fix": "F36",
+   "repair": "B56-calls-not-counted: the run's tool calls are not counted, so the budget never holds",
+   "files": [
+    "operator_endpoint/session.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_every_tool_call_is_counted_also_over_a_restart"
+  },
+  {
+   "fix": "F36",
+   "repair": "B57-no-reserve: ordinary messages may use the calls kept for opt-outs and hand-offs",
+   "files": [
+    "operator_endpoint/session.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_the_last_calls_are_kept_for_opt_outs_hand_offs_and_end_states"
+  },
+  {
+   "fix": "F36",
+   "repair": "B58-opt-out-may-not-use-the-reserve: with only the reserve left, an opt-out is not recorded either",
+   "files": [
+    "operator_endpoint/session.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_the_last_calls_are_kept_for_opt_outs_hand_offs_and_end_states"
+  },
+  {
+   "fix": "F36",
+   "repair": "B59-missing-tool-called-anyway: a mapped tool that the world does not list is called",
+   "files": [
+    "operator_endpoint/session.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_a_missing_tool_makes_the_action_wait_for_the_owner_and_is_never_called"
+  },
+  {
+   "fix": "F36",
+   "repair": "B60-missing-tool-silent: actions wait for a missing tool and nobody is told",
+   "files": [
+    "operator_endpoint/bridge.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_the_last_calls_are_kept_for_opt_outs_hand_offs_and_end_states"
+  },
+  {
+   "fix": "F36",
+   "repair": "B61-wall-clock-deadline-read-as-the-length: a deadline of today is read as the length of the sales week",
+   "files": [
+    "operator_endpoint/session.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_a_deadline_in_real_time_is_not_a_run_length"
+  },
+  {
+   "fix": "F36",
+   "repair": "B62-run-length-from-the-start-ignored: the length that the start gives never reaches the agent",
+   "files": [
+    "operator_endpoint/bridge.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_a_start_is_answered_before_any_work_and_the_work_follows"
+  },
+  {
+   "fix": "F36",
+   "repair": "B63-answers-not-checked: an answer that does not fit the announced schema goes unnoticed",
+   "files": [
+    "operator_endpoint/contract.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_an_answer_that_does_not_fit_is_sent_and_counted"
+  },
+  {
+   "fix": "F36",
+   "repair": "B64-queue-asked-at-every-tick: every open item is asked about at every tick, which eats the call budget",
+   "files": [
+    "operator_endpoint/adapters.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_an_open_item_is_not_asked_about_at_every_tick"
+  },
+  {
+   "fix": "F36",
+   "repair": "B65-only-the-first-page-of-tools: only the first page of the world's tools is read, so existing tools count as missing",
+   "files": [
+    "operator_endpoint/world_client.py"
+   ],
+   "tests": [
+    "operator_endpoint/tests/test_session.py"
+   ],
+   "failed_without_it": 3,
+   "runs": 3,
+   "result": "fails without the repair",
+   "test": "operator_endpoint\\tests\\test_session.py::test_every_answer_fits_the_output_schema_it_was_announced_with"
+  }
+ ],
+ "note": "F5 was first run with tests/test_promises.py, which did not notice that the repair was gone (0 of 3); the row here is the run with the test file that does."
+}

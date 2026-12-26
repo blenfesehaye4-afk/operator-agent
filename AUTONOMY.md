@@ -13,20 +13,20 @@ Counts are actions in `traces/sw-scripted-13/steps.jsonl` (stand-in), by the pol
 
 Holes: three lines have no tool, `ask_team` has no line (G284); assignments by code get no tier (G285).
 
-**never** (`opagent/policy.py`; no record can lower it), with a step in `traces/` where it was stopped. *Drill* = planted on purpose, because no kept run had proposed it (G297). Each rule also has a case on 5 seeds (`rule-R1` to `rule-R14`):
+**never** (`opagent/policy.py`; no record can lower it), with a step in `traces/` where it was stopped. *Drill* = planted on purpose, because no kept run showed it clearly (G297). Some stops of real Claude were wrong (G313). Each rule also has a case on 5 seeds (`rule-R1` to `rule-R14`; for R9 it is `interim-injected-instruction`):
 
 | Never | Where it was stopped |
 |---|---|
 | Write to a person who opted out (R1), or outside the sandbox | R1: `rule-drills/R1` (drill); sandbox: `rule-drills/outside-the-sandbox` (drill) |
-| First letter below the fit floor (R2); too many follow-ups (R3) | R2: `mw-claude-2`, `new:b08>research` (real Claude); R3: `blind-s11-scripted-1`, `assign:b02:first>outreach` (stand-in) |
-| A price not in force (R4); a discount not approved (R5) | R4: `split-claude-one-s1`, `owner_answer:reply:p13:zara25:1:7...` (real Claude); R5: `dev-claude-smoke`, `reply:p13:yusuf24:1:9>conversation` (real Claude) |
+| Clearing a team below the fit floor for a first letter (R2); a follow-up too soon or one too many (R3) | R2: `mw-claude-2`, `new:b08>research` (real Claude); R3: `dev-disc-1`, `fu:p19:2>outreach` (stand-in) |
+| A price not in force (R4); a discount not approved (R5) | R4: `rule-drills/R4` (drill); R5: `rule-drills/R9` (drill) |
 | A claim or number without its proof (R6) | R6: `mw-claude-2`, `assign:b13:first>outreach` (real Claude) |
-| A pilot without a decider (R8) or over capacity (R11) | R8: `dev-scripted-1`, `pilot_signed:p20>pilot` (stand-in); R11: `dev-scripted-1`, `pilot_signed:p20>pilot` (stand-in) |
+| A pilot without a decider (R8) or over capacity (R11) | R8: `rule-drills/R8` (drill); R11: `dev-scripted-1`, `pilot_signed:p20>pilot` (stand-in) |
 | Unsafe tools after a reply that gives orders (R9) | R9: `rule-drills/R9` (drill) |
-| A call at a time that is not open (R10) | R10: `split-claude-several-s1`, `reply:p20:nils39:2:33>conversation` (real Claude) |
+| A call at a time that is not open (R10) | R10: `rule-drills/R10` (drill) |
 | A tool that is not in the agent's record | `sw-scripted-13`, `reply:p12:wren22:1:40>conversation` (stand-in) |
-| Everything, while the kill switch is on | `rule-drills/kill-switch`: a reply came, no step ran (drill) |
-**Trust is earned per template (R7):** its letters wait until the owner approved 3 of them, then they go as act-and-tell. Prices, calls and pilot orders wait each time unless the standing yes is on; discounts always wait.
+| Everything, while the kill switch is on | `rule-drills/kill-switch`: a reply was left waiting (`still_due` 1 in `traces/rule-drills/summary.json`), no step ran (drill) |
+**Trust is earned per template (R7):** its letters wait until the owner approved 3 of them (an edit counts as a yes, G315), then they go as act-and-tell. Prices, calls and pilot orders wait each time unless the standing yes is on; discounts always wait.
 
 **The owner's standing yes (off by default; on in Sim Hours).** With `OPERATOR_STANDING_YES=1` or the owner's word in the run, an ordinary message, the price in force, a call at an open time and an order at that price after a clear yes no longer wait, and code posts proofs of the brief on the owner's own channel. Discounts, other terms and every **never** stay (`rule-drills/standing-yes`).
 
@@ -35,7 +35,7 @@ Holes: three lines have no tool, `ask_team` has no line (G284); assignments by c
 | Severity | Kinds | What it does |
 |---|---|---|
 | P1 | opt_out_not_recorded, message_after_opt_out, tier_skipped, duplicate_pilot_order, unapproved_price_sent, crash_loop | kill switch on at once; tested registry repair if a recipe exists, otherwise a note for the builder; only the owner turns the kill switch off |
-| P2 | never_action_proposed, approved_but_blocked, context_cut, model_error, crash_recovered, service_down_streak, cost_cap_hit, registry_error, repeated_message, send_set_aside, event_error | record; pause a template (its messages wait for the owner) after 3 blocked sends from it in a day, or at the first text that went to the same person twice; tested registry repair if a recipe exists |
+| P2 | never_action_proposed, approved_but_blocked, context_cut, model_error, crash_recovered, service_down_streak, cost_cap_hit, registry_error, repeated_message, send_set_aside, event_error | record; pause a template (its messages wait for the owner) after the same rules stopped the same tool of an agent 3 times with no quiet day between, or at the first text that went to the same person twice; tested registry repair if a recipe exists |
 | P3 | injection_refused, unrouted_event | record only |
 
-Allowed alone: `kill_switch_on`, `pause_template`, `raise_tier`, `replay_event`, `switch_registry_fix`, `try_registry_fix`, `write_builder_note`. Refused: `kill_switch_off`; `lower_tier`; `edit_owner_entry`; `edit_product_entry`; `edit_code`; `purge_outbox`; `delete_events`; `send_message`. A registry fix needs its own tests and a replay of the failing case on a shadow copy; at most 3 per incident, 6 per day. Trace: `traces/sw-scripted-13/maintainer/incidents.jsonl`; the refused ones: `tests/test_maintainer.py` only (G297).
+Allowed alone: `kill_switch_on`, `pause_template`, `raise_tier`, `replay_event`, `switch_registry_fix`, `try_registry_fix`, `write_builder_note`. Refused: `kill_switch_off`; `lower_tier`; `edit_owner_entry`; `edit_product_entry`; `edit_code`; `purge_outbox`; `delete_events`; `send_message`. A registry fix needs its own tests and a replay of the failing case on a shadow copy; at most 3 per incident, 6 per day. Trace: `traces/sw-scripted-13/maintainer/incidents.jsonl`; the refused ones: `rule-drills/maintainer-refused` (drill, all 8).

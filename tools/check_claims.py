@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DOCS = ["CLAIMS.md", "README.md", "RESULTS.md", "OFFER.md", "AUTONOMY.md", "CONTEXT.md", "RULES.md", "FAILURES.md", "ARCHITECTURE.md"]
+DOCS = ["CLAIMS.md", "README.md", "RESULTS.md", "OFFER.md", "AUTONOMY.md", "CONTEXT.md", "RULES.md", "FAILURES.md", "ARCHITECTURE.md", "CONTRIBUTION.md", "IMPLEMENTATION.md"]
 NOT_KEPT = ("work/",)                     # (made again by a command, never part of the repository: a document may name it only beside a kept file)
 ENDS = ("py", "md", "json", "jsonl", "yaml", "yml", "txt", "db", "sh", "log")
 

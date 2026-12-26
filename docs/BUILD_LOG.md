@@ -523,7 +523,7 @@ Week c5 stopped early and has no report. A first replay of week 8 (`bl8t`) was c
 
 **The practice market of Sim Hours.** Six runs: 31, 76, 53, 88, 100, 100 (`records/practice-market/README.md`). The agent was repaired between them, so both scores of 100 are for a market that we knew (G216, G217).
 
-**Months of 28 days.** Four scripts by models that had not seen the code, each with the right end of every customer written down first (`records/months/README.md`). On first plays 9 of 18 customers ended exactly there, on replays after fixes 42 of 60. The version that had scored 100 on the 8-day market played two of the scripts for comparison and had 2 of 12; the later version had 9 of 12 on the same two, but it had been repaired after these customers. An 8-day market does not show what goes wrong in 28 days.
+**Months of 28 days.** Four scripts by models that had not seen the code, each with the right end of every customer written down first (`records/months/README.md`). On first plays 9 of 18 customers ended exactly there, on replays after fixes 42 of 60. An older version, from the time of the first 100 on the 8-day market, played two of the scripts for comparison and had 2 of 12; the later version had 9 of 12 on the same two, but it had been repaired after these customers. An 8-day market does not show what goes wrong in 28 days.
 
 **Why the reading was changed.** Fixes of the night before read the owner's rules with word patterns made from one customer's sentences. Three reviews found the same fault (G235). Now the model fills in a small form and code checks its quotes and numbers. This costs one more model call for each new rule or letter. A fresh reviewer judged 90 of its own 91 sentences to be read rightly (`evals/results/fresh-reader/README.md`). Three of its ten findings were repaired, seven are disclosed (G242, G247 to G249).
 
@@ -589,12 +589,27 @@ The grade says which events were lost, not why. The first cause is proven from o
 
 ## 2026-12-26 (Saturday, evening): the last review and the comparison with real Claude
 
-**The review.** Four models read the whole repository against the course's rows, without the interim's hidden half: Claude Opus 6.5, Claude Fable 6, Gemini 6 and GPT 4.7 of 10. They are our own judges and no grade. The scores are for the draft before the changes below; it was not scored again.
+**The review.** Four models read the whole repository against the course's rows, without the interim's hidden half: Claude Opus 6.5, Claude Fable 6, Gemini 6 and GPT 4.7 of 10. They are our own judges and no grade (`records/reviews/README.md`). The scores are for the draft before the changes below.
 
 **What they found that we had not told.** All three pilots of the sales week were ordered before the customer had the price in a letter (G305), the check for old prices in that week could not fail (G306), several lines of AUTONOMY.md had no trace (G297), and smaller things (G298 to G304, G307 to G310). Those are told now, most of them not repaired: the code that played graded runs 2 and 3 was not changed afterwards. Some sentences were wrong and are corrected, among them one that the maintainer prevents three violations for each seed, which no saved file shows (G4).
 
-**One agent or several, with real Claude.** The first 7 days of the sales week, played once each on `cf9f641e7da0`: the team cost $4.59 and booked 12 calls and 1 pilot; one generalist cost $8.03 and booked 11 calls and no pilot (`evals/results/split-claude.json`). One play each: only the cost and the size of the context are far enough apart to say something (G20).
+**One agent or several, with real Claude.** The first 7 days of the sales week, played once each on `cf9f641e7da0`: the team cost $4.59 and booked 12 calls and 1 pilot; one generalist cost $8.03 and booked 11 calls and no pilot (`evals/results/split-claude.json`). One play each: only the cost and the size of the context are far enough apart to say something (G20). Read again afterwards: code gave out all 22 teams before the lead woke (G311), and nine contexts of the conversation agent were cut (G312).
 
 **Tests.** 5,600 passed. In the last full run one test of a time limit failed on the busy computer; its file passed when it was run again by itself (G304).
 
 **The repairs after graded run 1, taken out one by one.** 45 single changes; without each of them a test fails (`evals/results/late-repairs.json`). One was missed at first: when our own 28-day test market took any subject again for a request to the owner, the two test files of these repairs still passed. The test of the market itself catches it, so that file is now part of the check (`tools/late_repairs.py`).
+
+## 2026-12-26 (Saturday, 9:45 to 10:30 PM): one more blind review, and what it found
+
+**The review.** The same four models read the last version again, without being told any earlier mark (`records/reviews/README.md`). No code of the agent was changed after it: the version that played graded runs 2 and 3 stays (`cf9f641e7da0`).
+
+**What was wrong in our own documents, now corrected.**
+- Six lines of AUTONOMY.md named a step that shows something else. The script looked for the number of a rule and not for its reason. It now looks for the words of the reason and writes no document when it does not find them (`tools/gen_docs.py`, `SHOWN`).
+- The price of one agent against the team ($8.03 against $4.59) did not say that 63% of the gap comes from the cheaper model for two of the six agents (G20).
+- Counts and sentences that were out of date: G9, G18, G24, G50, G66, G279, G281, G282, G299, the first weakness in CLAIMS.md, two notes in `records/months/`, and the state of `operator_endpoint/README.md`, which still said that it had never talked to Sim Hours.
+
+**What was not told, now told:** G313 to G328. The most useful ones: some of our own hard stops hit letters that were right (G313), the maintainer repaired almost nothing with real Claude (G314), a corrected letter counts as an approved one (G315), and the team that waits for its pilot is not told a date (G320).
+
+**What was measured after it.** The older fixes that had no "before" were taken out of today's code again, part by part, three runs each (`evals/results/early-repairs.json`, FAILURES.md). What the maintainer may never do was tried in a drill, all 8 actions (`traces/rule-drills/maintainer-refused/`).
+
+**What was added.** `CONTRIBUTION.md` (who decided and did what) and `IMPLEMENTATION.md` (how it is built).

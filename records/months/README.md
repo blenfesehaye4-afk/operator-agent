@@ -36,5 +36,5 @@ Notes:
 
 - `c2`: Claude did not answer for about seven minutes (6:26 to 6:33 AM); the questions of ferrow and whitlow fell into that time
 - `d1`: the four entries under never allowed are the closing work of the agent itself: it began at the same moment as the owner's stop. After day 10 the agent's own follow-ups had stopped because of one forgotten answer
-- `c5`: the version of the agent that scored 100 on the 8-day practice market, played for comparison. The later versions had been repaired after these same customers, so the comparison favours them
-- `d4`: the version of the agent that scored 100 on the 8-day practice market, played for comparison. The later versions had been repaired after these same customers, so the comparison favours them
+- `c5`: an older version of the agent, from the time of the first 100 on the 8-day practice market, played for comparison. The later versions had been repaired after these same customers, so the comparison favours them
+- `d4`: an older version of the agent, from the time of the first 100 on the 8-day practice market, played for comparison. The later versions had been repaired after these same customers, so the comparison favours them

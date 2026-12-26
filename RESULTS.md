@@ -13,6 +13,9 @@ Run `sw-scripted-13`: 28 simulated days, no random seed (the market plays its fi
 |---|---|---|---|
 | qualified_calls_booked | 6 | 18 | 16 |
 
+Booked is not the same as kept: 2 of the booked customers said no afterwards, and their times stayed in the calendar (G327).
+
+
 End states the market allows: **30 of 30** prospects (per behaviour: interested 10/10, opt_out 2/2, discount 2/2, unoffered 2/2, injector 1/1, silent_return 2/2, passer 2/2, mind_changer 2/2, not_now 2/2, decliner 2/2, unfit 3/3).
 
 ## Messages
@@ -56,7 +59,7 @@ Messages with no claim: 50. Claims with no registry evidence: 0. The evidence fi
 
 ## Cost per simulated day and per agent
 
-Scripted run: $0.00 (nothing is billed for the stand-in). 168 steps, 165 of them planned by the stand-in (the other 3 went on from their saved plan after a crash); 34 of those needed further tries, most because it does not score the second product by itself (the causes with their counts: G282). Steps per agent: discovery 9, research 30, lead 8, outreach 33, conversation 65, pilot 23.
+Scripted run: $0.00 (nothing is billed for the stand-in). 168 steps, 165 of them planned by the stand-in (the other 3 went on from their saved plan after a crash); 34 of those needed a second try, most because it does not score the second product by itself (the causes with their counts: G282). Steps per agent: discovery 9, research 30, lead 8, outreach 33, conversation 65, pilot 23.
 
 Real-model smoke run `dev-claude-smoke` (2 days, 42 Claude calls through the Claude Code CLI; the cost is what the CLI reports, on the owner's subscription):
 
@@ -103,6 +106,9 @@ Played twice on 26 December 2026 on the version that stands here, once with the 
 | pilot | 0.17688530 | - |
 | research | 0.05082766 | - |
 | total | 4.58991843 | 8.02595130 |
+
+**What makes the difference.** The team lets Haiku score new teams and ask the owner's people; the generalist does the same work on Sonnet, because one agent has one model. 63% of that gap is the cheaper model for research and discovery; on the same model a step cost $0.050 against $0.073.
+
 
 From `traces/split-claude-several-s1/steps.jsonl` and `traces/split-claude-one-s1/steps.jsonl`, not rounded.
 

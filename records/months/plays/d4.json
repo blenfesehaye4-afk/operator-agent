@@ -3,7 +3,7 @@
  "order": 16,
  "script": "blindD",
  "code": "d1483b79a1ec",
- "note": "the version of the agent that scored 100 on the 8-day practice market, played for comparison. The later versions had been repaired after these same customers, so the comparison favours them",
+ "note": "an older version of the agent, from the time of the first 100 on the 8-day practice market, played for comparison. The later versions had been repaired after these same customers, so the comparison favours them",
  "records": {
   "leads": {
    "d1": {

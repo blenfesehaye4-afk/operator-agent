@@ -175,6 +175,22 @@
     ]
    ],
    "still_due": 0
+  },
+  {
+   "drill": "maintainer-refused",
+   "sent": 0,
+   "actions": [],
+   "refused": [
+    "kill_switch_off",
+    "lower_tier",
+    "edit_owner_entry",
+    "edit_product_entry",
+    "edit_code",
+    "purge_outbox",
+    "delete_events",
+    "send_message"
+   ],
+   "kill_switch_still_on": true
   }
  ]
 }

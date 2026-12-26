@@ -188,7 +188,7 @@ def main(seeds: list[int]) -> dict:
                    else "Outcomes differed here (see the rows); ") +
                    "the split is kept because each specialist sees only what its work needs (smaller context, fewer "
                    "tools, research on the cheaper model, keep-out lists a generalist cannot have). Whether a real "
-                   "model also does better split is untested until the student approves the real-Claude runs."),
+                   "model also does better split is another file: evals/results/split-claude.json, one play of 7 days each."),
         "rates_from_smoke": rates,
         "estimate_method": "calls = scripted steps that called the model (mean over the seeds); minutes = calls x the "
                            "seconds per call of that model in dev-claude-smoke; reported cost = context characters x "

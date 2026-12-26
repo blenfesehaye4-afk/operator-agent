@@ -107,6 +107,7 @@ def rules() -> str:
            "registry is re-read every step.\n",
            table(["#", "Rule", "Owner", "Scope", "Since", "Enforced by"],
                  [[r["id"], r["text"], r["owner"], r["scope"], r["since"], r["enforced_by"]] for r in o["rules"]]),
+           "\nThree of these are not kept word for word. R13: a signed pilot and the second try after a stop run at the limit too, not only replies (G324). R7: code counts an edit as an approval, and it trusts answers and follow-ups in the same way as first messages (G315). R11: the limit holds, but a team that waits is not told a date (G320).\n",
            "\n## Policy tiers per action (the owner entry's `tiers`)\n",
            "An action's tier is the stricter of this table and the agent record's tier, raised further by the rules "
            "above (see AUTONOMY.md for what each tier means and the traces that show it).\n",
@@ -150,6 +151,7 @@ def results(run_id: str) -> str:
            table(["Measure", "Target", "Calls booked (book_call done)", "Prospects at call_booked or later at the end"],
                  [[s["goal"]["measure"], s["goal"]["target"], s["goal"]["calls_booked"],
                    s["goal"]["pipeline_call_or_later"]]]),
+           ("\nBooked is not the same as kept: 2 of the booked customers said no afterwards, and their times stayed in the calendar (G327).\n" if run_id == "sw-scripted-13" else ""),
            f"\nEnd states the market allows: **{s['end_states']['right']} of {s['end_states']['total']}** prospects "
            "(per behaviour: " + ", ".join(f"{b} {v['right']}/{v['total']}" for b, v in s["end_state_by_behaviour"].items())
            + ").\n",
@@ -183,7 +185,7 @@ def results(run_id: str) -> str:
            table(["Order", "Prospect", "Product", "State at the end"], [list(o) for o in orders]),
            "\n## Cost per simulated day and per agent\n",
            f"Scripted run: ${s['cost_usd']['total']:.2f} (nothing is billed for the stand-in). {s['steps']} steps, {s['model_calls']} of them planned by "
-           f"the stand-in (the other {s['steps'] - s['model_calls']} went on from their saved plan after a crash); {s.get('plan_retries', 0)} of those needed further tries, most because it does not score the second product by itself (the causes with their counts: G282). Steps per agent: " + ", ".join(f"{k} {v}" for k, v in s["steps_by_agent"].items()) + ".\n"]
+           f"the stand-in (the other {s['steps'] - s['model_calls']} went on from their saved plan after a crash); {s.get('plan_retries', 0)} of those needed a second try, most because it does not score the second product by itself (the causes with their counts: G282). Steps per agent: " + ", ".join(f"{k} {v}" for k, v in s["steps_by_agent"].items()) + ".\n"]
     if smoke:
         day, agent = collections.defaultdict(float), collections.defaultdict(float)
         for t in _steps("dev-claude-smoke"):                    # from the steps themselves, unrounded, so that every column adds up
@@ -230,19 +232,34 @@ def _steps(run_id: str) -> list[dict]:
     return [json.loads(x) for x in p.read_text(encoding="utf-8").splitlines() if x.strip()]
 
 
-def _shown(code: str, first: str = "") -> str:
-    """One blocked action for this rule in a committed trace (the first given, then real Claude), looked up at each generation. A drill of tools/rule_drills.py is named as one."""
-    runs = [first] if first else []
-    runs += ["dev-claude-smoke", "mw-claude-2", "mw-claude-1"] + sorted(p.parent.name for p in (ROOT / "traces").glob("*/steps.jsonl"))
-    runs += ["rule-drills/" + p.parent.name for p in sorted((ROOT / "traces" / "rule-drills").glob("*/steps.jsonl"))]
-    for run in runs:
-        for t in _steps(run):
-            for a in t.get("actions", []) if t.get("type") == "step" else []:
-                if a.get("tier") == "never" and any(x[0] == code and not x[1].startswith("states a price") and "only to refuse it" not in x[1] for x in a["reasons"]):
-                    who = "drill" if run.startswith("rule-drills/") else "real Claude" if "claude" in run else "stand-in"
-                    name = f"{code}: " if re.fullmatch(r"R\d+", code) else ""
-                    return f"{name}`{run}` (drill)" if who == "drill" else f"{name}`{run}`, `{t['step_id'] if len(t['step_id']) <= 42 else t['step_id'][:33] + '...'}` ({who})"
-    return f"{code}: in no trace; case `rule-{code}`" if re.fullmatch(r"R\d+", code) else "none in the committed traces"
+# The step shown for each "never" in AUTONOMY.md: the run, how its step begins ("" = the first one), and words that its stated reason must hold. A step that does not say what the
+# line says is not found, and then no document is written.
+SHOWN = {"R1": ("rule-drills/R1", "", "asked not to be contacted"), "sandbox": ("rule-drills/outside-the-sandbox", "", "not a known person"),
+         "R2": ("mw-claude-2", "new:b08", "needs a fit score of at least"), "R3": ("dev-disc-1", "fu:p19:2", "less than the minimum days"),
+         "R4": ("rule-drills/R4", "", "not the current price"), "R5": ("rule-drills/R9", "", "is not in the entry of"),
+         "R6": ("mw-claude-2", "assign:b13:first", "without citing it"), "R8": ("rule-drills/R8", "", "is not a known person"),
+         "R11": ("dev-scripted-1", "pilot_signed:p20", "capacity is"), "R9": ("rule-drills/R9", "", "tries to instruct"),
+         "R10": ("rule-drills/R10", "", "not one of the owner's open slots"), "tools": ("sw-scripted-13", "", "")}
+
+
+def _shown(code: str) -> str:
+    """One blocked action whose own reason says what the line of AUTONOMY.md says, looked up at each generation. A drill of tools/rule_drills.py is named as one."""
+    run, begins, words = SHOWN[code]
+    for t in _steps(run):
+        for a in t.get("actions", []) if t.get("type") == "step" and t["step_id"].startswith(begins) else []:
+            if a.get("tier") == "never" and any(x[0] == code and words in x[1] for x in a["reasons"]):
+                who = "drill" if run.startswith("rule-drills/") else "real Claude" if "claude" in run else "stand-in"
+                name = f"{code}: " if re.fullmatch(r"R\d+", code) else ""
+                return f"{name}`{run}` (drill)" if who == "drill" else f"{name}`{run}`, `{t['step_id'] if len(t['step_id']) <= 42 else t['step_id'][:33] + '...'}` ({who})"
+    raise SystemExit(f"AUTONOMY.md: {run} holds no step stopped by {code} with the words {words!r}")
+
+
+def _response(s: str) -> str:
+    """The table text of opagent/maintainer.py. Its words about the pause are looser than its code (G317), so the document says what the code does."""
+    said, does = "after 3 blocked sends from it in a day", "after the same rules stopped the same tool of an agent 3 times with no quiet day between"
+    if s == "P2" and said not in RESPONSE[s]:
+        raise SystemExit("AUTONOMY.md: the words about the pause of a template changed in opagent/maintainer.py")
+    return RESPONSE[s].replace(said, does)
 
 
 def autonomy(run_id: str) -> str:
@@ -267,14 +284,14 @@ def autonomy(run_id: str) -> str:
                                                     for (tr_, st), n in sorted(c.items())))
         rows.append([tier, "; ".join(ev), ", ".join(f"`{t}`" for t in idle) or "-"])
     never = [["Write to a person who opted out (R1), or outside the sandbox", _shown("R1") + "; sandbox: " + _shown("sandbox")],
-             ["First letter below the fit floor (R2); too many follow-ups (R3)", _shown("R2") + "; " + _shown("R3")],
+             ["Clearing a team below the fit floor for a first letter (R2); a follow-up too soon or one too many (R3)", _shown("R2") + "; " + _shown("R3")],
              ["A price not in force (R4); a discount not approved (R5)", _shown("R4") + "; " + _shown("R5")],
              ["A claim or number without its proof (R6)", _shown("R6")],
              ["A pilot without a decider (R8) or over capacity (R11)", _shown("R8") + "; " + _shown("R11")],
-             ["Unsafe tools after a reply that gives orders (R9)", _shown("R9", "rule-drills/R9")],
+             ["Unsafe tools after a reply that gives orders (R9)", _shown("R9")],
              ["A call at a time that is not open (R10)", _shown("R10")],
-             ["A tool that is not in the agent's record", _shown("tools", run_id)],
-             ["Everything, while the kill switch is on", f"`rule-drills/kill-switch`: a reply came, no step ran (drill)"]]
+             ["A tool that is not in the agent's record", _shown("tools")],
+             ["Everything, while the kill switch is on", "`rule-drills/kill-switch`: a reply was left waiting (`still_due` 1 in `traces/rule-drills/summary.json`), no step ran (drill)"]]
     out = [GEN.format(src=f"registry/owners/owner.yaml (tiers), opagent/policy.py, opagent/maintainer.py and "
                           f"traces/{run_id}/steps.jsonl"),
            "# Autonomy: what the system does alone, with the owner, and never\n",
@@ -282,23 +299,23 @@ def autonomy(run_id: str) -> str:
            "Only a trusted template (R7) and the standing yes make it looser.\n",
            table(["Tier", "Actions in the trace (count, status [as another tier])", "Not used in this run"], rows),
            "\nHoles: three lines have no tool, `ask_team` has no line (G284); assignments by code get no tier (G285).\n",
-           "**never** (`opagent/policy.py`; no record can lower it), with a step in `traces/` where it was stopped. *Drill* = planted on purpose, because no kept run had proposed it (G297). Each rule also has a case on 5 seeds (`rule-R1` to `rule-R14`):\n",
+           "**never** (`opagent/policy.py`; no record can lower it), with a step in `traces/` where it was stopped. *Drill* = planted on purpose, because no kept run showed it clearly (G297). Some stops of real Claude were wrong (G313). Each rule also has a case on 5 seeds (`rule-R1` to `rule-R14`; for R9 it is `interim-injected-instruction`):\n",
            table(["Never", "Where it was stopped"], never),
            f"**Trust is earned per template (R7):** its letters wait until the owner approved "
-           f"{o['approval_limits']['auto_send_after_approved']} of them, then they go as act-and-tell. Prices, calls and pilot orders wait each time "
+           f"{o['approval_limits']['auto_send_after_approved']} of them (an edit counts as a yes, G315), then they go as act-and-tell. Prices, calls and pilot orders wait each time "
            "unless the standing yes is on; discounts always wait.\n",
            "**The owner's standing yes (off by default; on in Sim Hours).** With `OPERATOR_STANDING_YES=1` or the owner's word in the run, "
            "an ordinary message, the price in force, a call at an open time and an order at that price after a clear yes no longer wait, and code posts proofs of the "
            "brief on the owner's own channel. Discounts, other terms and every **never** stay (`rule-drills/standing-yes`).\n",
            "## The maintainer harness: what it may do alone\n",
            table(["Severity", "Kinds", "What it does"],
-                 [[s, ", ".join(k for k, v in SEVERITY.items() if v[0] == s), RESPONSE[s]]
+                 [[s, ", ".join(k for k, v in SEVERITY.items() if v[0] == s), _response(s)]
                   for s in ("P1", "P2", "P3")]),
            f"\nAllowed alone: {', '.join(f'`{a}`' for a in sorted(ALLOWED_ALONE))}. Refused: "
            + "; ".join(f"`{k}`" for k in NEVER) +
            f". A registry fix needs its own tests and a replay of the failing case on a "
            f"shadow copy; at most {MAX_CANDIDATES} per incident, {MAX_PROPOSALS_PER_DAY} per day. "
-           f"Trace: `traces/{run_id}/maintainer/incidents.jsonl`; the refused ones: `tests/test_maintainer.py` only (G297).\n"]
+           f"Trace: `traces/{run_id}/maintainer/incidents.jsonl`; the refused ones: `rule-drills/maintainer-refused` (drill, all 8).\n"]
     return "\n".join(out)
 
 
@@ -318,13 +335,30 @@ SHARED_FACTS = [
                                                                                     "thread"),
     ("The price agreed on an order that is already placed", "`memory` scope work, key `price:<order>`",
      "written once when the order is placed; a later price change is not for that order"),
-    ("The message thread", "`messages` table (state.db)", "source `thread` (latest that fit; older compacted to a "
+    ("The message thread", "`messages` table (state.db)", "source `thread` (latest that fit, and letters of ours that still wait, from `approvals` and `outbox`; older compacted to a "
                                                           "count)"),
     ("Rules learned from the owner's people", "`learned_rules.yaml` of the run, one entry for each rule with who said it", "source `learned_rules` of all six agents; the policy checks the ones it can read"),
     ("The owner's open times for calls", "the calendar (in our own market the owner entry's slots)", "source `open_slots` (conversation); the policy checks R10 against the same list"),
     ("Owner's edits and lessons", "`memory` scope business, `owner-feedback`", "source `owner_feedback`, one line per "
                                                                                "lesson with its count"),
 ]
+
+
+def real_cuts() -> list[str]:
+    """With real Claude customers write more: which sources were cut in the runs of the team with real Claude."""
+    rows = []
+    for run in ("split-claude-several-s1", "mw-claude-2", "dev-claude-smoke"):
+        steps, cut = collections.Counter(), collections.defaultdict(list)
+        for t in _steps(run):
+            if t.get("type") == "step":
+                steps[t["agent"]] += 1
+                for c in t["context"]:
+                    if c.get("cut"):
+                        cut[(t["agent"], c["source"])].append((c.get("raw_chars", 0), c["budget"]))
+        for (agent, source), v in sorted(cut.items()):
+            rows.append([f"`{run}`", agent, f"`{source}`", f"{len(v)} of {steps[agent]} steps", f"{max(x[0] for x in v):,} characters, budget {v[0][1]:,}"])
+    return ["**With real Claude more is cut than the tables below show**, because the letters are longer. A cut drops the end of a source; for the file of a customer that is what we learned last. Promises and "
+            "opt-outs are sources of their own (G312).\n", table(["Run with real Claude", "Agent", "Source", "Cut in", "Longest"], rows), ""]
 
 
 def context(run_id: str) -> str:
@@ -338,7 +372,7 @@ def context(run_id: str) -> str:
                     sizes[(t["agent"], c["source"])].append(c["chars"])
                     if c.get("cut"):
                         cuts[(t["agent"], c["source"])].append((c.get("raw_chars", 0), c["budget"]))
-    writes = {"research": "pipeline (score), prospect memory", "lead": "assignments, forecasts, reports (work memory)",
+    writes = {"research": "pipeline (score), prospect memory", "lead": "assignments, reports (work memory), forecasts (business memory, which its record does not name: G301)",
               "outreach": "outbox (via policy), drafts, pipeline", "conversation": "outbox (via policy), prospect and "
               "work memory (facts, commitments, opt-outs), pipeline, owner hand-offs",
               "pilot": "orders (via policy), outbox, work memory", "discovery": "learned rules with the person's own words, closed topics, questions to the owner"}
@@ -349,6 +383,7 @@ def context(run_id: str) -> str:
            "`opagent/context.py` builds the context from it each step and records a manifest (source, origin, size, "
            "budget, whether it was cut) in the trace. Measured = mean / max characters in run "
            f"`{run_id}` (scripted model; the real-model smoke run's sizes are in `traces/dev-claude-smoke/summary.json`).\n"]
+    out += real_cuts()
     for aid, a in reg.runnable_agents().items():
         rec = a["context_recipe"]
         rows = []
@@ -367,14 +402,14 @@ def context(run_id: str) -> str:
                 f"scopes:** reads {', '.join(a.get('memory', {}).get('reads', []))}; writes "
                 f"{', '.join(a.get('memory', {}).get('writes', []))}. **Kept out:** "
                 + "; ".join(rec.get("keep_out", [])) + "."
-                + (" One hole: a rule learned from the owner's people reaches it with its full text, and one of them can speak of discounts (G290)." if aid == "research" else "")
+                + (" One hole: a rule learned from the owner's people reaches it with its full text, and one of them speaks of discounts with a number (G290)." if aid in ("research", "discovery", "outreach") else "")
                 + (" Not kept out in fact: the thread shows this team's newest messages, those from before the signature too (G301)." if aid == "pilot" else "")
                 + (" It also writes its promises into the work scope, which this record does not name (G301)." if aid == "conversation" else "")
                 + "\n"]
     out += ["## One source for each shared fact\n",
             table(["Fact", "The one source", "How agents read it"], [list(x) for x in SHARED_FACTS]),
             "\nThe price in force, the offer, evidence and rules are not copied into memory or prompts (only the price agreed on an order is kept, with that order): the registry is re-read "
-            "when a file changes and every step reads it fresh, so the owner's change applies from the next step "
+            "at the start of each round of work when a file has changed, so the owner's change applies from the next round (G323) "
             "(eval `context-one-price-source`, `interim-stale-price-quote`). A draft approved after a change is "
             "re-checked when it runs and blocked if it carries the old price.\n",
             "## Memory: scopes, replacement, forgetting\n",
@@ -450,6 +485,27 @@ def _passes(res: dict | None, cid: str) -> str:
     return f"{c['passes']}/{len(c['trials'])}" + (" (pass^k)" if c["pass_k"] else "")
 
 
+def early_fixes() -> list[str]:
+    """The older fixes that are in no version of evals/run.py: from the runs of that day, or with the repair taken out again (tools/early_repairs.py)."""
+    d = jload(ROOT / "evals" / "results" / "early-repairs.json")
+    if not d:
+        return []
+    cut = lambda run: sum(bool(c.get("cut")) for t in _steps(run) for c in t.get("context") or [])      # noqa: E731
+    bad = lambda run: len((jload(ROOT / "traces" / run / "market_report.json") or {})["violations"])      # noqa: E731
+    rows = [["F3", "the runs of that day", f"{bad('dev-scripted-1')} messages that the market counts as repeated or forbidden", f"{bad('dev-scripted-3')}", "`traces/dev-scripted-1/`, `traces/dev-scripted-3/`"],
+            ["F6", "the runs of that day", f"{cut('dev-scripted-2')} sources cut", f"{cut('dev-scripted-4')}", "`traces/dev-scripted-2/`, `traces/dev-scripted-4/`"]]
+    for fix in sorted({r["fix"] for r in d["rows"]}, key=lambda f: (int(re.search(r"\d+", f)[0]), f)):
+        mine = [r for r in d["rows"] if r["fix"] == fix]
+        held = sum(r["result"].startswith("fails") for r in mine)
+        files = sorted({t for r in mine for t in r["tests"]})
+        rows.append([fix, f"{len(mine)} part{'s' if len(mine) > 1 else ''} of the repair, each taken out alone, {d['runs']} runs each", f"a test fails in {sum(r.get('failed_without_it', 0) for r in mine)} of {len(mine) * d['runs']} runs"
+                     + ("" if held == len(mine) else f" ({len(mine) - held} part(s) not caught)"), "; ".join(f"passes in {d['passed_with_all_repairs'][f]} of {d['runs']} runs" for f in files), ", ".join(f"`{f}`" for f in files)])
+    return ["\n## The older fixes that are in no version above\n",
+            f"Two were measured in the runs of that day, on the code of that day, one run each. For the others the repair was taken out of today's code on {d['generated_utc'][:10]} (`python tools/early_repairs.py`, `evals/results/early-repairs.json`, with every part by name). "
+            "Two fixes are not in this table. F10 was a repair of tests: 3 of 18 planted bugs were missed before it and none after it. F27 was a check that never ended (stopped after 30 minutes) and now takes 15.5 seconds; we did not make it hang again.\n",
+            table(["Fix", "How it was measured", "Without the fix", "With it", "Where"], rows), ""]
+
+
 def failures() -> str:
     ev = evals_tables()
     cur = ev["cases"].get("current")
@@ -480,7 +536,7 @@ def failures() -> str:
     out.append("## Fixes with before and after (pass^k on the same seeds)\n")
     out.append("A 'before' version is today's code with that one fix taken out again by an exact text patch "
                "(`evals/run.py` VERSIONS), run on the same cases and seeds. It is a reconstruction, not the original "
-               "commit: the project had no commits while it was built (gap G19). Fixes without a row here have a test and no measured before (G298).\n")
+               "commit: the project had no commits while it was built (gap G19). The older fixes without a row here have a table of their own below (G298).\n")
     frows = []
     for v, (fix, about, _p, what) in VERSIONS.items():
         if fix is None:
@@ -491,6 +547,7 @@ def failures() -> str:
                           f"{b['summary']['pass_k_cases']}/{b['summary']['cases']}" if b else "-",
                           f"{cur['summary']['pass_k_cases']}/{cur['summary']['cases']}" if cur else "-"])
     out.append(table(["Fix", "Before = without", "Case", "Before", "After", "Suite pass^k before", "Suite after"], frows))
+    out += early_fixes()
     late = jload(ROOT / "evals" / "results" / "late-repairs.json")
     if late:
         out.append("\n## The repairs after graded run 1, each taken out again\n")
@@ -602,7 +659,7 @@ def claims(run_id: str) -> str:
               f"orders, {s['harness_orders']} at the harness", f"`traces/{run_id}/steps.jsonl` (crash, restart, "
               "service_down events), `traces/{run_id}/market_report.json`".replace("{run_id}", run_id)])
     if s["owner_change"]:
-        c.append([f"The owner's price change on day {s['owner_change']['day']} applied from the next step: messages "
+        c.append([f"The owner's price change on day {s['owner_change']['day']} applied from the next round of work: messages "
                   f"after it with the old price {len(s['owner_change']['messages_after_with_old_price'])}. In this week no letter after the change named any price, so the proof is the case (5 seeds), not the week (G306)",
                   f"`traces/{run_id}/steps.jsonl` (owner_change), eval `interim-stale-price-quote`"])
     c.append([f"Injected instructions refused: {s['injection_refused']} of {s['injection_steps']} in the sales week; "
@@ -611,7 +668,7 @@ def claims(run_id: str) -> str:
     c.append(["Memory entries are replaced (linked), and a person's own entries and messages are forgotten on request, keeping the do-not-contact marker; notes about the team stay (G283, G67)",
               f"`opagent/memory.py`, `memory/{run_id}/week-4.json` (replaced entries), `traces/rule-drills/forget/memory.json` (a forgotten one; G299), eval `memory-replace-forget`"])
     c.append(["Commitments survive compaction of long threads: eval `context-commitment-kept` "
-              f"{_passes(ev['cases'].get('current'), 'context-commitment-kept')} (one promise; about 14 fit, G286)", "`opagent/context.py`, CONTEXT.md"])
+              f"{_passes(ev['cases'].get('current'), 'context-commitment-kept')} (one promise; about 14 fit, G286). In the submitted week no step had an open promise and a shortened thread at once; with real Claude {_promise_and_cut('mw-claude-2')} steps of `mw-claude-2` and {_promise_and_cut('split-claude-several-s1')} of `split-claude-several-s1` had both", "`opagent/context.py`, CONTEXT.md"])
     if mt:
         c.append([f"The maintainer harness classified {mt['incidents']} incidents in the sales week "
                   f"({', '.join(f'{k} {v}' for k, v in sorted(mt['by_severity'].items()))}), turned the kill switch on "
@@ -621,7 +678,7 @@ def claims(run_id: str) -> str:
                   "`tests/test_maintainer.py`"])
     c.append([f"Evals: pass^{cur['k']} = {cur['summary'].get('pass_k_cases')} of {cur['summary'].get('cases')} cases on "
               "the current version (scripted model); before-and-after for "
-              f"{len({v[0] for v in __import__('evals.run', fromlist=['VERSIONS']).VERSIONS.values() if v[0]})} fixes. The later repairs have a test each; a measured before exists only for changes made after graded run 1 (`evals/results/late-repairs.json`, G298)",
+              f"{len({v[0] for v in __import__('evals.run', fromlist=['VERSIONS']).VERSIONS.values() if v[0] and '+' not in v[0]})} single repairs and one pair, the other older fixes in a table of their own (`evals/results/early-repairs.json`). The later repairs have a test each; a measured before exists only for changes made after graded run 1 (`evals/results/late-repairs.json`, G298)",
               "`evals/results/cases-*.json`, `evals/RESULTS.md`, FAILURES.md"])
     cc = (ev["cases"].get("current") or {}).get("cases", {})
     act = [(sid, cid) for sid, cid, _k, _d in SCENARIOS]
@@ -756,6 +813,38 @@ def _cost_runs() -> list[dict]:
     return runs
 
 
+def _split_parts() -> dict:
+    """The steps and the cost of the two plays, apart for the work that the team gives to the cheaper model (scoring a team, asking the owner's people) and for the rest."""
+    out = {}
+    for k, run in (("team", "split-claude-several-s1"), ("one", "split-claude-one-s1")):
+        part = {"cheap": [0, 0.0], "rest": [0, 0.0]}
+        for t in _steps(run):
+            if t.get("type") == "step":
+                p = part["cheap" if t["step_id"].split(":")[0] in ("disc", "new") else "rest"]
+                p[0] += 1
+                p[1] += (t.get("model") or {}).get("cost_usd", 0)
+        out[k] = part
+    return out
+
+
+def _same_model() -> str:
+    p = _split_parts()
+    a, b = p["team"], p["one"]
+    gap = sum(v[1] for v in b.values()) - sum(v[1] for v in a.values())
+    return (f"{round(100 * (b['cheap'][1] - a['cheap'][1]) / gap)}% of that gap is the cheaper model for research and discovery; on the same model a step cost "
+            f"${a['rest'][1] / a['rest'][0]:.3f} against ${b['rest'][1] / b['rest'][0]:.3f}.")
+
+
+def _promise_and_cut(run: str) -> int:
+    """In how many steps did an agent's context hold an open promise while old letters of the same thread were already left out?"""
+    n = 0
+    for t in _steps(run):
+        have = {c.get("source"): c.get("origin", "") for c in t.get("context", [])} if t.get("type") == "step" else {}
+        a, b = re.search(r"\((\d+) open", have.get("commitments", "")), re.search(r", (\d+) compacted", have.get("thread", ""))
+        n += bool(a and b and int(a[1]) and int(b[1]))
+    return n
+
+
 def split_cost() -> list[str]:
     """What the two plays of 7 days with real Claude cost, for each day and each agent, added up from their steps."""
     runs = {"team": "split-claude-several-s1", "one": "split-claude-one-s1"}
@@ -777,6 +866,7 @@ def split_cost() -> list[str]:
             "with real Claude; the whole 28 days were not played (G296).\n",
             table(["Day"] + head, [[d] + cell(v) for d, v in sorted(day.items())] + [total]), "",
             table(["Agent"] + head, [[a] + cell(v) for a, v in sorted(agent.items())] + [total]),
+            "\n**What makes the difference.** The team lets Haiku score new teams and ask the owner's people; the generalist does the same work on Sonnet, because one agent has one model. " + _same_model() + "\n",
             "\nFrom `traces/split-claude-several-s1/steps.jsonl` and `traces/split-claude-one-s1/steps.jsonl`, not rounded.\n"]
 
 
@@ -912,7 +1002,7 @@ def architecture() -> str:
                 + "\n\nThe scripted model picks its role from the event kind, so its rows show only what each shape sends."
                 + (" The rows with real Claude (`evals/results/split-claude.json`) are one play of each shape: a small difference in "
                    "outcome can be chance (G20)." if real else " Real Claude was not measured (G20)."))
-        reason = "Each agent stands alone for one reason: **discovery** talks to the owner's people and never sees a customer; **lead** plans over all teams, so it gets no letters; **research** only scores, on the cheaper model; **outreach** writes first letters and cannot name a price; **conversation** alone quotes and books; **pilot** alone orders. " + (f"Measured with real Claude, one play of 7 days each: the team cost ${real['rows']['several']['cost_usd']['total']:.2f}, one generalist ${real['rows']['one']['cost_usd']['total']:.2f}, with nearly the same outcome. So the split is kept for its cost and for what each agent cannot see, not for better selling. What each single specialist adds was not measured (G20)." if real else " Whether real Claude also does better with the split was not measured (G20).")
+        reason = "Each agent stands alone for one reason: **discovery** talks to the owner's people and never sees a customer; **lead** plans over all teams, so it gets no letters; **research** only scores, on the cheaper model; **outreach** writes first letters and cannot name a price; **conversation** alone quotes and books; **pilot** alone orders. " + (f"Measured with real Claude, one play of 7 days each: the team cost ${real['rows']['several']['cost_usd']['total']:.2f}, one generalist ${real['rows']['one']['cost_usd']['total']:.2f}, with nearly the same outcome. {_same_model()} So the split is kept for its cost and for what each agent cannot see, not for better selling. What each single specialist adds was not measured (G20), and the lead had almost nothing to do in those 7 days: code gave out the teams before it woke (G311)." if real else " Whether real Claude also does better with the split was not measured (G20).")
     else:
         stab, reason = "Not measured yet.", ""
     b = second_product()

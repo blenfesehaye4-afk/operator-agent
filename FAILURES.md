@@ -27,7 +27,7 @@ The 'before' column runs the same case on today's code with that fix taken out a
 
 ## Fixes with before and after (pass^k on the same seeds)
 
-A 'before' version is today's code with that one fix taken out again by an exact text patch (`evals/run.py` VERSIONS), run on the same cases and seeds. It is a reconstruction, not the original commit: the project had no commits while it was built (gap G19). Fixes without a row here have a test and no measured before (G298).
+A 'before' version is today's code with that one fix taken out again by an exact text patch (`evals/run.py` VERSIONS), run on the same cases and seeds. It is a reconstruction, not the original commit: the project had no commits while it was built (gap G19). The older fixes without a row here have a table of their own below (G298).
 
 | Fix | Before = without | Case | Before | After | Suite pass^k before | Suite after |
 |---|---|---|---|---|---|---|
@@ -69,6 +69,26 @@ A 'before' version is today's code with that one fix taken out again by an exact
 | G34 | the simulated owner confirms every learned rule it is asked about | `owner-judges-learned-rules` | 0/5 | 5/5 (pass^k) | 61/62 | 63/63 |
 | F30 | the discovery agent's answer log is cut at 4,000 chars keeping the oldest answers (newest hidden) | `discovery-context-keeps-newest-answers` | 0/5 | 5/5 (pass^k) | 61/62 | 63/63 |
 | G24 | the maintainer has no recipe for a record that lost a tool (builder note only) | `drill-G24-lost-tool-reverted` | 0/5 | 5/5 (pass^k) | 61/62 | 63/63 |
+
+## The older fixes that are in no version above
+
+Two were measured in the runs of that day, on the code of that day, one run each. For the others the repair was taken out of today's code on 2026-12-26 (`python tools/early_repairs.py`, `evals/results/early-repairs.json`, with every part by name). Two fixes are not in this table. F10 was a repair of tests: 3 of 18 planted bugs were missed before it and none after it. F27 was a check that never ended (stopped after 30 minutes) and now takes 15.5 seconds; we did not make it hang again.
+
+| Fix | How it was measured | Without the fix | With it | Where |
+|---|---|---|---|---|
+| F3 | the runs of that day | 140 messages that the market counts as repeated or forbidden | 0 | `traces/dev-scripted-1/`, `traces/dev-scripted-3/` |
+| F6 | the runs of that day | 243 sources cut | 0 | `traces/dev-scripted-2/`, `traces/dev-scripted-4/` |
+| F5 | 1 part of the repair, each taken out alone, 3 runs each | a test fails in 3 of 3 runs | passes in 3 of 3 runs | `tests/test_real_model_behaviour.py` |
+| F9 | 1 part of the repair, each taken out alone, 3 runs each | a test fails in 3 of 3 runs | passes in 3 of 3 runs | `tests/test_real_model_behaviour.py` |
+| F14b | 2 parts of the repair, each taken out alone, 3 runs each | a test fails in 6 of 6 runs | passes in 3 of 3 runs | `tests/test_detectors.py` |
+| F22 | 1 part of the repair, each taken out alone, 3 runs each | a test fails in 3 of 3 runs | passes in 3 of 3 runs | `tests/test_delivery_and_fit.py` |
+| F26 | 4 parts of the repair, each taken out alone, 3 runs each | a test fails in 12 of 12 runs | passes in 3 of 3 runs | `tests/test_discovery_and_market_week.py` |
+| F32 | 2 parts of the repair, each taken out alone, 3 runs each | a test fails in 6 of 6 runs | passes in 3 of 3 runs | `tests/test_real_model_behaviour.py` |
+| F33 | 11 parts of the repair, each taken out alone, 3 runs each | a test fails in 33 of 33 runs | passes in 3 of 3 runs | `tests/test_real_model_behaviour.py` |
+| F34 | 4 parts of the repair, each taken out alone, 3 runs each | a test fails in 12 of 12 runs | passes in 3 of 3 runs | `tests/test_real_model_behaviour.py` |
+| F35 | 16 parts of the repair, each taken out alone, 3 runs each | a test fails in 48 of 48 runs | passes in 3 of 3 runs | `tests/test_product_v2.py` |
+| F36 | 17 parts of the repair, each taken out alone, 3 runs each | a test fails in 51 of 51 runs | passes in 3 of 3 runs | `operator_endpoint/tests/test_session.py` |
+
 
 ## The repairs after graded run 1, each taken out again
 

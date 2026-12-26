@@ -5,6 +5,16 @@
 
 For every agent: what enters its context, from where, in what form and size budget (characters), what it may write back, and what is kept out. The recipe is one field of the agent's record; `opagent/context.py` builds the context from it each step and records a manifest (source, origin, size, budget, whether it was cut) in the trace. Measured = mean / max characters in run `sw-scripted-13` (scripted model; the real-model smoke run's sizes are in `traces/dev-claude-smoke/summary.json`).
 
+**With real Claude more is cut than the tables below show**, because the letters are longer. A cut drops the end of a source; for the file of a customer that is what we learned last. Promises and opt-outs are sources of their own (G312).
+
+| Run with real Claude | Agent | Source | Cut in | Longest |
+|---|---|---|---|---|
+| `split-claude-several-s1` | conversation | `prospect_file` | 9 of 58 steps | 2,560 characters, budget 1,800 |
+| `split-claude-several-s1` | pilot | `order` | 1 of 4 steps | 1,977 characters, budget 1,300 |
+| `mw-claude-2` | conversation | `prospect_file` | 7 of 67 steps | 1,738 characters, budget 1,400 |
+| `mw-claude-2` | discovery | `learned_rules` | 2 of 14 steps | 2,613 characters, budget 2,600 |
+| `dev-claude-smoke` | conversation | `prospect_file` | 2 of 10 steps | 1,687 characters, budget 1,400 |
+
 ## conversation (v6, extends prospect-facing)
 
 | Source | Form | Budget | Measured mean / max | Cut in this run |
@@ -34,7 +44,7 @@ In the run versions v6, v7, v8 were in force: the drill puts in a bad record and
 | `staff_answers` | table | 10000 | 3188 / 5194 | 0 |
 | `learned_rules` | table | 2600 | 911 / 1345 | 0 |
 
-Total budget 15400. **Writes back:** learned rules with the person's own words, closed topics, questions to the owner. **Memory scopes:** reads business; writes business. **Kept out:** prospects, threads and prices (it talks only to the owner's people).
+Total budget 15400. **Writes back:** learned rules with the person's own words, closed topics, questions to the owner. **Memory scopes:** reads business; writes business. **Kept out:** prospects, threads and prices (it talks only to the owner's people). One hole: a rule learned from the owner's people reaches it with its full text, and one of them speaks of discounts with a number (G290).
 
 ## lead (v4)
 
@@ -48,7 +58,7 @@ Total budget 15400. **Writes back:** learned rules with the person's own words, 
 | `cost_today` | full | 300 | 37 / 37 | 0 |
 | `learned_rules` | live | 5500 | 1829 / 1834 | 0 |
 
-Total budget 13700. **Writes back:** assignments, forecasts, reports (work memory). **Memory scopes:** reads work, business; writes work. **Kept out:** full message threads (it plans; it does not write to prospects); prospects' personal notes.
+Total budget 13700. **Writes back:** assignments, reports (work memory), forecasts (business memory, which its record does not name: G301). **Memory scopes:** reads work, business; writes work. **Kept out:** full message threads (it plans; it does not write to prospects); prospects' personal notes.
 
 ## outreach (v4, extends prospect-facing)
 
@@ -63,7 +73,7 @@ Total budget 13700. **Writes back:** assignments, forecasts, reports (work memor
 | `owner_feedback` | summary | 1000 | 353 / 477 | 0 |
 | `learned_rules` | live | 7500 | 1827 / 1834 | 0 |
 
-In the run versions v4, v5, v6 were in force: the drill puts in a bad record and the maintainer takes it back to this one. Total budget 21200. **Writes back:** outbox (via policy), drafts, pipeline. **Memory scopes:** reads prospect, business; writes prospect. **Kept out:** other prospects' files and threads; prices (first messages carry no price); traces and cost figures.
+In the run versions v4, v5, v6 were in force: the drill puts in a bad record and the maintainer takes it back to this one. Total budget 21200. **Writes back:** outbox (via policy), drafts, pipeline. **Memory scopes:** reads prospect, business; writes prospect. **Kept out:** other prospects' files and threads; prices (first messages carry no price); traces and cost figures. One hole: a rule learned from the owner's people reaches it with its full text, and one of them speaks of discounts with a number (G290).
 
 ## pilot (v6)
 
@@ -89,7 +99,7 @@ Total budget 26500. **Writes back:** orders (via policy), outbox, work memory. *
 | `prospect_profile` | full | 1800 | 310 / 346 | 0 |
 | `learned_rules` | live | 5500 | 922 / 1827 | 0 |
 
-Total budget 10000. **Writes back:** pipeline (score), prospect memory. **Memory scopes:** reads prospect; writes prospect. **Kept out:** prices and discounts (not needed to score fit); other prospects; message threads. One hole: a rule learned from the owner's people reaches it with its full text, and one of them can speak of discounts (G290).
+Total budget 10000. **Writes back:** pipeline (score), prospect memory. **Memory scopes:** reads prospect; writes prospect. **Kept out:** prices and discounts (not needed to score fit); other prospects; message threads. One hole: a rule learned from the owner's people reaches it with its full text, and one of them speaks of discounts with a number (G290).
 
 ## One source for each shared fact
 
@@ -102,12 +112,12 @@ Total budget 10000. **Writes back:** pipeline (score), prospect memory. **Memory
 | What a person said, asked for, whether they opted out | `memory` scope prospect (state.db) | source `prospect_file`; the policy's R1 check reads `contact_status` |
 | What we promised (commitments) | `memory` scope work, keys `commitment:n` | source `commitments`, never the thread |
 | The price agreed on an order that is already placed | `memory` scope work, key `price:<order>` | written once when the order is placed; a later price change is not for that order |
-| The message thread | `messages` table (state.db) | source `thread` (latest that fit; older compacted to a count) |
+| The message thread | `messages` table (state.db) | source `thread` (latest that fit, and letters of ours that still wait, from `approvals` and `outbox`; older compacted to a count) |
 | Rules learned from the owner's people | `learned_rules.yaml` of the run, one entry for each rule with who said it | source `learned_rules` of all six agents; the policy checks the ones it can read |
 | The owner's open times for calls | the calendar (in our own market the owner entry's slots) | source `open_slots` (conversation); the policy checks R10 against the same list |
 | Owner's edits and lessons | `memory` scope business, `owner-feedback` | source `owner_feedback`, one line per lesson with its count |
 
-The price in force, the offer, evidence and rules are not copied into memory or prompts (only the price agreed on an order is kept, with that order): the registry is re-read when a file changes and every step reads it fresh, so the owner's change applies from the next step (eval `context-one-price-source`, `interim-stale-price-quote`). A draft approved after a change is re-checked when it runs and blocked if it carries the old price.
+The price in force, the offer, evidence and rules are not copied into memory or prompts (only the price agreed on an order is kept, with that order): the registry is re-read at the start of each round of work when a file has changed, so the owner's change applies from the next round (G323) (eval `context-one-price-source`, `interim-stale-price-quote`). A draft approved after a change is re-checked when it runs and blocked if it carries the old price.
 
 ## Memory: scopes, replacement, forgetting
 

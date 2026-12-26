@@ -2,6 +2,18 @@
 
 # The operator agent (TRP2 Week 3)
 
+**The best proof for each rubric row, with its exact path** (this repository has thousands of files; these are the ones to open):
+
+| Rubric row | Document | Files that prove it |
+|---|---|---|
+| Architecture | `ARCHITECTURE.md` | `registry/agents/lead.yaml`, `registry/agents/conversation.yaml`, `registry/owners/owner.yaml`, `registry/products/v3/delivery-harness.yaml`, `registry/schemas/agent.schema.json`, `opagent/executor.py`, `evals/results/split-claude.json` (one agent against the team, real Claude) |
+| Context architecture | `CONTEXT.md` | `opagent/context.py`, `traces/sw-scripted-13/steps.jsonl` (what went into each step), `traces/split-claude-several-s1/steps.jsonl` (real Claude) |
+| Memory and persistence | `ARCHITECTURE.md`, "Persistence and resume" | `memory/sw-scripted-13/week-4.json`, `memory/split-claude-several-s1/week-1.json`, `opagent/memory.py`, `opagent/store.py`, `traces/sw-scripted-13/steps.jsonl` (3 crashes and restarts), `traces/rule-drills/forget/memory.json` |
+| Validation and tests | `FAILURES.md`, `RESULTS.md` | `evals/cases.py`, `evals/results/cases-current.json`, `evals/results/early-repairs.json`, `evals/results/late-repairs.json`, `evals/results/pytest.json` |
+| Control and truth | `AUTONOMY.md`, `OFFER.md`, `RULES.md` | `opagent/policy.py`, `traces/sw-scripted-13/steps.jsonl`, `traces/rule-drills/summary.json` |
+| Cost and claims | `CLAIMS.md`, `RESULTS.md` | `records/graded-market/cost-run-2.json`, `traces/split-claude-several-s1/summary.json`, `docs/KNOWN_GAPS.md` |
+| Who did what; how it is built | `CONTRIBUTION.md`, `IMPLEMENTATION.md` | `docs/DECISIONS.md`, `docs/BUILD_LOG.md` |
+
 ## Start here
 
 **What this is.** A team of agents that sells a developer's Week 2 delivery harness to small software teams, under the
@@ -27,6 +39,8 @@ grade does not count (G292). The only score on a market it had not seen is the 5
 `records/graded-market/README.md`.
 
 **Be clear about the evidence.** The 28-day sales-week figures in this repository come from runs with a rule-based stand-in model, not from Claude. Real Claude has played 29 practice markets that we wrote ourselves, where models also play the customers, the owner and the owner's staff (`records/practice-weeks/`, with every mail): 6 on a market the agent was built with, 12 on markets nobody here had read before, and 11 replays after a fix, which show only that the fix works. On the 12 unseen ones together: 162 customers, 85 ended in the best state the market allows, 26 in another allowed one and **51 in one that is not allowed**; 31 pilots and 16 calls; 43 of 48 hidden rules found, and **6 times a hidden rule was broken**; 0 messages to somebody who had opted out. The longest unseen market had 28 days. The checker is ours too, so this is practice and not a grade. Before these there were a 2-day smoke run (42 calls), one fit measurement (40 calls), a first week that crashed on day 6 (`mw-claude-1`) and a week after its fix with 15 calls and no pilot (`mw-claude-2`). On 26 December it also played the first 7 days of our own sales week twice, once with the team and once with one agent (`evals/results/split-claude.json`); the months of 28 days are in `records/months/README.md`. The stand-in was tuned on our own market; the blind market it was not tuned on is reported in CLAIMS.md and evals/RESULTS.md. Read the known gaps in CLAIMS.md before any figure.
+
+**Who did what:** `CONTRIBUTION.md` (the student, Claude Code, the other models). **How it is built:** `IMPLEMENTATION.md` (one letter from beginning to end, and where each part lives).
 
 **Open these first:**
 1. `CLAIMS.md`: every claim with the file behind it, the known gaps with counts, and the note to the owner.
@@ -96,5 +110,5 @@ Claude has played are the practice markets in `records/practice-weeks/`, through
   engineering and compaction from Anthropic (2025); the maintainer's shadow test and revoke-to-builder come from the
   student's Week 2 dark-factory harness and the tutor's guidance.
 - **Own work:** all code in `opagent/`, `sim/`, `evals/`, `tools/`, the registries, the market and the interim world
-  were written for this project (with Claude Code as the coding assistant; the student is responsible for checking every claim before submitting).
-  The Week 2 harness is referenced as evidence only; none of its code is copied here.
+  were written for this project (with Claude Code as the coding assistant; the student is responsible for checking every claim before submitting). `CONTRIBUTION.md` says who decided and did what.
+  From the student's own Week 2 code only the signed webhooks and the client for tools were taken over, into `operator_endpoint/` (its README, "Credit"); otherwise the Week 2 harness is only referenced as evidence.

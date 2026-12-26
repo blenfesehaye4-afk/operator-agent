@@ -110,9 +110,26 @@ DRILLS = [
 ]
 
 
+def maintainer() -> dict:
+    """What the maintainer may never do, each tried once: every one is refused and traced, and the kill switch stays on."""
+    from opagent.maintainer import NEVER, Maintainer
+    env, out = Env(1), OUT / "maintainer-refused"
+    try:
+        env.op.kill("owner")
+        m, inc = Maintainer("eval", env.tmp / "work", env.tmp / "traces" / "eval", env.tmp), {"id": "INC-drill", "actions": []}
+        done = [a for a in NEVER if m.do(env.op, inc, a)]
+        lines = [{**t, "run_id": "rule-drills/maintainer-refused"} for t in env.op.tr.read()]
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "steps.jsonl").write_text("".join(json.dumps(t, ensure_ascii=False) + "\n" for t in lines), encoding="utf-8", newline="\n")
+        return {"drill": "maintainer-refused", "sent": len(env.inbox), "actions": done, "refused": [t["action"] for t in lines if t.get("kind") == "maintainer_refused"],
+                "kill_switch_still_on": bool(env.op.s.get_control("kill_switch"))}
+    finally:
+        env.close()
+
+
 def main() -> list[dict]:
     shutil.rmtree(OUT, ignore_errors=True)
-    out = [play(n, a, plan, begin, stage, *pid) for n, a, plan, begin, stage, *pid in DRILLS]
+    out = [play(n, a, plan, begin, stage, *pid) for n, a, plan, begin, stage, *pid in DRILLS] + [maintainer()]
     (OUT / "summary.json").write_text(json.dumps({"what": "planted bad proposals, one for each drill, through the real executor; not part of the sales week", "drills": out}, indent=1) + "\n", encoding="utf-8", newline="\n")
     return out
 
