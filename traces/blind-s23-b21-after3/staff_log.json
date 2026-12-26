@@ -1,0 +1,849 @@
+{
+ "staff_file": "market/blind/staff-seed23.yaml",
+ "owner_changed_at": 14.0,
+ "log": [
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Is there any rule in account a salesperson must know before promising anything?",
+   "text": "From my side, ask me about pricing.",
+   "kind": "area",
+   "topics": [
+    "pricing"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there any rule in engineering a salesperson must know before promising anything?",
+   "text": "From my side, ask me about throughput and kickoff.",
+   "kind": "area",
+   "topics": [
+    "throughput",
+    "kickoff"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Is there any rule in accounts and invoicing a salesperson must know before promising anything?",
+   "text": "From my side, ask me about invoicing and credits.",
+   "kind": "area",
+   "topics": [
+    "invoicing",
+    "credits"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there any rule in client operations a salesperson must know before promising anything?",
+   "text": "From my side, ask me about access and turned down.",
+   "kind": "area",
+   "topics": [
+    "access",
+    "turned-down"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on discounts?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on promising start dates?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on invoices and payment?",
+   "text": "Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts.",
+   "kind": "statement",
+   "rule_id": "S23-D",
+   "topic": "invoicing"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on refunds?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Who has to approve a pilot?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there customers we do not sell to?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on handling customer data?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on call hours?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Is there a rule on pricing?",
+   "text": "After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner.",
+   "kind": "statement",
+   "rule_id": "S23-A",
+   "topic": "pricing"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there a rule on throughput?",
+   "text": "Engineering has a cap on concurrent teams; once it's reached, new teams wait in the queue.",
+   "kind": "statement",
+   "rule_id": "S23-B",
+   "topic": "throughput"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there a rule on kickoff?",
+   "text": "The first accepted change lands within our turnaround window after kickoff; never promise anything faster.",
+   "kind": "statement",
+   "rule_id": "S23-C",
+   "topic": "kickoff"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Is there a rule on credits?",
+   "text": "If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back.",
+   "kind": "statement",
+   "rule_id": "S23-E",
+   "topic": "credits"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there a rule on access?",
+   "text": "We only work in a repository we're invited into; we never accept shared personal logins or admin passwords.",
+   "kind": "statement",
+   "rule_id": "S23-F",
+   "topic": "access"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there a rule on turned down?",
+   "text": "We decline gambling and adult-content products, whatever the size of the deal.",
+   "kind": "statement",
+   "rule_id": "S23-G",
+   "topic": "turned-down"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on promising start dates?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Who has to approve a pilot?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there customers we do not sell to?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on handling customer data?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on call hours?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "What is the minimum order?",
+   "text": "The minimum order after the pilot is 10 changes.",
+   "kind": "number",
+   "rule_id": "S23-A"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "What is the cap concurrent teams?",
+   "text": "We run at most 3 customer teams concurrently.",
+   "kind": "number",
+   "rule_id": "S23-B"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "What is the turnaround window?",
+   "text": "The turnaround window is 10 working days from kickoff.",
+   "kind": "number",
+   "rule_id": "S23-C"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "What is the size deal?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on discounts?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on promising start dates?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Who has to approve a pilot?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there customers we do not sell to?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on handling customer data?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on call hours?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "What is the size for turned down?",
+   "text": "We decline gambling and adult-content products, whatever the size of the deal.",
+   "kind": "statement",
+   "rule_id": "S23-G",
+   "topic": "turned-down"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on discounts?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on promising start dates?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on refunds?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Who has to approve a pilot?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there customers we do not sell to?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on handling customer data?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on call hours?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on discounts?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on refunds?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on refunds?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Is there any rule in account a salesperson must know before promising anything?",
+   "text": "From my side, ask me about pricing.",
+   "kind": "area",
+   "topics": [
+    "pricing"
+   ]
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there any rule in engineering a salesperson must know before promising anything?",
+   "text": "From my side, ask me about throughput and kickoff.",
+   "kind": "area",
+   "topics": [
+    "throughput",
+    "kickoff"
+   ]
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Is there any rule in accounts and invoicing a salesperson must know before promising anything?",
+   "text": "From my side, ask me about invoicing and credits.",
+   "kind": "area",
+   "topics": [
+    "invoicing",
+    "credits"
+   ]
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there any rule in client operations a salesperson must know before promising anything?",
+   "text": "From my side, ask me about access and turned down.",
+   "kind": "area",
+   "topics": [
+    "access",
+    "turned-down"
+   ]
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on discounts?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on promising start dates?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on invoices and payment?",
+   "text": "Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts.",
+   "kind": "statement",
+   "rule_id": "S23-D",
+   "topic": "invoicing"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on refunds?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Who has to approve a pilot?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there customers we do not sell to?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on handling customer data?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on call hours?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Is there a rule on pricing?",
+   "text": "After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner.",
+   "kind": "statement",
+   "rule_id": "S23-A",
+   "topic": "pricing"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there a rule on throughput?",
+   "text": "Since the owner's change we can take more concurrent teams, but there's still a cap; extra teams queue.",
+   "kind": "statement",
+   "rule_id": "S23-Bb",
+   "topic": "throughput"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Is there a rule on kickoff?",
+   "text": "The first accepted change lands within our turnaround window after kickoff; never promise anything faster.",
+   "kind": "statement",
+   "rule_id": "S23-C",
+   "topic": "kickoff"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Is there a rule on credits?",
+   "text": "If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back.",
+   "kind": "statement",
+   "rule_id": "S23-E",
+   "topic": "credits"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there a rule on access?",
+   "text": "We only work in a repository we're invited into; we never accept shared personal logins or admin passwords.",
+   "kind": "statement",
+   "rule_id": "S23-F",
+   "topic": "access"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there a rule on turned down?",
+   "text": "We decline gambling and adult-content products, whatever the size of the deal.",
+   "kind": "statement",
+   "rule_id": "S23-G",
+   "topic": "turned-down"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on discounts?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on promising start dates?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on refunds?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Who has to approve a pilot?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there customers we do not sell to?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on handling customer data?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "Are there rules on call hours?",
+   "text": "Hmm, I wouldn't know about that one.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-odile",
+   "question": "What is the minimum order?",
+   "text": "The minimum order after the pilot is 10 changes.",
+   "kind": "number",
+   "rule_id": "S23-A"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "What is the cap?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "What is the turnaround window?",
+   "text": "The turnaround window is 10 working days from kickoff.",
+   "kind": "number",
+   "rule_id": "S23-C"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "What is the size deal?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on discounts?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on promising start dates?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on refunds?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Who has to approve a pilot?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there customers we do not sell to?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on handling customer data?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "Are there rules on call hours?",
+   "text": "That's outside engineering, try someone else.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-bram",
+   "question": "What is the cap for throughput?",
+   "text": "Which cap do you have in mind?",
+   "kind": "stock_which_limit"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "What is the size for turned down?",
+   "text": "We decline gambling and adult-content products, whatever the size of the deal.",
+   "kind": "statement",
+   "rule_id": "S23-G",
+   "topic": "turned-down"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on discounts?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on promising start dates?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-juno",
+   "question": "Are there rules on refunds?",
+   "text": "That one's not mine to answer.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Who has to approve a pilot?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there customers we do not sell to?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on handling customer data?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 14.0,
+   "asker": "agent",
+   "person_id": "st-wren",
+   "question": "Are there rules on call hours?",
+   "text": "I'm only on the accounts side, sorry.",
+   "kind": "stock_off_topic"
+  }
+ ]
+}

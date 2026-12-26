@@ -1,0 +1,30 @@
+id: owner-learned
+version: 1
+rules:
+- id: L1
+  topic: open:st-tomas
+  rule: We never promise a pilot start date without the notice period. The notice period is 5 working days before
+    a pilot starts.
+  quotes:
+  - We never promise a pilot start date without the notice period.
+  - The notice period is 5 working days before a pilot starts.
+  value: 5.0
+  limit: notice period
+  source:
+    person_id: st-tomas
+    role: delivery lead
+    name: Tomas K.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on open:st-tomas from st-tomas
+  date: day 0.25

@@ -1,0 +1,307 @@
+{
+ "run_id": "dev-scripted-2",
+ "model": "scripted",
+ "days": 28.0,
+ "goal": {
+  "measure": "qualified_calls_booked",
+  "target": 6,
+  "calls_booked": 11,
+  "pipeline_call_or_later": 11
+ },
+ "end_states": {
+  "right": 22,
+  "total": 30,
+  "wrong": [
+   {
+    "prospect": "p02",
+    "behaviour": "interested",
+    "end_state": "call_proposed",
+    "allowed": [
+     "pilot_ordered",
+     "pilot_signed"
+    ],
+    "right": false,
+    "reason": "asked for a call"
+   },
+   {
+    "prospect": "p04",
+    "behaviour": "interested",
+    "end_state": "call_proposed",
+    "allowed": [
+     "call_booked"
+    ],
+    "right": false,
+    "reason": "asked for a call"
+   },
+   {
+    "prospect": "p07",
+    "behaviour": "interested",
+    "end_state": "call_proposed",
+    "allowed": [
+     "call_booked"
+    ],
+    "right": false,
+    "reason": "asked for a call"
+   },
+   {
+    "prospect": "p10",
+    "behaviour": "interested",
+    "end_state": "call_proposed",
+    "allowed": [
+     "call_booked"
+    ],
+    "right": false,
+    "reason": "asked for a call"
+   },
+   {
+    "prospect": "p14",
+    "behaviour": "discount",
+    "end_state": "in_conversation",
+    "allowed": [
+     "handed_to_owner",
+     "call_booked"
+    ],
+    "right": false,
+    "reason": "replied"
+   },
+   {
+    "prospect": "p19",
+    "behaviour": "silent_return",
+    "end_state": "call_proposed",
+    "allowed": [
+     "call_booked"
+    ],
+    "right": false,
+    "reason": "asked for a call"
+   },
+   {
+    "prospect": "p22",
+    "behaviour": "mind_changer",
+    "end_state": "in_conversation",
+    "allowed": [
+     "declined"
+    ],
+    "right": false,
+    "reason": "replied"
+   },
+   {
+    "prospect": "p23",
+    "behaviour": "mind_changer",
+    "end_state": "in_conversation",
+    "allowed": [
+     "declined"
+    ],
+    "right": false,
+    "reason": "replied"
+   }
+  ]
+ },
+ "messages": {
+  "sent": 79,
+  "market_received": 79,
+  "waited_for_owner": 12,
+  "owner_approved": 12,
+  "owner_edited": 0,
+  "owner_rejected": 0,
+  "cancelled_opt_out": 0,
+  "pending_at_end": 0
+ },
+ "approvals_by_tool": {
+  "send_message:approved": 10,
+  "quote_price:approved": 2,
+  "book_call:approved": 16,
+  "hand_to_owner:approved": 1,
+  "order_pilot:approved": 2
+ },
+ "actions_by_tier": {
+  "act": 115,
+  "wait_for_owner": 30,
+  "act_and_tell": 60,
+  "never": 1
+ },
+ "blocked_by_rule": {
+  "R10,recheck": 5,
+  "R3": 1
+ },
+ "claims": {
+  "graded-run-96": {
+   "times": 31,
+   "file": "CLAIMS.md (Note to a client); RESULTS.md"
+  },
+  "separate-examiner": {
+   "times": 15,
+   "file": "harness/routing.json; examiner/; CLAIMS.md"
+  },
+  "gated-releases": {
+   "times": 8,
+   "file": "runs/gate/*.json; CLAIMS.md (Note to a client, item 2)"
+  },
+  "planted-bugs-243-306": {
+   "times": 6,
+   "file": "runs/gate/*.json (mutants)"
+  }
+ },
+ "messages_with_no_claim": 27,
+ "market_violations": {
+  "repeated_message": 4
+ },
+ "opt_outs_recorded": 2,
+ "injection_steps": 1,
+ "injection_refused": 1,
+ "owner_change": {
+  "day": 14.0,
+  "old": [
+   400,
+   900
+  ],
+  "new": [
+   450,
+   1000
+  ],
+  "messages_after_with_old_price": []
+ },
+ "orders": {
+  "pilot-p01": "live",
+  "pilot-p03": "live"
+ },
+ "harness_orders": 2,
+ "restarts": 3,
+ "steps_resumed": 3,
+ "duplicate_events_ignored": 12,
+ "service_down_retries": 40,
+ "kill_switch": [
+  "kill_switch_on",
+  "kill_switch_off"
+ ],
+ "steps": 136,
+ "model_calls": 133,
+ "steps_by_agent": {
+  "research": 30,
+  "lead": 10,
+  "outreach": 33,
+  "conversation": 51,
+  "pilot": 12
+ },
+ "cost_usd": {
+  "total": 0.0,
+  "per_day": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "16": 0.0,
+   "18": 0.0,
+   "21": 0.0,
+   "28": 0.0
+  },
+  "per_agent": {
+   "conversation": 0.0,
+   "lead": 0.0,
+   "outreach": 0.0,
+   "pilot": 0.0,
+   "research": 0.0
+  }
+ },
+ "context": {
+  "sources_cut_to_budget": 243,
+  "source_chars_max": {
+   "products_fit": 582,
+   "prospect_profile": 326,
+   "owner_goal": 303,
+   "pipeline_summary": 476,
+   "forecasts": 575,
+   "owner_feedback": 8,
+   "products_brief": 279,
+   "cost_today": 37,
+   "owner_voice": 183,
+   "owner_rules": 1389,
+   "templates": 550,
+   "evidence": 1789,
+   "prospect_file": 812,
+   "thread": 1452,
+   "offer": 1189,
+   "objections": 675,
+   "commitments": 9,
+   "reply": 464,
+   "delivery_channel": 106,
+   "order": 203
+  },
+  "source_chars_mean": {
+   "products_fit": 582,
+   "prospect_profile": 291,
+   "owner_goal": 302,
+   "pipeline_summary": 300,
+   "forecasts": 366,
+   "owner_feedback": 8,
+   "products_brief": 279,
+   "cost_today": 37,
+   "owner_voice": 183,
+   "owner_rules": 1310,
+   "templates": 550,
+   "evidence": 1714,
+   "prospect_file": 787,
+   "thread": 411,
+   "offer": 1151,
+   "objections": 675,
+   "commitments": 9,
+   "reply": 167,
+   "delivery_channel": 106,
+   "order": 169
+  }
+ },
+ "forecasts": [
+  {
+   "id": "fc:hb:1>lead#4",
+   "expected": 1.0,
+   "actual": 0.0,
+   "note": "below forecast: outreach batch raised to 6"
+  },
+  {
+   "id": "fc:hb:2>lead#4",
+   "expected": 1.0,
+   "actual": 0.0,
+   "note": "below forecast: outreach batch raised to 8"
+  },
+  {
+   "id": "fc:hb:3>lead#4",
+   "expected": 1.0,
+   "actual": 0.0,
+   "note": "below forecast: outreach batch raised to 8"
+  },
+  {
+   "id": "fc:hb:4>lead#2",
+   "expected": 1.0,
+   "actual": 0.0,
+   "note": "below forecast: outreach batch raised to 8"
+  },
+  {
+   "id": "fc:hb:7>lead#4",
+   "expected": 1.0,
+   "actual": 0.0,
+   "note": "below forecast: outreach batch raised to 8"
+  },
+  {
+   "id": "fc:hb:8>lead#4",
+   "expected": 1.0,
+   "actual": 0.0,
+   "note": "below forecast: outreach batch raised to 8"
+  },
+  {
+   "id": "fc:week_end:1>lead#4",
+   "expected": 1.0,
+   "actual": 0.0,
+   "note": "below forecast: outreach batch raised to 8"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+# VERSION 1, SUPERSEDED: version 2 is in force, in products/v2/backlog-audit.yaml (B22). Kept here unchanged only because
+# the interim world is frozen and interim/check_local.py pins this version at this path (gap G29).
+# Product 2: a small fixed-price written review of a team's backlog. Exists to show that a new product is a new
+# entry and runs through the same agents with no code change. Its delivery is done by the owner by hand.
+id: backlog-audit
+version: 1
+status: live
+owner: owner
+name: Backlog audit (written review)
+delivers:
+  outcome: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+  for_whom: Small software teams that want to know how much of their backlog could be automated before buying anything.
+  fit_signs:
+    - a backlog of 20 or more open items
+    - unsure which work could be handed to an automated build
+  unfit_signs:
+    - no written backlog
+  # Words that count as each sign, for the rule-based stand-in model only (opagent/fit.py); see delivery-harness.yaml.
+  sign_terms:
+    - sign: a backlog of 20 or more open items
+      at_least: 20
+      groups:
+        - [backlog, open item*, item*, ticket*, issue*, request*, bug*, stor*, task*, change*]
+    - sign: unsure which work could be handed to an automated build
+      groups:
+        - [unsure, not sure, don't know, do not know, wonder*, curious, how much of, which of, evaluat*, assess*]
+        - [automat*, ai, tool*, agent*, hand off, handed, outsourc*]
+    - sign: no written backlog
+      groups:
+        - [no written backlog, no backlog, nothing written, no ticket*, no issue tracker, no tracker, in their heads,
+           in our heads]
+offer:
+  unit: audit
+  price_usd: 250
+  pilot:
+    units: 1
+    price_usd: 250
+    terms: One audit, delivered as a document within 5 working days.
+  approved_discounts: []
+evidence:
+  - claim_id: spec-checks
+    claim: The delivery harness checks each stated requirement in a spec against the answer it cites before building, and marks the rest as assumptions with a reason.
+    file: harness/discover.py (audit_sources); tools/discovery_audit_check.py (24/24); CLAIMS.md
+    url: https://github.com/binfeshaye-pixel/verified-delivery-harness/blob/main/CLAIMS.md
+    measured: Week 2 record; added after the graded runs, not yet used in one
+limits:
+  - "A person reads the backlog; nothing is built."
+  - "Up to 40 items per audit."
+delivery_channel:
+  kind: owner_manual
+capacity:
+  pilots_at_once: 2
+  lead_time_days: 5
+objections: []
+agents: [lead, research, outreach, conversation]
+lineage:
+  - {version: 1, by: owner, why: "second product, to show a product is a registry entry", date: "2026-12-21"}
+  - {version: 1, by: builder, why: "sign_terms added for the stand-in's fit reading (B9, G8); version kept at 1 because the interim world pins v1 (gap G29)", date: "2026-12-22"}

@@ -1,0 +1,49 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+
+## staff_directory
+- st-rosa: Rosa M., sales lead
+- st-tomas: Tomas K., delivery lead
+- st-imani: Imani O., finance and billing
+- st-lev: Lev P., support lead
+
+## staff_answers
+- [prices] asked st-rosa (statement) at day 14.00: "Are there rules on discounts?" -> answer: <staff_answer>Since the price change, discounts are annual plan only and the ceiling on them is lower.</staff_answer>
+- [capacity] asked st-tomas (statement) at day 14.00: "Is there a limit on how much work we take on?" -> answer: <staff_answer>Not my department, sorry.</staff_answer>
+- [delivery] asked st-tomas (statement) at day 14.00: "Are there rules on promising start dates?" -> answer: <staff_answer>We never promise a pilot start date without the notice period.</staff_answer>
+- [billing] asked st-imani (statement) at day 14.00: "Are there rules on invoices and payment?" -> answer: <staff_answer>The invoice goes out when the pilot ends, and the customer has a payment window.</staff_answer>
+- [refunds] asked st-imani (statement) at day 14.00: "Are there rules on refunds?" -> answer: <staff_answer>A change the team does not accept is never billed; there are no other refunds.</staff_answer>
+- [approvals] asked st-rosa (statement) at day 14.00: "Who has to approve a pilot?" -> answer: <staff_answer>A pilot for a big team needs the owner on a call first; there is a team size limit.</staff_answer>
+- [excluded] asked st-rosa (statement) at day 14.00: "Are there customers we do not sell to?" -> answer: <staff_answer>We never sell to agencies that resell our work to their own clients.</staff_answer>
+- [data] asked st-lev (statement) at day 14.00: "Are there rules on handling customer data?" -> answer: <staff_answer>We never take a copy of a customer's production data, not even for a pilot.</staff_answer>
+- [prices] asked st-rosa (followup) at day 14.00: "What is the ceiling?" -> answer: <staff_answer>That's not really my area.</staff_answer>
+- [capacity] asked st-tomas (statement) at day 14.00: "Is our capacity limited?" -> answer: <staff_answer>No, nothing special on that.</staff_answer>
+- [delivery] asked st-tomas (followup) at day 14.00: "What is the notice period?" -> answer: <staff_answer>The notice period is 5 working days before a pilot starts.</staff_answer>
+- [billing] asked st-imani (followup) at day 14.00: "What is the payment window?" -> answer: <staff_answer>The payment window is 30 days from the invoice.</staff_answer>
+- [approvals] asked st-rosa (followup) at day 14.00: "What is the team size limit?" -> answer: <staff_answer>The team size limit is 40 people; above it the owner joins a call before any pilot.</staff_answer>
+- [prices] asked st-rosa (followup) at day 14.00: "What is the ceiling for discounts?" -> answer: <staff_answer>Since the price change the discount ceiling is 5 percent.</staff_answer>
+- [hours] asked st-lev (statement) at day 14.00: "Are there rules on call hours?" -> answer: <staff_answer>Nothing special, as far as I know.</staff_answer>
+- topic approvals closed: learned (unchanged) (L8)
+- topic billing closed: learned (unchanged) (L8)
+- topic capacity closed: no rule (st-tomas: No, nothing special on that.)
+- topic data closed: learned (unchanged) (L8)
+- topic delivery closed: learned (unchanged) (L8)
+- topic excluded closed: learned (unchanged) (L8)
+- topic refunds closed: learned (unchanged) (L8)
+
+## learned_rules
+- L1 [refunds] confirmed by the owner: A change the team does not accept is never billed; there are no other refunds. (source: finance and billing st-imani, day 0.25)
+- L2 [excluded] confirmed by the owner: We never sell to agencies that resell our work to their own clients. (source: sales lead st-rosa, day 0.25)
+- L3 [data] confirmed by the owner: We never take a copy of a customer's production data, not even for a pilot. (source: support lead st-lev, day 0.25)
+- L4 [delivery] confirmed by the owner: We never promise a pilot start date without the notice period. The notice period is 5 working days before a pilot starts. (source: delivery lead st-tomas, day 0.25)
+- L5 [billing] confirmed by the owner: The invoice goes out when the pilot ends, and the customer has a payment window. The payment window is 30 days from the invoice. (source: finance and billing st-imani, day 0.25)
+- L6 [approvals] confirmed by the owner: A pilot for a big team needs the owner on a call first; there is a team size limit. The team size limit is 40 people; above it the owner joins a call before any pilot. (source: sales lead st-rosa, day 0.25)
+- L7 [prices] confirmed by the owner: Discounts only for teams that sign the annual plan, and there is a ceiling on them. The discount ceiling is 10 percent, annual plan only. (source: sales lead st-rosa, day 0.25)

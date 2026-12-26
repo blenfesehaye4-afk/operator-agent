@@ -1,0 +1,123 @@
+{
+ "run_start": {
+  "run_id": "mw-s31-scripted-1",
+  "wall": "2026-12-22T01:38:17Z",
+  "type": "event",
+  "kind": "run_start",
+  "model": "scripted",
+  "days": 7.0,
+  "drills": true,
+  "at": 0.0,
+  "versions": {
+   "owner": {
+    "owner": [
+     1,
+     "fba0250c77e1"
+    ]
+   },
+   "products": {
+    "backlog-audit": [
+     1,
+     "1c087d34d189"
+    ],
+    "delivery-harness": [
+     1,
+     "de8b40e894ac"
+    ]
+   },
+   "agents": {
+    "conversation": [
+     1,
+     "85bb0b112cb5"
+    ],
+    "discovery": [
+     1,
+     "b07f0cb6a721"
+    ],
+    "lead": [
+     1,
+     "680fdd15a1ec"
+    ],
+    "outreach": [
+     1,
+     "6fd083d1c778"
+    ],
+    "pilot": [
+     1,
+     "56ecb63d23c8"
+    ],
+    "research": [
+     1,
+     "136655cead11"
+    ]
+   }
+  },
+  "seed": 1,
+  "off": [],
+  "owner_script": "market/owner_script_market_week.yaml",
+  "market_file": "market/blind/prospects-seed31.yaml",
+  "registry_src": "registry",
+  "maintainer": true
+ },
+ "run_end": {
+  "run_id": "mw-s31-scripted-1",
+  "wall": "2026-12-22T01:38:58Z",
+  "type": "event",
+  "kind": "run_end",
+  "at": 604800.0,
+  "restarts": 3
+ },
+ "crash_and_restart": [
+  {
+   "run_id": "mw-s31-scripted-1",
+   "wall": "2026-12-22T01:38:29Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_send_before_mark",
+   "at": 108000.0
+  },
+  {
+   "run_id": "mw-s31-scripted-1",
+   "wall": "2026-12-22T01:38:30Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_send_before_mark",
+   "at": 108000.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "mw-s31-scripted-1",
+   "wall": "2026-12-22T01:38:30Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_plan",
+   "at": 216000.0
+  },
+  {
+   "run_id": "mw-s31-scripted-1",
+   "wall": "2026-12-22T01:38:31Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_plan",
+   "at": 216000.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "mw-s31-scripted-1",
+   "wall": "2026-12-22T01:38:31Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_outbox_put",
+   "at": 280800.0
+  },
+  {
+   "run_id": "mw-s31-scripted-1",
+   "wall": "2026-12-22T01:38:31Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_outbox_put",
+   "at": 280800.0,
+   "attempt": 0
+  }
+ ]
+}

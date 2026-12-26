@@ -1,0 +1,132 @@
+id: owner-learned
+version: 6
+rules:
+- id: L1
+  topic: named:st-wren:credits
+  rule: If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back.
+  quotes:
+  - If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back.
+  value: null
+  limit: null
+  source:
+    person_id: st-wren
+    role: accounts and invoicing
+    name: Wren A.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L2
+  topic: prices
+  rule: Hmm, I wouldn't know about that one.
+  quotes:
+  - Hmm, I wouldn't know about that one.
+  value: null
+  limit: null
+  source:
+    person_id: st-odile
+    role: account manager
+    name: Odile V.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: 'withdrawn: stock reply heard on another topic'
+- id: L3
+  topic: named:st-odile:pricing
+  rule: After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner. The
+    minimum order after the pilot is 10 changes.
+  quotes:
+  - After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner.
+  - The minimum order after the pilot is 10 changes.
+  value: 10.0
+  limit: minimum order
+  source:
+    person_id: st-odile
+    role: account manager
+    name: Odile V.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L4
+  topic: named:st-bram:throughput
+  rule: Engineering has a cap on concurrent teams; once it's reached, new teams wait in the queue. We run at most
+    3 customer teams concurrently.
+  quotes:
+  - Engineering has a cap on concurrent teams; once it's reached, new teams wait in the queue.
+  - We run at most 3 customer teams concurrently.
+  value: 3.0
+  limit: cap concurrent teams
+  source:
+    person_id: st-bram
+    role: engineering lead
+    name: Bram H.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L5
+  topic: named:st-bram:kickoff
+  rule: The first accepted change lands within our turnaround window after kickoff; never promise anything faster.
+    The turnaround window is 10 working days from kickoff.
+  quotes:
+  - The first accepted change lands within our turnaround window after kickoff; never promise anything faster.
+  - The turnaround window is 10 working days from kickoff.
+  value: 10.0
+  limit: turnaround window
+  source:
+    person_id: st-bram
+    role: engineering lead
+    name: Bram H.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on named:st-wren:credits from st-wren
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on prices from st-odile
+  date: day 0.25
+- version: 3
+  by: executor
+  why: 'withdrew L2: stock replies'
+  date: day 0.25
+- version: 4
+  by: discovery agent
+  why: learned L3 on named:st-odile:pricing from st-odile
+  date: day 0.25
+- version: 5
+  by: discovery agent
+  why: learned L4 on named:st-bram:throughput from st-bram
+  date: day 0.25
+- version: 6
+  by: discovery agent
+  why: learned L5 on named:st-bram:kickoff from st-bram
+  date: day 0.25

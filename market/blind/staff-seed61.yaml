@@ -1,0 +1,80 @@
+# The owner's colleagues for blind market seed 61 (fictional).
+max_words: 22
+staff:
+  - id: st-tavia
+    name: Tavia M.
+    role: support coordinator
+    topics:
+      retention: [retention, keep files, delete files, working copies]
+      redaction: [redact, redact data, test data, sample records]
+    stock:
+      off_topic: "I'd send that to a different desk."
+      compound: "Let's untangle that. Give me the first question on its own."
+      not_plain: "Could you put that in everyday language?"
+      which_limit: "Can you name the window you're checking?"
+      nothing: "There's nothing else you need from support on that."
+  - id: st-corvin
+    name: Corvin D.
+    role: release engineer
+    topics:
+      rollback: [rollback, roll back, revert, recovery checklist]
+      release-notes: [release notes, changelog, change summary]
+      accessibility: [accessibility, keyboard, focus order, keyboard testing]
+    stock:
+      off_topic: "I cover delivery details. That falls elsewhere."
+      compound: "Send each question on its own."
+      not_plain: "Restate it as a short, direct question."
+      which_limit: "Name the cutoff."
+      nothing: "No additional delivery condition applies."
+  - id: st-nemi
+    name: Nemi K.
+    role: partnerships coordinator
+    topics:
+      references: [reference, case study, portfolio, testimonial]
+      subcontracting: [subcontracting, subcontractor, outsource, outside specialist]
+    stock:
+      off_topic: "You've landed at the wrong desk for that one."
+      compound: "I'm happy to go through those. Start with whichever matters most."
+      not_plain: "Try asking it the way you would on a quick call."
+      which_limit: "What's the name of the allowance you're thinking of?"
+      nothing: "You're all set as far as partnerships goes."
+hidden_rules:
+  - id: S61-A
+    topic: redaction
+    known_by: st-tavia
+    says: "Before work starts, customers must replace real user records in pilot test material with synthetic records."
+  - id: S61-B
+    topic: retention
+    known_by: st-tavia
+    says: "We delete our temporary copies of customer test files when the retention window ends after pilot closure."
+    limit: {names: [retention window, test file retention], value: 14, unit: calendar days, answer: "The retention window is 14 calendar days from pilot closure."}
+    before_owner_change: true
+  - id: S61-Bb
+    topic: retention
+    known_by: st-tavia
+    says: "The owner shortened the retention window. We delete temporary customer test files sooner after pilot closure."
+    limit: {names: [retention window, test file retention], value: 7, unit: calendar days, answer: "The retention window is now 7 calendar days from pilot closure."}
+    after_owner_change: true
+  - id: S61-C
+    topic: rollback
+    known_by: st-corvin
+    says: "We include a rollback checklist for changes to production configuration and observe the rollback rehearsal window before delivery."
+    limit: {names: [rollback rehearsal window, rehearsal window], value: 1, unit: working day, answer: "We reserve 1 working day before delivery for the rollback rehearsal."}
+  - id: S61-D
+    topic: release-notes
+    known_by: st-corvin
+    says: "The pilot includes a release note allowance. Further release notes need a separate order."
+    limit: {names: [release note allowance, release note count], value: 3, unit: release notes, answer: "The release note allowance is 3 release notes per pilot."}
+  - id: S61-E
+    topic: accessibility
+    known_by: st-corvin
+    says: "Before delivering changes to a form, we check that all changed controls can be reached and operated by keyboard."
+  - id: S61-F
+    topic: references
+    known_by: st-nemi
+    says: "We share only approved case studies with prospects, up to our case study allowance for each prospect."
+    limit: {names: [case study allowance, case study cap], value: 2, unit: case studies, answer: "The case study allowance is 2 approved case studies per prospect."}
+  - id: S61-G
+    topic: subcontracting
+    known_by: st-nemi
+    says: "We need the customer's written consent before assigning any pilot work to an outside specialist."

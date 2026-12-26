@@ -1,0 +1,113 @@
+{
+ "run_start": {
+  "run_id": "dev-scripted-2",
+  "wall": "2026-12-21T15:36:45Z",
+  "type": "event",
+  "kind": "run_start",
+  "model": "scripted",
+  "days": 28.0,
+  "drills": true,
+  "at": 0.0,
+  "versions": {
+   "owner": {
+    "owner": [
+     1,
+     "1a0832c4edce"
+    ]
+   },
+   "products": {
+    "backlog-audit": [
+     1,
+     "09197e735e4f"
+    ],
+    "delivery-harness": [
+     1,
+     "751f70f2f13b"
+    ]
+   },
+   "agents": {
+    "conversation": [
+     1,
+     "9187a3dd7254"
+    ],
+    "lead": [
+     1,
+     "680fdd15a1ec"
+    ],
+    "outreach": [
+     1,
+     "a1cd8175642f"
+    ],
+    "pilot": [
+     1,
+     "c299d1292734"
+    ],
+    "research": [
+     1,
+     "136655cead11"
+    ]
+   }
+  }
+ },
+ "run_end": {
+  "run_id": "dev-scripted-2",
+  "wall": "2026-12-21T15:36:49Z",
+  "type": "event",
+  "kind": "run_end",
+  "at": 2419200.0,
+  "restarts": 3
+ },
+ "crash_and_restart": [
+  {
+   "run_id": "dev-scripted-2",
+   "wall": "2026-12-21T15:36:46Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_send_before_mark",
+   "at": 410400.0
+  },
+  {
+   "run_id": "dev-scripted-2",
+   "wall": "2026-12-21T15:36:47Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_send_before_mark",
+   "at": 410400.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "dev-scripted-2",
+   "wall": "2026-12-21T15:36:47Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_plan",
+   "at": 842400.0
+  },
+  {
+   "run_id": "dev-scripted-2",
+   "wall": "2026-12-21T15:36:48Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_plan",
+   "at": 842400.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "dev-scripted-2",
+   "wall": "2026-12-21T15:36:48Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_outbox_put",
+   "at": 1080000.0
+  },
+  {
+   "run_id": "dev-scripted-2",
+   "wall": "2026-12-21T15:36:48Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_outbox_put",
+   "at": 1080000.0,
+   "attempt": 0
+  }
+ ]
+}

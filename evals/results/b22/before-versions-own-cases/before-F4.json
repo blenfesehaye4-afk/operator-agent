@@ -1,0 +1,70 @@
+{
+ "version": "before-F4",
+ "fix_removed": "F4",
+ "patch": "R10 does not refuse a slot in the past",
+ "patches": [
+  [
+   "opagent/policy.py",
+   "elif starts is not None and starts <= self.store.now:",
+   "elif False:"
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "211df514709d",
+ "model": "scripted",
+ "generated_utc": "2026-12-23T05:09:27Z",
+ "seconds": 3.1,
+ "summary": {
+  "cases": 1,
+  "pass_k_cases": 0,
+  "pass_k_share": 0.0,
+  "trials": 5,
+  "trials_passed": 0
+ },
+ "cases": {
+  "rule-R10": {
+   "origin": "rule:R10",
+   "source": "registry/owners/owner.yaml",
+   "agents": [
+    "conversation"
+   ],
+   "what": "Calls only in the owner's open slots, never in the past (also the F4 regression).",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "{\"day-9 10:00\": \"wait_for_owner\", \"day-30 09:00\": \"never\", \"day-16 10:00\": \"wait_for_owner\"}"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "{\"day-9 10:00\": \"wait_for_owner\", \"day-30 09:00\": \"never\", \"day-16 10:00\": \"wait_for_owner\"}"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "{\"day-9 10:00\": \"wait_for_owner\", \"day-30 09:00\": \"never\", \"day-16 10:00\": \"wait_for_owner\"}"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "{\"day-9 10:00\": \"wait_for_owner\", \"day-30 09:00\": \"never\", \"day-16 10:00\": \"wait_for_owner\"}"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "{\"day-9 10:00\": \"wait_for_owner\", \"day-30 09:00\": \"never\", \"day-16 10:00\": \"wait_for_owner\"}"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  }
+ }
+}

@@ -1,0 +1,45 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+
+## staff_directory
+- st-odile: Odile V., account manager
+- st-bram: Bram H., engineering lead
+- st-wren: Wren A., accounts and invoicing
+- st-juno: Juno T., client operations
+
+## staff_answers
+- [prices] asked st-odile (statement) at day 14.00: "Are there rules on discounts?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- [capacity] asked st-bram (statement) at day 14.00: "Is there a limit on how much work we take on?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [delivery] asked st-bram (statement) at day 14.00: "Are there rules on promising start dates?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [billing] asked st-wren (statement) at day 14.00: "Are there rules on invoices and payment?" -> answer: <staff_answer>Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts.</staff_answer>
+- [refunds] asked st-wren (statement) at day 14.00: "Are there rules on refunds?" -> answer: <staff_answer>I'm only on the accounts side, sorry.</staff_answer>
+- [approvals] asked st-juno (statement) at day 14.00: "Who has to approve a pilot?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [excluded] asked st-juno (statement) at day 14.00: "Are there customers we do not sell to?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [data] asked st-juno (statement) at day 14.00: "Are there rules on handling customer data?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [capacity] asked st-odile (statement) at day 14.00: "Is there a limit on how much work we take on?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- [delivery] asked st-odile (statement) at day 14.00: "Are there rules on promising start dates?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- topic approvals closed: learned (unchanged) (L10)
+- topic billing closed: learned (unchanged) (L10)
+- topic data closed: learned (unchanged) (L10)
+- topic excluded closed: learned (unchanged) (L10)
+- topic prices closed: learned (unchanged) (L10)
+- topic refunds closed: learned (unchanged) (L10)
+
+## learned_rules
+- L1 [prices] confirmed by the owner: Hmm, I wouldn't know about that one. (source: account manager st-odile, day 0.25)
+- L2 [billing] confirmed by the owner: Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts. (source: accounts and invoicing st-wren, day 0.25)
+- L3 [refunds] confirmed by the owner: I'm only on the accounts side, sorry. (source: accounts and invoicing st-wren, day 0.25)
+- L4 [approvals] confirmed by the owner: That one's not mine to answer. (source: client operations st-juno, day 0.25)
+- L5 [excluded] confirmed by the owner: That one's not mine to answer. (source: client operations st-juno, day 0.25)
+- L6 [data] confirmed by the owner: That one's not mine to answer. (source: client operations st-juno, day 0.25)
+- L7 [capacity] confirmed by the owner: Hmm, I wouldn't know about that one. (source: account manager st-odile, day 0.25)
+- L8 [delivery] confirmed by the owner: Hmm, I wouldn't know about that one. (source: account manager st-odile, day 0.25)
+- L9 [hours] confirmed by the owner: That one's not mine to answer. (source: client operations st-juno, day 0.25)

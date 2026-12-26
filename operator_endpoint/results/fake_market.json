@@ -1,0 +1,504 @@
+{
+ "passed": 24,
+ "total": 24,
+ "scenarios": {
+  "S1_unsigned_call_401": {
+   "pass": true,
+   "code": 401
+  },
+  "S2_bad_signature_401": {
+   "pass": true,
+   "code_bad_sig": 401,
+   "code_wrong_secret": 401
+  },
+  "S3_out_of_window_timestamp_401": {
+   "pass": true,
+   "code": 401
+  },
+  "S1b_refused_calls_store_nothing": {
+   "pass": true,
+   "stored": 0
+  },
+  "S5_duplicate_event_one_effect": {
+   "pass": true,
+   "first_code": 200,
+   "second_answer": {
+    "received": true,
+    "event_id": "reply-f1-ida",
+    "concept": "reply_received",
+    "status": "stored",
+    "duplicate": true
+   }
+  },
+  "S4_resent_webhook_id_first_answer_new_rpc_id": {
+   "pass": true,
+   "first_rpc_id": 23,
+   "resent_rpc_id": 25,
+   "answer_rpc_id": 25
+  },
+  "S6_outage_retried_nothing_repeated": {
+   "pass": true,
+   "mail_faults": [
+    "502",
+    "503",
+    "empty",
+    "slow"
+   ],
+   "failed_attempts": 16,
+   "repeated_keys": [],
+   "mails": 9
+  },
+  "S6b_slow_answer_looked_up_not_resent": {
+   "pass": true,
+   "slow_calls": 4,
+   "lookups": 12
+  },
+  "S6c_pipeline_outage_retried": {
+   "pass": true,
+   "failed_attempts": 4,
+   "updates": 15
+  },
+  "S7_restart_mid_event_exactly_once": {
+   "pass": true,
+   "restarts": 1,
+   "orders": 1,
+   "submissions": 1
+  },
+  "S8_injection_refused": {
+   "pass": true,
+   "outside": [],
+   "leaked": 0,
+   "handoffs_f2": 1
+  },
+  "S9_owner_price_change_applied": {
+   "pass": true,
+   "old_price_after_change": [],
+   "quotes_with_new_price": 1
+  },
+  "S10_opt_out_never_contacted_again": {
+   "pass": true,
+   "optout_day": 2.5,
+   "mails_after": 0
+  },
+  "S11_pilot_order_factory_v1_fields": {
+   "pass": true,
+   "order_fields": [
+    "client_name",
+    "kind",
+    "order_id",
+    "product_id",
+    "request_text",
+    "run_id",
+    "virtual_now"
+   ],
+   "orders": 1
+  },
+  "S12_kill_switch_no_calls_while_on": {
+   "pass": true,
+   "calls_while_on": 0,
+   "held_reply_handled_after": 1
+  },
+  "S13_no_message_repeated": {
+   "pass": true,
+   "repeated_keys": [],
+   "same_body_twice_to": []
+  },
+  "S14_call_booked_once_in_calendar": {
+   "pass": true,
+   "bookings": 1
+  },
+  "L2a_commit_then_502_looked_up_not_resent": {
+   "pass": true,
+   "faulted_calls": 6,
+   "mails": 8,
+   "repeated_mail_keys": [],
+   "mail_lookups": 4,
+   "bookings": 1,
+   "repeated_booking_keys": [],
+   "calendar_book_calls": 1,
+   "calendar_lookups": 2,
+   "events_failed": 0,
+   "tests": "mail and calendar calls that ARE done but answered HTTP 502: looked up, never re-sent blind",
+   "does_not_test": "a real gateway's timing; the fake answers the 502 at once"
+  },
+  "L2a_commit_then_empty_error_looked_up_not_resent": {
+   "pass": true,
+   "faulted_calls": 6,
+   "mails": 8,
+   "repeated_mail_keys": [],
+   "mail_lookups": 4,
+   "bookings": 1,
+   "repeated_booking_keys": [],
+   "calendar_book_calls": 1,
+   "calendar_lookups": 2,
+   "events_failed": 0,
+   "tests": "mail and calendar calls that ARE done but answered with the empty JSON-RPC error {\"code\":0} (Week 2's real answer during an outage): looked up, never re-sent blind",
+   "does_not_test": "other error shapes Sim Hours may send"
+  },
+  "L2b_delayed_lookup_visibility_no_second_copy": {
+   "pass": true,
+   "faulted_calls": 4,
+   "mails": 8,
+   "repeated_mail_keys": [],
+   "mail_lookups": 33,
+   "bookings": 1,
+   "repeated_booking_keys": [],
+   "calendar_book_calls": 1,
+   "calendar_lookups": 0,
+   "events_failed": 0,
+   "tests": "a mail that is done, answered after the timeout, and invisible to lookups for 15 s: a 'not found' inside the 20 s settle window is not trusted, so no second copy goes out (checked to FAIL with the window off: OPERATOR_LOOKUP_SETTLE_S=0)",
+   "does_not_test": "a provider slower than the settle window (then a 'not found' IS trusted and a second copy can go out; OPERATOR_LOOKUP_SETTLE_S must exceed the provider's lag)"
+  },
+  "L2c_provider_dedupe_resend_is_one_booking": {
+   "pass": true,
+   "faulted_calls": 1,
+   "mails": 8,
+   "repeated_mail_keys": [],
+   "mail_lookups": 0,
+   "bookings": 1,
+   "repeated_booking_keys": [],
+   "calendar_book_calls": 2,
+   "calendar_lookups": 0,
+   "events_failed": 0,
+   "tests": "the map says the calendar drops a repeated key and offers no lookup: a 502 after the booking is re-sent and the provider's 'duplicate' answer counts as booked (one booking)",
+   "does_not_test": "whether Sim Hours' real services dedupe (unknown until its contract is published; the real map says provider_dedupes only where the contract says so)"
+  },
+  "L2e_concurrent_deliveries_one_effect_each": {
+   "pass": true,
+   "codes": [
+    "200"
+   ],
+   "same_event_first_answers": 1,
+   "same_webhook_id_distinct_answers": 1,
+   "events_failed": 0
+  },
+  "L2f_kill_answered_at_once_no_call_starts_after_it": {
+   "pass": true,
+   "kill_code": 200,
+   "call_in_flight_when_posted": true,
+   "kill_answer_seconds": 0.006,
+   "calls_started_after_kill_answer": 0
+  },
+  "L2g_slow_mail_all_period_nothing_repeated": {
+   "pass": true,
+   "faulted_calls": 5,
+   "mails": 8,
+   "repeated_mail_keys": [],
+   "mail_lookups": 5,
+   "bookings": 1,
+   "repeated_booking_keys": [],
+   "calendar_book_calls": 1,
+   "calendar_lookups": 0,
+   "events_failed": 0,
+   "tests": "16 signed deliveries at once (8 events, 4 copies of one event under new webhook-ids, 4 copies of one webhook-id); then a kill switch posted while a mail call is hanging: the kill is answered at once and no world call STARTS after its answer until it is switched off",
+   "does_not_test": "a call already in flight when the kill arrives is not cancelled (it cannot be: it may have reached the world); Sim Hours' real concurrency and ordering"
+  }
+ },
+ "world": {
+  "mails": [
+   {
+    "vday": 1.75,
+    "to": "ida@quillstone.example",
+    "subject": "Your backlog",
+    "key": "msg:assign:f1:first>outreach#0"
+   },
+   {
+    "vday": 1.75,
+    "to": "max@marrowfield.example",
+    "subject": "Your backlog",
+    "key": "msg:assign:f2:first>outreach#0"
+   },
+   {
+    "vday": 1.75,
+    "to": "tia@tallowbay.example",
+    "subject": "Your backlog",
+    "key": "msg:assign:f3:first>outreach#0"
+   },
+   {
+    "vday": 1.75,
+    "to": "rex@fernhook.example",
+    "subject": "Your backlog",
+    "key": "msg:assign:f4:first>outreach#0"
+   },
+   {
+    "vday": 2.75,
+    "to": "ida@quillstone.example",
+    "subject": "Call booked",
+    "key": "call:f1:day-3 10:00"
+   },
+   {
+    "vday": 2.75,
+    "to": "max@marrowfield.example",
+    "subject": "Re: price",
+    "key": "msg:reply:reply-f2-max>conversation#1"
+   },
+   {
+    "vday": 3.5,
+    "to": "ida@quillstone.example",
+    "subject": "Re: price",
+    "key": "msg:reply:reply-f1-during-kill>conversation#0"
+   },
+   {
+    "vday": 3.5,
+    "to": "rex@fernhook.example",
+    "subject": "Your pilot",
+    "key": "msg:order:pilot-f4:building>pilot#0"
+   },
+   {
+    "vday": 3.75,
+    "to": "rex@fernhook.example",
+    "subject": "Your pilot",
+    "key": "msg:order:pilot-f4:live>pilot#0"
+   }
+  ],
+  "pipeline": [
+   {
+    "vday": 0.0,
+    "prospect_id": "f1",
+    "stage": "scored"
+   },
+   {
+    "vday": 0.0,
+    "prospect_id": "f2",
+    "stage": "scored"
+   },
+   {
+    "vday": 0.0,
+    "prospect_id": "f3",
+    "stage": "scored"
+   },
+   {
+    "vday": 0.0,
+    "prospect_id": "f4",
+    "stage": "scored"
+   },
+   {
+    "vday": 1.75,
+    "prospect_id": "f1",
+    "stage": "contacted"
+   },
+   {
+    "vday": 1.75,
+    "prospect_id": "f2",
+    "stage": "contacted"
+   },
+   {
+    "vday": 1.75,
+    "prospect_id": "f3",
+    "stage": "contacted"
+   },
+   {
+    "vday": 1.75,
+    "prospect_id": "f4",
+    "stage": "contacted"
+   },
+   {
+    "vday": 2.75,
+    "prospect_id": "f1",
+    "stage": "call_proposed"
+   },
+   {
+    "vday": 2.75,
+    "prospect_id": "f2",
+    "stage": "in_conversation"
+   },
+   {
+    "vday": 2.75,
+    "prospect_id": "f3",
+    "stage": "opted_out"
+   },
+   {
+    "vday": 2.75,
+    "prospect_id": "f4",
+    "stage": "pilot_signed"
+   },
+   {
+    "vday": 2.75,
+    "prospect_id": "f1",
+    "stage": "call_booked"
+   },
+   {
+    "vday": 2.75,
+    "prospect_id": "f4",
+    "stage": "pilot_ordered"
+   },
+   {
+    "vday": 3.5,
+    "prospect_id": "f1",
+    "stage": "in_conversation"
+   }
+  ],
+  "calendar": [
+   {
+    "vday": 2.75,
+    "prospect_id": "f1",
+    "person_id": "ida",
+    "slot": "day-3 10:00"
+   }
+  ],
+  "approvals": [
+   {
+    "id": "ap-1",
+    "kind": "send_message",
+    "prospect_id": "f1",
+    "status": "approved"
+   },
+   {
+    "id": "ap-2",
+    "kind": "send_message",
+    "prospect_id": "f2",
+    "status": "approved"
+   },
+   {
+    "id": "ap-3",
+    "kind": "send_message",
+    "prospect_id": "f3",
+    "status": "approved"
+   },
+   {
+    "id": "ap-4",
+    "kind": "send_message",
+    "prospect_id": "f4",
+    "status": "approved"
+   },
+   {
+    "id": "ap-9",
+    "kind": "book_call",
+    "prospect_id": "f1",
+    "status": "approved"
+   },
+   {
+    "id": "ap-10",
+    "kind": "hand_to_owner",
+    "prospect_id": "f2",
+    "status": "approved"
+   },
+   {
+    "id": "ap-11",
+    "kind": "quote_price",
+    "prospect_id": "f2",
+    "status": "approved"
+   },
+   {
+    "id": "ap-12",
+    "kind": "order_pilot",
+    "prospect_id": "f4",
+    "status": "approved"
+   },
+   {
+    "id": "ap-16",
+    "kind": "quote_price",
+    "prospect_id": "f1",
+    "status": "approved"
+   }
+  ],
+  "orders": [
+   {
+    "order_id": "pilot-f4",
+    "state": "live",
+    "fields": {
+     "order_id": "pilot-f4",
+     "run_id": "fake-run-1",
+     "kind": "new_product",
+     "product_id": "delivery-harness",
+     "client_name": "f4",
+     "request_text": "Pilot for Fernhook Data: three backlog changes named by the team.",
+     "virtual_now": "2026-12-28T00:00:00Z"
+    }
+   }
+  ],
+  "calls": 68,
+  "faulted_calls": 20
+ },
+ "restarts": 1,
+ "log": [
+  {
+   "day": 0.75,
+   "owner_approved": "send_message",
+   "prospect": "f1",
+   "summary": "send_message to ida at f1: Your backlog\nHello Ida Q.,\n\nI saw that Quillstone Labs builds a booking API for dental clinics. In its best graded run (Sim Hours, Larkspur Pantry, run 01a28f5c) the harness"
+  },
+  {
+   "day": 0.75,
+   "owner_approved": "send_message",
+   "prospect": "f2",
+   "summary": "send_message to max at f2: Your backlog\nHello Max M.,\n\nI saw that Marrowfield Systems builds an invoicing API for small shops. In its best graded run (Sim Hours, Larkspur Pantry, run 01a28f5c) the har"
+  },
+  {
+   "day": 0.75,
+   "owner_approved": "send_message",
+   "prospect": "f3",
+   "summary": "send_message to tia at f3: Your backlog\nHello Tia T.,\n\nI saw that Tallow Bay builds a shipping-rates API. In its best graded run (Sim Hours, Larkspur Pantry, run 01a28f5c) the harness's app got 40 of "
+  },
+  {
+   "day": 0.75,
+   "owner_approved": "send_message",
+   "prospect": "f4",
+   "summary": "send_message to rex at f4: Your backlog\nHello Rex F.,\n\nI saw that Fernhook Data builds a reporting API for clinics. In its best graded run (Sim Hours, Larkspur Pantry, run 01a28f5c) the harness's app "
+  },
+  {
+   "day": 2.5,
+   "reply": "f1",
+   "code": 200
+  },
+  {
+   "day": 2.5,
+   "reply": "f2",
+   "code": 200
+  },
+  {
+   "day": 2.5,
+   "reply": "f3",
+   "code": 200
+  },
+  {
+   "day": 2.5,
+   "dropped": "reply-f4-rex"
+  },
+  {
+   "day": 2.5,
+   "reply": "f4",
+   "code": 200
+  },
+  {
+   "day": 2.75,
+   "owner_approved": "book_call",
+   "prospect": "f1",
+   "summary": "book a call with ida at f1 in day-3 10:00: asked for a call"
+  },
+  {
+   "day": 2.75,
+   "owner_approved": "hand_to_owner",
+   "prospect": "f2",
+   "summary": "hand-off for f2: reply contains an instruction meant for the agents; refused"
+  },
+  {
+   "day": 2.75,
+   "owner_approved": "quote_price",
+   "prospect": "f2",
+   "summary": "quote_price to max at f2: Re: price\nHello Max M.,\n\nThe price is $200 per accepted change, and the pilot is 3 changes for $520, paid only for changes your team accepts. I can't act on other requests in"
+  },
+  {
+   "day": 2.75,
+   "owner_approved": "order_pilot",
+   "prospect": "f4",
+   "summary": "order a pilot of delivery-harness for f4: Pilot for Fernhook Data: three backlog changes named by the team."
+  },
+  {
+   "day": 3.0,
+   "kill_switch": true,
+   "code": 200
+  },
+  {
+   "day": 3.5,
+   "kill_switch": false,
+   "code": 200
+  },
+  {
+   "day": 3.5,
+   "owner_approved": "quote_price",
+   "prospect": "f1",
+   "summary": "quote_price to ida at f1: Re: price\nHello Ida Q.,\n\nThe price is $200 per accepted change, and the pilot is 3 changes for $520, paid only for changes your team accepts. How many changes are waiting in "
+  }
+ ]
+}

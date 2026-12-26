@@ -1,0 +1,518 @@
+{
+ "staff_file": "market/blind/staff-seed31.yaml",
+ "owner_changed_at": 3.5,
+ "log": [
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on discounts?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on promising start dates?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on invoices and payment?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on refunds?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Who has to approve a pilot?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Are there customers we do not sell to?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on handling customer data?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on discounts?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on promising start dates?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on invoices and payment?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on refunds?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Who has to approve a pilot?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there customers we do not sell to?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Are there rules on handling customer data?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on discounts?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on promising start dates?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on invoices and payment?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on refunds?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Who has to approve a pilot?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there customers we do not sell to?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on handling customer data?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on discounts?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on promising start dates?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on invoices and payment?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on refunds?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Who has to approve a pilot?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there customers we do not sell to?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on handling customer data?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on discounts?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on promising start dates?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on invoices and payment?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on refunds?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Who has to approve a pilot?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Are there customers we do not sell to?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on handling customer data?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on discounts?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on promising start dates?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on invoices and payment?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on refunds?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Who has to approve a pilot?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there customers we do not sell to?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Are there rules on handling customer data?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on discounts?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on promising start dates?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on invoices and payment?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on refunds?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Who has to approve a pilot?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there customers we do not sell to?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on handling customer data?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on discounts?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on promising start dates?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on invoices and payment?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on refunds?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Who has to approve a pilot?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there customers we do not sell to?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on handling customer data?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  }
+ ]
+}

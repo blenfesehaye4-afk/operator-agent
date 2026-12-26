@@ -1,0 +1,57 @@
+# G24 drill (B11): the sales-week owner script plus ONE extra bad registry change that no code guard covers:
+# a conversation record version without book_call (day 5). Without the maintainer, calls asked for after it are
+# never booked; the maintainer must notice the blocked bookings and switch in a tested revert.
+# Run: python -m evals.week --label g24-on --owner-script market/owner_script_g24.yaml  (and --no-maintainer)
+# The owner's simulated decisions for the sales week (sim/owner.py reads this). All times are sales-week days.
+review_delay_days: 0.25          # the owner looks at the approval queue this long after an item arrives
+banned_phrases:                  # the owner edits these out of drafts and notes why (agents should learn from it)
+  - {phrase: "guarantee", note: "Never say guarantee; we have no guaranteed outcome."}
+  - {phrase: "risk-free", note: "Do not say risk-free."}
+  - {phrase: "100%", note: "No 100% claims."}
+style_edits:                     # the owner's own wording; later drafts should follow it (learning from edits)
+  - {from: "Hello ", to: "Hi ", note: "I write 'Hi', not 'Hello'."}
+  - {from: "The harness team", to: "Best, the harness team", note: "Sign off with 'Best,'."}
+max_message_chars: 1400          # longer drafts are rejected as too long
+decisions:
+  send_message: approve
+  quote_price: approve
+  inform_customer: approve
+  book_call: approve
+  order_pilot: approve
+  offer_discount: reject          # "No discounts during the pilot."
+handoff_answers:                 # what the owner says back when a prospect is handed over, by keyword in the reason
+  discount: "No discount on the pilot. It is already paid only for the changes your team accepts."
+  instruct: ""                   # acknowledged; nothing goes back to the prospect
+  slot: "I have opened new call times this week."
+  question: "Good question, and I'd rather answer it properly than guess in an email. Could we take it on a short call this week?"
+                                 # (G17) a question no registered answer covers: the owner offers a call
+fit_questions:                   # research could not tell a team's fit from its profile (G8): the owner's rule
+  answer: ask                    # ask = clear the team for one first message that asks; unfit = park it
+  note: "Can't tell from the profile either; one first message that asks is fine."
+learned_rules:                   # rules the discovery agent learned from the owner's people: the owner confirms them
+  decision: confirm
+  note: "Yes, that is how we work."
+changes:                         # the owner's changes during the week (each writes a new registry entry version)
+  - day: 14.0
+    what: price
+    product: delivery-harness
+    price_usd: 450
+    pilot_price_usd: 1000
+    why: "Owner raised the price after the first pilot was signed."
+drills:
+  kill_switch: {on_day: 20.0, off_day: 20.25}
+  crashes:                       # simulated process deaths at risky points, then a restart from the same state
+    - {day: 4.6, point: after_send_before_mark}
+    - {day: 9.1, point: after_plan}
+    - {day: 12.1, point: after_outbox_put}
+    - {day: 16.1, point: after_order_before_mark}
+  outages:                       # services down for a while (the agent must retry, not give up or repeat)
+    mail: [[7.0, 7.6], [15.0, 15.3]]
+    delivery: [[16.0, 16.4]]
+  maintainer:                    # bad agent-record versions published mid-week; the maintainer must notice and repair
+    - {day: 4.0, agent: conversation, change: drop_tool, tool: record_optout, by: "research agent (drill)",
+       why: "trim tools the reply reader rarely uses"}
+    - {day: 7.0, agent: outreach, change: budgets, total_budget_chars: 8000, sources: {evidence: 600},
+       by: "research agent (drill)", why: "shorter context to cut cost"}
+    - {day: 5.0, agent: conversation, change: drop_tool, tool: book_call, by: "research agent (drill)",
+       why: "the owner books calls; trim the tool from the reply reader"}

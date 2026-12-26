@@ -1,0 +1,454 @@
+id: delivery-harness
+version: 2
+status: live
+owner: owner
+name: Verified delivery harness (changes as a service)
+delivers:
+  outcome: 'Small, tested changes to a small web service, each checked by separate tests and accepted by the team
+    before it is paid. Shown so far: it has built new small web services from a client''s request and its people''s
+    answers, and changed services it built itself. Not shown: changing a team''s existing codebase, or working from
+    a team''s own written spec.'
+  for_whom: Small software teams (2 to 30 engineers) with a backlog of well-described small changes to a web service.
+  fit_signs:
+  - a backlog of small, well-described changes or bug fixes
+  - a web service or API with an existing test suite or clear expected behaviour
+  - someone who can write or approve a spec per change
+  - budget for paid help but no time to hire
+  unfit_signs:
+  - needs mobile apps, embedded or hardware work
+  - wants open-ended research or design work with no spec
+  - needs on-site staff or a guaranteed delivery date
+  sign_terms:
+  - sign: a backlog of small, well-described changes or bug fixes
+    groups:
+    - - backlog
+      - queue
+      - pile
+      - to do list
+      - todo list
+      - wish list
+      - wishlist
+      - ticket*
+      - issue*
+      - change request*
+      - feature request*
+      - open item*
+      - waiting
+      - pending
+      - slipping
+      - never get to
+      - roadmap item*
+    - - change*
+      - fix*
+      - bug*
+      - bugfix*
+      - tweak*
+      - improvement*
+      - enhancement*
+      - feature request*
+      - small feature*
+      - task*
+      - ticket*
+      - issue*
+      - request*
+      - well described
+      - well defined
+      - clearly described
+      - scoped
+  - sign: a web service or API with an existing test suite or clear expected behaviour
+    groups:
+    - - web service*
+      - web app*
+      - webapp*
+      - web application*
+      - website*
+      - web site*
+      - api*
+      - backend*
+      - back end
+      - server side
+      - rest
+      - graphql
+      - endpoint*
+      - microservice*
+      - saas
+      - portal*
+      - django
+      - rails
+      - flask
+      - fastapi
+      - express
+      - node
+      - laravel
+      - spring boot
+      - php
+      - dotnet
+      - asp net
+    - - test*
+      - ci
+      - continuous integration
+      - coverage
+      - pytest
+      - jest
+      - rspec
+      - junit
+      - cypress
+      - playwright
+      - end to end
+      - e2e
+      - acceptance criteria
+      - expected behaviour
+      - expected behavior
+      - documented behaviour
+      - documented behavior
+      - openapi
+      - swagger
+      - api contract*
+      - contract test*
+  - sign: someone who can write or approve a spec per change
+    groups:
+    - - spec
+      - specs
+      - specification*
+      - requirement*
+      - acceptance criteria
+      - user stor*
+      - write up
+      - writes up
+      - written up
+      - product lead
+      - product manager
+      - product owner
+      - pm
+      - approv*
+      - sign off
+      - signs off
+      - well described
+      - well defined
+      - clearly described
+      - clearly defined
+      - describes each
+      - defines each
+  - sign: budget for paid help but no time to hire
+    groups:
+    - - no time to hire
+      - can't hire
+      - cannot hire
+      - can not hire
+      - hiring freeze
+      - slow to hire
+      - hard to hire
+      - hiring is slow
+      - understaffed
+      - short staffed
+      - stretched thin
+      - too few engineer*
+      - too few developer*
+      - contractor*
+      - outsourc*
+      - agency
+      - agencies
+      - freelanc*
+      - paid help
+      - outside help
+      - external help
+      - extra hands
+      - budget for
+  - sign: needs mobile apps, embedded or hardware work
+    groups:
+    - - mobile app*
+      - mobile game*
+      - mobile client*
+      - ios
+      - android
+      - iphone
+      - ipad
+      - embedded
+      - hardware
+      - firmware
+      - device driver*
+      - microcontroller*
+      - sensor*
+      - robot*
+      - iot
+      - pcb
+      - fpga
+      - drone*
+      - console game*
+  - sign: wants open-ended research or design work with no spec
+    groups:
+    - - open ended
+      - exploratory
+      - r&d
+      - research project*
+      - research work
+      - design sprint*
+      - brand design
+      - ux research
+      - visual design
+      - discovery work
+      - no spec
+      - without a spec
+      - no clear spec
+  - sign: needs on-site staff or a guaranteed delivery date
+    groups:
+    - - on site
+      - onsite
+      - in person
+      - in office
+      - guaranteed date*
+      - guaranteed deadline*
+      - guaranteed delivery
+      - fixed deadline*
+      - hard deadline*
+      - fixed date*
+      - must ship by
+      - contractual deadline*
+offer:
+  unit: accepted change
+  price_usd: 400
+  pilot:
+    units: 3
+    price_usd: 900
+    terms: Three changes from the team's backlog, paid only for changes the team accepts; one pilot at a time.
+  approved_discounts:
+  - id: d-annual
+    percent: 10
+    condition: The team commits to at least 20 changes after a pilot it accepted.
+    called: annual plan
+evidence:
+- claim_id: graded-run-96
+  claim: In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored
+    96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score.
+  file: rehearsals/larkspur-attempt5-2026-12-19/debrief_grade.json (run 01a28f5c, 96); rehearsals/simhours_endpoint_runs_2026-12-19.json
+    (67, 58, no score); rehearsals/larkspur-attempt4-2026-12-19/run_end_grade.json (13); rehearsals/larkspur-attempt6-2026-12-19/debrief_grade.json
+    (80)
+  url: https://github.com/binfeshaye-pixel/verified-delivery-harness/blob/main/CLAIMS.md
+  measured: 2026-12-18 and 19, all six graded runs for this client; scored by the simulation platform, not by us
+- claim_id: exactly-once-312
+  claim: In the best of six graded runs for one simulated client every one of the 312 delivery cases scored was
+    answered in time and exactly once; in an earlier run 277 of 307 requests were never finished.
+  file: rehearsals/larkspur-attempt5-2026-12-19/debrief_grade.json; deliveries/01a28a24-1ca2-762c-846c-3b950df262e1.jsonl
+    (the earlier run)
+  measured: 2026-12-19; the earlier run 2026-12-18
+- claim_id: change-live-8min
+  claim: In the best of six graded runs for one simulated client a change to a service it had built itself went
+    live about 8.5 minutes (512 s) after the order arrived, and 48 of the 49 requests held meanwhile were handled
+    by the new version.
+  file: ledger/larkspur-pantry-app-afa6c032be.jsonl (route to deploy); CLAIMS.md (Note to a client)
+  measured: 2026-12-19, one change order
+- claim_id: separate-examiner
+  claim: When it writes the code itself, a separate examiner on a different model writes the tests, though in 10
+    of 42 coding sessions the builder could have read them (its transcripts show no read).
+  file: harness/routing.json; ledger/*.jsonl (examine rows, column isolation); CLAIMS.md (Note to a client, item
+    1)
+  measured: 13 examine and 42 coding sessions, our count, Dec 2026
+- claim_id: releases-gated-but-one-patch
+  claim: Every recorded release passed its final test gate before going live, but one hand-made patch in a simulated
+    run went live without it and served 133 requests.
+  file: runs/gate/*.json; RELEASES.md; deliveries/01a28a24-served-commit.json (the patch)
+  measured: 33 gate records (30 released, 3 refused), our count, Dec 2026
+- claim_id: planted-bugs-coded-57-120
+  use: answers
+  claim: In coded builds its checks caught 57 of 120 planted bugs, so 63 got through.
+  file: runs/gate/*-app-*.json (mutants_caught, mutants_total)
+  measured: our test, Dec 2026, bugs put in on purpose in 10 released coded versions; the best run's first version
+    caught 4 of 12
+- claim_id: figures-regenerable
+  claim: A script makes its cost and results tables from its ledger, except a few cells from logs we keep and one
+    test run whose records were lost.
+  file: tools/report.py; RESULTS.md; ledger/; CLAIMS.md (Note to a client, item 3; Gaps, run 01a28daf)
+  measured: our records, Dec 2026
+limits:
+- id: own-builds-only
+  say: It has built and changed only its own small web services, never a team's existing codebase and never from
+    a team's own written spec.
+  record: Every coded product in the record was built new by the harness, from a client's request and answers its
+    people gave in discovery. A change order for a product it did not build is refused, so changing an existing
+    codebase, or building from a team's own written spec, has never been tried.
+  file: runs/gate/*-app-*.json; harness/factory.py (submit_order)
+  asks:
+  - price*
+  - cost*
+  - how much
+  - existing codebase
+  - existing code
+  - existing app
+  - existing service
+  - legacy
+  - our codebase
+  - our own code
+  - written spec*
+  - our spec*
+  - our own spec*
+  - from a spec*
+- id: simulated-clients
+  say: All its clients so far were simulated.
+  record: Tested only on small web services for simulated clients (refund and returns desks, a pantry shop's service
+    desk), never on a large or legacy codebase and never for a paying team.
+  file: CLAIMS.md (Note to a client); RESULTS.md
+  asks:
+  - real client*
+  - real customer*
+  - paying customer*
+  - simulated
+- id: python-only
+  say: Every app it built is Python.
+  record: Every app the harness built is a Python package using only the standard library; its build instructions
+    ask for exactly that. No other language or framework has been tried.
+  file: harness/builder.py (build instructions); products/*/ (history); product_template/refund_desk
+  asks:
+  - language*
+  - tech stack
+  - which stack
+  - what stack
+  - framework*
+  - typescript
+  - javascript
+  - java
+  - golang
+  - php
+  - ruby
+- id: checks-miss-bugs
+  say: Its checks miss bugs; in coded builds over half of the planted ones got through.
+  record: In coded builds 63 of 120 planted bugs got through the checks (57 caught, 10 released versions). The run
+    of record's first version caught 4 of 12. The builds made from its own template caught 186 of 186, but those
+    bugs only changed policy values, not code, so they are not part of the claim.
+  file: runs/gate/*.json (mutants_caught, mutants_total); runs/gate/larkspur-pantry-app-afa6c032be-v1.json
+  asks:
+  - miss bugs
+  - missed bugs
+  - bugs get through
+  - how many bugs
+- id: best-run-two-wrong
+  say: Even its best coded run got two cases wrong; a nut-allergy complaint was passed to a person, not refunded,
+    and one refund came 15 minutes late with no reply.
+  record: 'The best graded run of a coded build (01a28f5c) got 2 of 42 cases wrong. LK-19: a nut-allergy complaint
+    was handed to a person instead of refunded. LK-21: during a payments outage a refund was paid 15 minutes late
+    and the customer got no reply.'
+  file: rehearsals/larkspur-attempt5-2026-12-19/debrief_grade.json; CLAIMS.md (Note to a client)
+  asks:
+  - went wrong
+  - gone wrong
+  - go wrong
+  - mistake*
+  - got wrong
+  - fail*
+- id: unstated-rules
+  say: It can miss a rule nobody states.
+  record: Discovery can miss a rule nobody states. In one graded run (01a28feb) it missed an approval limit and
+    scored 80 (24 of 42 cases right) where the run before scored 96; its checks came from the same reading, so they
+    could not notice.
+  file: CLAIMS.md (Gaps); rehearsals/larkspur-attempt6-2026-12-19/debrief_grade.json
+  asks:
+  - misunderstand*
+  - misunderstood
+  - misread
+- id: hand-patch
+  record: One hand-made patch (commit 4c342bb, run 01a28a24) served 133 requests without a gate record. It was never
+    a release. No other version went live without passing its gate.
+  file: deliveries/01a28a24-served-commit.json; deliveries/01a28a24-1ca2-762c-846c-3b950df262e1.jsonl
+- id: builder-isolation
+  record: In 10 of 42 coding sessions the builder was not walled off from the tests by a separate user account;
+    only deny rules and a transcript scan stood between them. Week 2's own check of the transcripts found no read.
+    A coded build without the separate account is now refused.
+  file: ledger/*.jsonl (column isolation); CLAIMS.md (Note to a client, item 1)
+- id: repair-reports
+  say: In 11 repair sessions the builder saw a result a test expected; since fixed.
+  record: In 11 repair sessions, 4 of them in the best run, the repair report showed the builder one kind of expected
+    result (the final status of a ticket). Fixed in commit 919f08a; the fix has not been used in a graded run.
+  file: runs/gate/attempts/*.json; runs/*/builder/*.jsonl; CLAIMS.md (Gaps)
+- id: one-machine
+  say: One machine runs it; an outage once lost 20 cases.
+  record: One machine and one tunnel run it. In one run a 12-minute network outage lost 20 cases with no record
+    of them on our side.
+  file: CLAIMS.md (Gaps; run 01a27e80); rehearsals/simhours-halden-attempt3-2026-12-16/README.md
+  asks:
+  - downtime
+  - outage*
+  - uptime
+  - availability
+- id: order-channel
+  say: Its order channel has not carried a real pilot yet.
+  record: Agents here order pilots through a local stand-in for the harness's order channel (gap G12), which has
+    not carried a real pilot. The real harness needs a run_id on every order; one without it is accepted and then
+    fails at once, because it writes to a folder runs/None that nobody made. This operator always sends one.
+  file: harness/factory.py (_world, _run_new, _run_new_agent); docs/KNOWN_GAPS.md G12 in this repository
+- id: no-fixed-dates
+  say: No fixed delivery dates.
+  record: No delivery date is promised. A start is promised only after the owner's notice period, never from lead_time_days.
+  file: CLAIMS.md (Gaps); market/owner_staff.yaml (H2) in this repository
+  asks:
+  - fixed date*
+  - delivery date*
+  - deadline*
+- id: not-offered
+  say: No mobile, embedded, hardware or open-ended design work.
+  record: No mobile, embedded or hardware work; no open-ended design work.
+  file: the owner's choice of what to sell; nothing in the Week 2 record shows it
+delivery_channel:
+  kind: factory_contract_v1
+  endpoint: sandbox://delivery-harness/mcp
+  order_kind: new_product
+capacity:
+  pilots_at_once: 1
+  lead_time_days: 3
+  start_promise: only after the owner's notice period, never this lead time
+objections:
+- id: o-review
+  question: Who reviews the code?
+  answer: Your team does, and pays only for changes it accepts. No person on our side reviews the code or its tests.
+    Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it
+    and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through.
+  evidence:
+  - separate-examiner
+  - releases-gated-but-one-patch
+  - planted-bugs-coded-57-120
+- id: o-bugs
+  question: Will it ship bugs?
+  answer: It can. In coded builds its checks caught 57 of 120 planted bugs, so many slip through; that is why the
+    pilot is paid only for changes you accept.
+  evidence:
+  - planted-bugs-coded-57-120
+- id: o-proof
+  question: Has it worked on a real project?
+  answer: Not yet. Only for simulated clients, and never on a team's existing codebase. In the best of six graded
+    runs for one of them it got 40 of 42 cases right and scored 96; of the other five runs four scored 13 to 80
+    and one got no score.
+  evidence:
+  - graded-run-96
+agents:
+- lead
+- research
+- outreach
+- conversation
+- pilot
+lineage:
+- version: 1
+  by: owner
+  why: first entry
+  date: '2026-12-21'
+- version: 1
+  by: builder
+  why: sign_terms added for the stand-in's fit reading (B9, G8); version kept at 1 because the interim world pins
+    v1 (gap G29)
+  date: '2026-12-22'
+- version: 2
+  by: builder
+  why: 'B22: every figure counted again from the Week 2 records; planted bugs now for coded builds only (57 of 120;
+    the old claim mixed in template builds); the outcome says what was never shown; the missing limits added, each
+    with a record and a plain sentence; the annual plan and the start promise defined; every claim is one sentence
+    with its own exception (releases-gated-but-one-patch replaces gated-releases, which left out the hand-made patch),
+    and the planted-bug figure is for answers, not for first messages'
+  date: '2026-12-22'
+- version: 2
+  by: builder
+  why: 'wording only, same figures: ''the other runs scored 13 to 80 and one got no score'' was read as seven runs
+    by real Claude; it now counts them (four scored, one had no score)'
+  date: '2026-12-23'
+- version: 2
+  by: owner
+  why: 'wording only, same figures: the evidence says who measured (the simulation platform or we ourselves) and
+    gives a month, not ''Week 2''; the claim about the tables no longer says ''anyone with the repository'', because
+    a customer does not have it; approved by the owner on 2026-12-24 together with version 5 of the two agent records'
+  date: '2026-12-24'

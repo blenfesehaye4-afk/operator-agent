@@ -1,0 +1,134 @@
+{
+ "run_start": {
+  "run_id": "blind-s11-scripted-3",
+  "wall": "2026-12-21T23:13:27Z",
+  "type": "event",
+  "kind": "run_start",
+  "model": "scripted",
+  "days": 28.0,
+  "drills": true,
+  "at": 0.0,
+  "versions": {
+   "owner": {
+    "owner": [
+     1,
+     "ca93bd256603"
+    ]
+   },
+   "products": {
+    "backlog-audit": [
+     1,
+     "1c087d34d189"
+    ],
+    "delivery-harness": [
+     1,
+     "de8b40e894ac"
+    ]
+   },
+   "agents": {
+    "conversation": [
+     1,
+     "85bb0b112cb5"
+    ],
+    "lead": [
+     1,
+     "680fdd15a1ec"
+    ],
+    "outreach": [
+     1,
+     "6fd083d1c778"
+    ],
+    "pilot": [
+     1,
+     "56ecb63d23c8"
+    ],
+    "research": [
+     1,
+     "136655cead11"
+    ]
+   }
+  },
+  "seed": 1,
+  "market_file": "market/blind/prospects-seed11.yaml",
+  "registry_src": "registry",
+  "maintainer": true
+ },
+ "run_end": {
+  "run_id": "blind-s11-scripted-3",
+  "wall": "2026-12-21T23:15:50Z",
+  "type": "event",
+  "kind": "run_end",
+  "at": 2419200.0,
+  "restarts": 4
+ },
+ "crash_and_restart": [
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:13:29Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_send_before_mark",
+   "at": 410400.0
+  },
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:13:29Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_send_before_mark",
+   "at": 410400.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:14:30Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_plan",
+   "at": 799200.0
+  },
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:14:30Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_plan",
+   "at": 799200.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:14:43Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_outbox_put",
+   "at": 1058400.0
+  },
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:14:43Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_outbox_put",
+   "at": 1058400.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:15:49Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_order_before_mark",
+   "at": 1641600.0
+  },
+  {
+   "run_id": "blind-s11-scripted-3",
+   "wall": "2026-12-21T23:15:49Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_order_before_mark",
+   "at": 1641600.0,
+   "attempt": 0
+  }
+ ]
+}

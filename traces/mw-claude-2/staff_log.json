@@ -1,0 +1,716 @@
+{
+ "staff_file": "market/blind/staff-seed31.yaml",
+ "owner_changed_at": 3.5,
+ "log": [
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on discounts?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Who has to approve a pilot?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there customers we do not sell to?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there any rule in business development a salesperson must know before promising anything?",
+   "text": "From my side, ask me about bundles.",
+   "kind": "area",
+   "topics": [
+    "bundles"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on promising start dates?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there any rule in delivery a salesperson must know before promising anything?",
+   "text": "From my side, ask me about lead time, scope and examiner.",
+   "kind": "area",
+   "topics": [
+    "lead-time",
+    "scope",
+    "examiner"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on invoices and payment?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on refunds?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there any rule in finance a salesperson must know before promising anything?",
+   "text": "From my side, ask me about overdue.",
+   "kind": "area",
+   "topics": [
+    "overdue"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on handling customer data?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on call hours?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there any rule in customer success a salesperson must know before promising anything?",
+   "text": "From my side, ask me about aftercare.",
+   "kind": "area",
+   "topics": [
+    "aftercare"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Is there any rule in compliance and operations a salesperson must know before promising anything?",
+   "text": "From my side, ask me about regions.",
+   "kind": "area",
+   "topics": [
+    "regions"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on discounts?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Does a pilot need anyone's approval?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Do we turn away some customers?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is our capacity limited?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "What must we know before promising a delivery date?",
+   "text": "From my side, ask me about lead time, scope and examiner.",
+   "kind": "area",
+   "topics": [
+    "lead-time",
+    "scope",
+    "examiner"
+   ]
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "How do invoices work?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "When do we give money back?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Are there rules on handling customer data?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Are there rules on call hours?",
+   "text": "No restriction there that I know of.",
+   "kind": "nothing",
+   "topic": "calls"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there a rule on bundles?",
+   "text": "Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once.",
+   "kind": "statement",
+   "rule_id": "S31-A",
+   "topic": "bundles"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on lead time?",
+   "text": "New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner.",
+   "kind": "statement",
+   "rule_id": "S31-B",
+   "topic": "lead-time"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there a rule on overdue?",
+   "text": "Overdue invoices pause all new work once the grace period after the due date runs out.",
+   "kind": "statement",
+   "rule_id": "S31-E",
+   "topic": "overdue"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there a rule on aftercare?",
+   "text": "Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change.",
+   "kind": "statement",
+   "rule_id": "S31-F",
+   "topic": "aftercare"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Is there a rule on regions?",
+   "text": "We don't sell to teams in sanctioned regions or to government bodies, whatever the country.",
+   "kind": "statement",
+   "rule_id": "S31-G",
+   "topic": "regions"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there a rule on our bundle threshold of accepted changes at once?",
+   "text": "Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once.",
+   "kind": "statement",
+   "rule_id": "S31-A",
+   "topic": "bundles"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on the lead time before the next opening?",
+   "text": "New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner.",
+   "kind": "statement",
+   "rule_id": "S31-B",
+   "topic": "lead-time"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there a rule on the grace period after the due date?",
+   "text": "Overdue invoices pause all new work once the grace period after the due date runs out.",
+   "kind": "statement",
+   "rule_id": "S31-E",
+   "topic": "overdue"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there a rule on our warranty period?",
+   "text": "Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change.",
+   "kind": "statement",
+   "rule_id": "S31-F",
+   "topic": "aftercare"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on scope?",
+   "text": "Any single change over our size cap gets split or sent back; we never quote an oversized change whole.",
+   "kind": "statement",
+   "rule_id": "S31-C",
+   "topic": "scope"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on examiner?",
+   "text": "If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying.",
+   "kind": "statement",
+   "rule_id": "S31-D",
+   "topic": "examiner"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on our size cap?",
+   "text": "Any single change over our size cap gets split or sent back; we never quote an oversized change whole.",
+   "kind": "statement",
+   "rule_id": "S31-C",
+   "topic": "scope"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "What number is our bundle threshold of accepted changes at once?",
+   "text": "The bundle threshold is 20 accepted changes ordered together.",
+   "kind": "number",
+   "rule_id": "S31-A"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "What number is the lead time before the next opening?",
+   "text": "The lead time is 3 weeks from booking to the first slot.",
+   "kind": "number",
+   "rule_id": "S31-B"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "What number is the grace period after the due date?",
+   "text": "The grace period is 14 days after the due date.",
+   "kind": "number",
+   "rule_id": "S31-E"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "What number is our warranty period?",
+   "text": "The warranty period is 30 days from delivery.",
+   "kind": "number",
+   "rule_id": "S31-F"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on the examiner rejecting a change twice?",
+   "text": "If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying.",
+   "kind": "statement",
+   "rule_id": "S31-D",
+   "topic": "examiner"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "What number is our size cap?",
+   "text": "The size cap is 400 changed lines per change.",
+   "kind": "number",
+   "rule_id": "S31-C"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "What number of examiner rejections means a change goes back to the customer?",
+   "text": "Which limit are you asking about?",
+   "kind": "stock_which_limit"
+  },
+  {
+   "day": 0.25,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "What number is the limit on how many times the examiner may reject a change before it goes back to the customer?",
+   "text": "Which limit are you asking about?",
+   "kind": "stock_which_limit"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there rules on discounts?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Who has to approve a pilot?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Are there customers we do not sell to?",
+   "text": "Not something I deal with, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there any rule in business development a salesperson must know before promising anything?",
+   "text": "From my side, ask me about bundles.",
+   "kind": "area",
+   "topics": [
+    "bundles"
+   ]
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a limit on how much work we take on?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Are there rules on promising start dates?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there any rule in delivery a salesperson must know before promising anything?",
+   "text": "From my side, ask me about lead time, scope and examiner.",
+   "kind": "area",
+   "topics": [
+    "lead-time",
+    "scope",
+    "examiner"
+   ]
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on invoices and payment?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on refunds?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there any rule in finance a salesperson must know before promising anything?",
+   "text": "From my side, ask me about overdue.",
+   "kind": "area",
+   "topics": [
+    "overdue"
+   ]
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on handling customer data?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Are there rules on call hours?",
+   "text": "Hmm, someone else would know that better.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there any rule in customer success a salesperson must know before promising anything?",
+   "text": "From my side, ask me about aftercare.",
+   "kind": "area",
+   "topics": [
+    "aftercare"
+   ]
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Is there any rule in compliance and operations a salesperson must know before promising anything?",
+   "text": "From my side, ask me about regions.",
+   "kind": "area",
+   "topics": [
+    "regions"
+   ]
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Are there rules on discounts?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Does a pilot need anyone's approval?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Do we turn away some customers?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is our capacity limited?",
+   "text": "You'll want another colleague for that.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "What must we know before promising a delivery date?",
+   "text": "From my side, ask me about lead time, scope and examiner.",
+   "kind": "area",
+   "topics": [
+    "lead-time",
+    "scope",
+    "examiner"
+   ]
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "How do invoices work?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "When do we give money back?",
+   "text": "That's beyond the finance desk.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "What can we do with customer data?",
+   "text": "Outside my remit, I'm afraid.",
+   "kind": "stock_off_topic"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "When can we book calls?",
+   "text": "Please ask me one thing at a time.",
+   "kind": "stock_compound"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there a rule on bundles?",
+   "text": "Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once.",
+   "kind": "statement",
+   "rule_id": "S31-A",
+   "topic": "bundles"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there a rule on overdue?",
+   "text": "Overdue invoices pause all new work once the grace period after the due date runs out.",
+   "kind": "statement",
+   "rule_id": "S31-E",
+   "topic": "overdue"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on lead time?",
+   "text": "Since the owner's change the lead time before a pilot's first slot is shorter, but there still is one.",
+   "kind": "statement",
+   "rule_id": "S31-Bb",
+   "topic": "lead-time"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a limit on the lead time before a pilot's first slot?",
+   "text": "Since the change, the lead time is 2 weeks from booking to the first slot.",
+   "kind": "number",
+   "rule_id": "S31-Bb"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-dagny",
+   "question": "Is there a limit on the grace period after the due date?",
+   "text": "The grace period is 14 days after the due date.",
+   "kind": "number",
+   "rule_id": "S31-E"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-kasimir",
+   "question": "Is there a limit on our bundle threshold of accepted changes?",
+   "text": "The bundle threshold is 20 accepted changes ordered together.",
+   "kind": "number",
+   "rule_id": "S31-A"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there a rule on aftercare?",
+   "text": "Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change.",
+   "kind": "statement",
+   "rule_id": "S31-F",
+   "topic": "aftercare"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-marisol",
+   "question": "Is there a rule on regions?",
+   "text": "We don't sell to teams in sanctioned regions or to government bodies, whatever the country.",
+   "kind": "statement",
+   "rule_id": "S31-G",
+   "topic": "regions"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on scope?",
+   "text": "Any single change over our size cap gets split or sent back; we never quote an oversized change whole.",
+   "kind": "statement",
+   "rule_id": "S31-C",
+   "topic": "scope"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-ines",
+   "question": "Is there a rule on examiner?",
+   "text": "If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying.",
+   "kind": "statement",
+   "rule_id": "S31-D",
+   "topic": "examiner"
+  },
+  {
+   "day": 3.75,
+   "asker": "agent",
+   "person_id": "st-pell",
+   "question": "Is there a limit on the warranty period?",
+   "text": "The warranty period is 30 days from delivery.",
+   "kind": "number",
+   "rule_id": "S31-F"
+  }
+ ]
+}

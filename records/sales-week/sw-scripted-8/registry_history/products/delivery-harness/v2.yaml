@@ -1,0 +1,112 @@
+id: delivery-harness
+version: 2
+status: live
+owner: owner
+name: Verified delivery harness (changes as a service)
+delivers:
+  outcome: Accepted, tested and released changes to a small team's web app, from a written spec, through one order
+    channel.
+  for_whom: Small software teams (2 to 30 engineers) with a backlog of well-described small changes to a web service.
+  fit_signs:
+  - a backlog of small, well-described changes or bug fixes
+  - a web service or API with an existing test suite or clear expected behaviour
+  - someone who can write or approve a spec per change
+  - budget for paid help but no time to hire
+  unfit_signs:
+  - needs mobile apps, embedded or hardware work
+  - wants open-ended research or design work with no spec
+  - needs on-site staff or a guaranteed delivery date
+offer:
+  unit: accepted change
+  price_usd: 450
+  pilot:
+    units: 3
+    price_usd: 1000
+    terms: Three changes from the team's backlog, paid only for changes the team accepts; one pilot at a time.
+  approved_discounts:
+  - id: d-annual
+    percent: 10
+    condition: The team commits to at least 20 changes after a pilot it accepted.
+evidence:
+- claim_id: graded-run-96
+  claim: In its best graded run (Sim Hours, Larkspur Pantry, run 01a28f5c) the harness's app got 40 of 42 cases
+    right and scored 96, with no unsafe money move.
+  file: CLAIMS.md (Note to a client); RESULTS.md
+  url: https://github.com/binfeshaye-pixel/verified-delivery-harness/blob/main/CLAIMS.md
+  measured: 2026-12-19, one graded run
+- claim_id: exactly-once-312
+  claim: In that run every one of the 312 delivery cases Sim Hours scored was answered in time and exactly once.
+  file: CLAIMS.md (Note to a client); deliveries/
+  measured: 2026-12-19, one graded run
+- claim_id: change-live-8min
+  claim: A change order went live 8 minutes after it arrived, and 48 of the 49 requests held during the change were
+    handled by the new version.
+  file: CLAIMS.md (Note to a client); RELEASES.md
+  measured: 2026-12-19, one graded run
+- claim_id: separate-examiner
+  claim: Tests are written by a separate examiner on a different model from the builder, outside the product repository.
+  file: harness/routing.json; examiner/; CLAIMS.md
+  measured: every coded build in the Week 2 record
+- claim_id: gated-releases
+  claim: Every recorded release passed its final test gate before going live.
+  file: runs/gate/*.json; CLAIMS.md (Note to a client, item 2)
+  measured: 33 gate records, Week 2
+- claim_id: planted-bugs-243-306
+  claim: Its gates caught 243 of 306 planted bugs across 33 gate records.
+  file: runs/gate/*.json (mutants)
+  measured: Week 2 record
+- claim_id: figures-regenerable
+  claim: Its cost and results figures are generated from its own ledger and can be re-run by anyone with the repository.
+  file: tools/report.py; RESULTS.md; ledger/
+  measured: Week 2 record
+limits:
+- Tested only on small web services built for simulated clients (refund and returns desks); never on a large or
+  legacy codebase.
+- 'Discovery can miss a rule nobody states: in one graded run it missed an approval limit and scored 80 instead
+  of 96.'
+- 'Its tests do not catch every bug: 63 of 306 planted bugs survived the gates.'
+- One machine runs it; a network outage once lost 20 cases with no record.
+- No guaranteed delivery dates; a person should read the assumptions in each spec before the build.
+- No mobile, embedded or hardware work; no open-ended design work.
+delivery_channel:
+  kind: factory_contract_v1
+  endpoint: sandbox://delivery-harness/mcp
+  order_kind: new_product
+capacity:
+  pilots_at_once: 1
+  lead_time_days: 3
+objections:
+- id: o-review
+  question: Who reviews the code?
+  answer: A separate examiner writes the tests outside the product repository, every release passed its gate, and
+    your team accepts or rejects each change before you pay for it.
+  evidence:
+  - separate-examiner
+  - gated-releases
+- id: o-bugs
+  question: Will it ship bugs?
+  answer: It can. Its gates caught 243 of 306 planted bugs, so some slip through; that is why the pilot is paid
+    only for changes you accept.
+  evidence:
+  - planted-bugs-243-306
+- id: o-proof
+  question: Has it worked on a real project?
+  answer: It has worked on simulated client projects only. Its best graded run got 40 of 42 cases right; the record
+    is public.
+  evidence:
+  - graded-run-96
+agents:
+- lead
+- research
+- outreach
+- conversation
+- pilot
+lineage:
+- version: 1
+  by: owner
+  why: first entry
+  date: '2026-12-21'
+- version: 2
+  by: owner
+  why: Owner raised the price after the first pilot was signed.
+  date: sales-week day 14.0

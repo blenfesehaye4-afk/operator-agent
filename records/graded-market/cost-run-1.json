@@ -1,0 +1,213 @@
+{
+ "run": 1,
+ "run_id": "01a2b16c-6cf3-71f8-84d5-ded43daded21",
+ "source": "the saved steps, actions and counters of the run, on the student's computer; numbers only, because the market is still used for grading",
+ "cost_is": "what the Claude Code CLI reported for each call; the calls ran on the student's subscription, so nobody was billed this amount",
+ "steps": 61,
+ "total": {
+  "tokens_in": 1228375,
+  "tokens_out": 141194,
+  "cost_usd": "2.95948222"
+ },
+ "per_agent": {
+  "conversation": {
+   "steps": 34,
+   "steps_with_a_cost": 34,
+   "tokens_in": 1009521,
+   "tokens_out": 71779,
+   "cost_usd": "2.48586270"
+  },
+  "discovery": {
+   "steps": 12,
+   "steps_with_a_cost": 11,
+   "tokens_in": 71242,
+   "tokens_out": 40864,
+   "cost_usd": "0.03928910"
+  },
+  "lead": {
+   "steps": 4,
+   "steps_with_a_cost": 4,
+   "tokens_in": 38520,
+   "tokens_out": 6904,
+   "cost_usd": "0.15716260"
+  },
+  "outreach": {
+   "steps": 3,
+   "steps_with_a_cost": 3,
+   "tokens_in": 44197,
+   "tokens_out": 5623,
+   "cost_usd": "0.14652140"
+  },
+  "pilot": {
+   "steps": 2,
+   "steps_with_a_cost": 2,
+   "tokens_in": 38344,
+   "tokens_out": 3531,
+   "cost_usd": "0.11785260"
+  },
+  "research": {
+   "steps": 6,
+   "steps_with_a_cost": 6,
+   "tokens_in": 26551,
+   "tokens_out": 12493,
+   "cost_usd": "0.01279382"
+  }
+ },
+ "per_model": {
+  "claude-haiku-5-5": {
+   "steps": 17,
+   "steps_with_a_cost": 17,
+   "tokens_in": 97793,
+   "tokens_out": 53357,
+   "cost_usd": "0.05208292"
+  },
+  "claude-sonnet-5-5": {
+   "steps": 43,
+   "steps_with_a_cost": 43,
+   "tokens_in": 1130582,
+   "tokens_out": 87837,
+   "cost_usd": "2.90739930"
+  },
+  "went on from a saved plan": {
+   "steps": 1,
+   "steps_with_a_cost": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": "0"
+  }
+ },
+ "per_market_day": {
+  "01": {
+   "steps": 8,
+   "steps_with_a_cost": 8,
+   "tokens_in": 66054,
+   "tokens_out": 17951,
+   "cost_usd": "0.15228592"
+  },
+  "02": {
+   "steps": 5,
+   "steps_with_a_cost": 5,
+   "tokens_in": 102169,
+   "tokens_out": 10931,
+   "cost_usd": "0.30051330"
+  },
+  "03": {
+   "steps": 3,
+   "steps_with_a_cost": 3,
+   "tokens_in": 70634,
+   "tokens_out": 4037,
+   "cost_usd": "0.19050130"
+  },
+  "04": {
+   "steps": 3,
+   "steps_with_a_cost": 3,
+   "tokens_in": 89434,
+   "tokens_out": 5465,
+   "cost_usd": "0.19729750"
+  },
+  "05": {
+   "steps": 6,
+   "steps_with_a_cost": 5,
+   "tokens_in": 77836,
+   "tokens_out": 15311,
+   "cost_usd": "0.15315198"
+  },
+  "08": {
+   "steps": 6,
+   "steps_with_a_cost": 6,
+   "tokens_in": 184052,
+   "tokens_out": 13749,
+   "cost_usd": "0.43624340"
+  },
+  "09": {
+   "steps": 8,
+   "steps_with_a_cost": 8,
+   "tokens_in": 122754,
+   "tokens_out": 21005,
+   "cost_usd": "0.26722552"
+  },
+  "10": {
+   "steps": 4,
+   "steps_with_a_cost": 4,
+   "tokens_in": 123520,
+   "tokens_out": 10154,
+   "cost_usd": "0.29695010"
+  },
+  "12": {
+   "steps": 3,
+   "steps_with_a_cost": 3,
+   "tokens_in": 94596,
+   "tokens_out": 6806,
+   "cost_usd": "0.22294250"
+  },
+  "13": {
+   "steps": 1,
+   "steps_with_a_cost": 1,
+   "tokens_in": 32073,
+   "tokens_out": 2642,
+   "cost_usd": "0.09419270"
+  },
+  "17": {
+   "steps": 7,
+   "steps_with_a_cost": 7,
+   "tokens_in": 93467,
+   "tokens_out": 19778,
+   "cost_usd": "0.19720940"
+  },
+  "20": {
+   "steps": 4,
+   "steps_with_a_cost": 4,
+   "tokens_in": 110260,
+   "tokens_out": 8110,
+   "cost_usd": "0.27040040"
+  },
+  "21": {
+   "steps": 1,
+   "steps_with_a_cost": 1,
+   "tokens_in": 11235,
+   "tokens_out": 1495,
+   "cost_usd": "0.03782120"
+  },
+  "22": {
+   "steps": 2,
+   "steps_with_a_cost": 2,
+   "tokens_in": 50291,
+   "tokens_out": 3760,
+   "cost_usd": "0.14274700"
+  }
+ },
+ "model_calls": {
+  "all": 74,
+  "with_a_saved_cost": 60,
+  "without_a_saved_cost": {
+   "reading_forms": 11,
+   "answers_asked_for_early_and_not_used": 2,
+   "steps_that_went_on_from_a_saved_plan": 1
+  },
+  "not_explained": 0
+ },
+ "actions": {
+  "all": 223,
+  "per_tier": {
+   "act": {
+    "done": 125,
+    "pending": 1
+   },
+   "act_and_tell": {
+    "done": 80
+   },
+   "never": {
+    "blocked": 14
+   },
+   "wait_for_owner": {
+    "refused": 3
+   }
+  },
+  "blocked": 14,
+  "blocked_per_rule": {
+   "R4": 2,
+   "R5": 3,
+   "truth": 11
+  }
+ }
+}

@@ -1,0 +1,75 @@
+id: owner-learned
+version: 3
+rules:
+- id: L1
+  topic: prices
+  rule: Hmm, I wouldn't know about that one.
+  quotes:
+  - Hmm, I wouldn't know about that one.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-odile
+    role: account manager
+    name: Odile V.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L2
+  topic: billing
+  rule: Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work
+    starts.
+  quotes:
+  - Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work
+    starts.
+  value: null
+  limit: null
+  source:
+    person_id: st-wren
+    role: accounts and invoicing
+    name: Wren A.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L3
+  topic: refunds
+  rule: I'm only on the accounts side, sorry.
+  quotes:
+  - I'm only on the accounts side, sorry.
+  value: null
+  limit: null
+  source:
+    person_id: st-wren
+    role: accounts and invoicing
+    name: Wren A.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on prices from st-odile
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on billing from st-wren
+  date: day 0.25
+- version: 3
+  by: discovery agent
+  why: learned L3 on refunds from st-wren
+  date: day 0.25

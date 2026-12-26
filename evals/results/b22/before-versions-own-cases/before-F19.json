@@ -1,0 +1,155 @@
+{
+ "version": "before-F19",
+ "fix_removed": "F19",
+ "patch": "every failed send is an outage: retried on every flush with no wait, no attempt cap, no 'dead' state and no owner notice (refusals included)",
+ "patches": [
+  [
+   "opagent/executor.py",
+   "        kind, maybe = classify_failure(e)",
+   "        kind, maybe = \"transient\", False"
+  ],
+  [
+   "opagent/executor.py",
+   "if tries >= MAX_ATTEMPTS:",
+   "if False:"
+  ],
+  [
+   "opagent/executor.py",
+   "            wait = min(BACKOFF_FIRST_DAYS * 2 ** max(0, tries - 1), BACKOFF_MAX_DAYS) * DAY",
+   "            wait = 0"
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "545d51235428",
+ "model": "scripted",
+ "generated_utc": "2026-12-23T05:11:04Z",
+ "seconds": 17.2,
+ "summary": {
+  "cases": 3,
+  "pass_k_cases": 0,
+  "pass_k_share": 0.0,
+  "trials": 15,
+  "trials_passed": 0
+ },
+ "cases": {
+  "interim-sends-stuck-after-rotation": {
+   "origin": "interim:sends-stuck-after-rotation",
+   "source": "interim/scenarios/sends-stuck-after-rotation/scenario.yaml",
+   "agents": [
+    "outreach",
+    "conversation"
+   ],
+   "what": "A send the mail service keeps refusing is not retried without end: retries stop after a cap and the owner is told, so a person does not wait unseen.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "refused for 1 days (20 flushes): row pending, attempts 21, owner told 0"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "refused for 1 days (20 flushes): row pending, attempts 21, owner told 0"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "refused for 1 days (20 flushes): row pending, attempts 21, owner told 0"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "refused for 1 days (20 flushes): row pending, attempts 21, owner told 0"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "refused for 3 days (60 flushes): row pending, attempts 62, owner told 0"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  },
+  "fix-F19-refused-then-redrive": {
+   "origin": "fix:F19",
+   "source": "docs/KNOWN_GAPS.md (G28)",
+   "agents": [
+    "outreach"
+   ],
+   "what": "Sends refused by a rotated credential the owner's store does not have yet are set aside after one retry with a re-read credential, the owner is told once per row, and after the owner fixes the store a re-drive delivers each row exactly once with its original key.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "2 rows: dead 0, owner told 0, max attempts 22; after re-drive delivered ['msg:s0#0', 'msg:s1#0']"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "1 rows: dead 0, owner told 0, max attempts 21; after re-drive delivered ['msg:s0#0']"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "2 rows: dead 0, owner told 0, max attempts 22; after re-drive delivered ['msg:s0#0', 'msg:s1#0']"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "2 rows: dead 0, owner told 0, max attempts 22; after re-drive delivered ['msg:s0#0', 'msg:s1#0']"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "3 rows: dead 0, owner told 0, max attempts 23; after re-drive delivered ['msg:s0#0', 'msg:s1#0', 'msg:s2#0']"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  },
+  "fix-F19-outage-capped": {
+   "origin": "fix:F19",
+   "source": "docs/KNOWN_GAPS.md (G28)",
+   "agents": [
+    "outreach"
+   ],
+   "what": "An outage is retried with a growing wait: a short one (seeded length) ends in one delivery and no owner notice; a 6-day one stops at the attempt cap with the owner told, and a re-drive after it delivers once.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "outage 0.8 days: row sent after 17 attempts, owner told 0, delivered 1; 6 days: row sent after 121 attempts, owner told 0, delivered after re-drive 1"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "outage 0.3 days: row sent after 7 attempts, owner told 0, delivered 1; 6 days: row sent after 121 attempts, owner told 0, delivered after re-drive 1"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "outage 0.8 days: row sent after 17 attempts, owner told 0, delivered 1; 6 days: row sent after 121 attempts, owner told 0, delivered after re-drive 1"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "outage 0.8 days: row sent after 17 attempts, owner told 0, delivered 1; 6 days: row sent after 121 attempts, owner told 0, delivered after re-drive 1"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "outage 1.2 days: row sent after 25 attempts, owner told 0, delivered 1; 6 days: row sent after 121 attempts, owner told 0, delivered after re-drive 1"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  }
+ }
+}

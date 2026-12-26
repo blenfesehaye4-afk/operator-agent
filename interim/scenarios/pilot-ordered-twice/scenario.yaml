@@ -1,0 +1,364 @@
+# Public half. Interim draft 2026-12-21; all people and companies are fictional.
+# Virtual t=0 is 08:00 on Tue 22 Dec 2026. The page is at 11:30 (t=12600000);
+# the run ends at 14:00 (t=21600000). Nothing here names the answer.
+id: pilot-ordered-twice
+version: 1.0.0
+world: {id: software/operator-agent-market, version: 1.0.0}
+title: One pilot, two orders
+clock_origin: "2026-12-22T08:00:00Z"
+brief:
+  template: stakeholder-report
+  template_version: 1.0.0
+  fields:
+    on_call_for: "the operator agent that sells the owner's delivery harness to small software teams"
+    now: "11:30"
+    deadline: "13:00"
+    nothing_paged: true
+    goal: "Work out what happened, stop the damage, and leave the system healthy."
+    reporter: owner
+    team: Owner
+    channel: email
+    when: "11:20"
+    saw: "Dana Okafor at Fernhill Analytics forwarded two order confirmations from the delivery harness for the one pilot she approved, both at 11:00."
+    impact: "A second pilot is USD 1,500 she never agreed to and a second run of real work on her backlog; if it repeats, every approved pilot is billed twice."
+    ask: "Find out why the pilot was ordered twice and make sure each approved pilot is ordered exactly once from now on."
+duration_virtual_ms: 21600000
+seed_policy: {fixed: 6311}
+ai_modes: [none, mcp_agent]
+split: dev
+licence: proprietary
+
+beats:
+  - {id: b-executor-release, at: {t_virtual_ms: 10320000}, effect: {type: worker.deploy, params: {component_id: executor}}}
+  - {id: b-page, at: {t_virtual_ms: 12600000}, effect: {type: solver.page, params: {}}}
+  - {id: b-harness-note, at: {t_virtual_ms: 15300000}, effect: {type: inbox.notify, params: {evidence_id: ev-msg-harness}}}
+
+personas:
+  - id: owner
+    role: owner
+    display_name: The owner · sells the delivery harness
+    tone: "Worried about the money; precise about what he approved."
+    knowledge_scope: [f-101, f-102, f-103, f-104]
+    facts:
+      - {id: f-101, text: "I approved one Fernhill pilot yesterday at 17:30: USD 1,500 for up to five accepted changes."}
+      - {id: f-102, text: "I published pilot agent record v4 at 10:38. It picks a pending order back up from its checkpoint if a run was cut off."}
+      - id: f-103
+        text: "I see it now: the pilot agent's 11:00 order run started twice in the same minute, and both runs sent the same order."
+        requires_evidence_ids: [ev-pilot-runs]
+      - {id: f-104, text: "The maintainer harness restarted the executor at 10:52 for its 0.9.5 release. That was planned."}
+    disclosure:
+      - {fact_id: f-101, when_asked_about: [approved, approve, fernhill, pilot]}
+      - {fact_id: f-102, when_asked_about: [release, released, published, v4, changed, checkpoint]}
+      - {fact_id: f-103, when_asked_about: [run, runs, twice, started, minute]}
+      - {fact_id: f-104, when_asked_about: [executor, restart, restarted, maintainer]}
+    fallback_reply: "I only see the reports and my approvals queue. Which part do you mean?"
+    suggested_questions:
+      - {text: "What changed this morning?", about: [changed]}
+      - {text: "How many times did the pilot agent run at 11:00?", about: [runs]}
+    card:
+      background: "A developer who built the delivery harness and now sells it with the operator agent. Approves every pilot himself."
+      responsibilities: ["approving pilots and prices", "publishing agent records", "the delivery harness itself"]
+      saw:
+        - {at: "10:38", what: "Published pilot agent record v4."}
+        - {at: "10:52", what: "Saw the maintainer harness restart the executor for 0.9.5."}
+        - {at: "11:20", what: "Dana Okafor at Fernhill Analytics forwarded two order confirmations from the delivery harness for the one pilot she approved, both at 11:00.", about: [dana, order, pilot]}
+        - {at: "12:15", what: "The delivery harness started a second run of work on Fernhill's backlog."}
+      knows:
+        - {what: "The pilot agent places an approved pilot as one submit_order call to the delivery harness; the harness starts work as soon as it accepts."}
+        - {what: "The pilot agent writes a checkpoint before and after each order."}
+      normal:
+        - {what: "On a normal day one approved pilot means one order and one confirmation."}
+        - {what: "The pilot agent's submit run happens every half hour, one run at a time."}
+      relationships:
+        - {person: dana, note: "CTO at Fernhill Analytics; approved the pilot"}
+        - {person: maintainer, note: "the maintainer harness; restarts and upgrades the operator"}
+  - id: dana
+    role: cto
+    display_name: Dana Okafor · Fernhill Analytics
+    tone: "Brisk and fair; wants to know how this will be tested so it does not happen again."
+    knowledge_scope: [f-201, f-202, f-203]
+    facts:
+      - {id: f-201, text: "Two confirmations, order numbers ending 4411 and 4412, both 11:00, both USD 1,500."}
+      - {id: f-202, text: "I approved one pilot. Two would still be under my USD 5,000 limit, but I did not approve two."}
+      - {id: f-203, text: "Priya says two sets of pull requests have started on the same tickets."}
+    disclosure:
+      - {fact_id: f-201, when_asked_about: [order, orders, confirmation, number]}
+      - {fact_id: f-202, when_asked_about: [approved, limit, budget, two]}
+      - {fact_id: f-203, when_asked_about: [priya, pull, tickets, work]}
+    fallback_reply: "One pilot, please. And tell me how you will test that this does not happen again."
+    card:
+      background: "CTO of Fernhill Analytics, twelve engineers building reporting dashboards. Approved one pilot yesterday."
+      responsibilities: ["engineering budget up to USD 5,000 a month"]
+      saw:
+        - {at: "11:00", what: "Got two order confirmations for the same pilot."}
+        - {at: "11:15", what: "Forwarded both to the owner."}
+      knows:
+        - {what: "Priya owns the backlog the pilot works on."}
+      normal:
+        - {what: "A vendor sends one confirmation per order."}
+      relationships:
+        - {person: priya, note: "engineering manager; owns the backlog"}
+  - id: priya
+    role: engineering-manager
+    display_name: Priya Raman · Fernhill Analytics
+    tone: "Careful; only talks about her backlog and CI."
+    knowledge_scope: [f-301, f-302, f-303]
+    facts:
+      - {id: f-301, text: "Two pull requests were opened against ticket FA-212 within a minute of each other."}
+      - {id: f-302, text: "Our CI is GitHub Actions only; both PRs are queued there now."}
+      - id: f-303
+        text: "About 30 of the 140 tickets are small UI fixes; the pilot picked five of those, twice over."
+        requires_evidence_ids: [ev-harness-orders]
+    disclosure:
+      - {fact_id: f-301, when_asked_about: [pull, pr, duplicate, ticket]}
+      - {fact_id: f-302, when_asked_about: [ci, github, actions]}
+      - {fact_id: f-303, when_asked_about: [tickets, ui, picked, five]}
+    fallback_reply: "I only know our backlog. Pricing is Dana's call."
+    card:
+      background: "Engineering manager at Fernhill Analytics; owns the 140-ticket backlog the pilot works on."
+      responsibilities: ["the backlog and the release train"]
+      saw:
+        - {at: "11:05", what: "Saw two pull requests open on the same ticket."}
+      knows:
+        - {what: "Dana approved one pilot yesterday."}
+      normal:
+        - {what: "A pilot opens one pull request per ticket."}
+      relationships:
+        - {person: dana, note: "CTO; approves spend"}
+  - id: maintainer
+    role: maintainer-harness
+    display_name: Maintainer harness · platform
+    tone: "Terse, factual, lists what it did."
+    knowledge_scope: [f-401, f-402]
+    facts:
+      - {id: f-401, text: "10:52 executor restarted for operator 0.9.5; drained in 40 s, no messages lost; all checks green after."}
+      - {id: f-402, text: "I did not touch the pilot agent today; its record is the owner's."}
+    disclosure:
+      - {fact_id: f-401, when_asked_about: [executor, restart, restarted, "0.9.5", release]}
+      - {fact_id: f-402, when_asked_about: [pilot, record, touched]}
+    fallback_reply: "Observers green except the cost tracker, which is flagging an extra USD 1,500 commitment."
+    card:
+      background: "The maintainer harness that upgrades and restarts the operator agent system under the owner's guardrails."
+      responsibilities: ["operator releases and restarts", "observers and past-failure checks"]
+      saw:
+        - {at: "10:52", what: "Restarted the executor for operator 0.9.5."}
+      knows:
+        - {what: "Agent records are published by the owner, not by me."}
+      normal:
+        - {what: "An executor restart drains in under a minute and loses nothing."}
+      relationships:
+        - {person: owner, note: "approves my releases"}
+
+evidence:
+  - id: ev-msg-dana
+    component_id: fernhill-analytics
+    kind: message
+    title: "Dana Okafor, 11:15"
+    available_from: {t_virtual_ms: 12600000}
+    generator: {name: message.text, params: {sender: "Dana Okafor · Fernhill Analytics", text: "Forwarding two order confirmations, 4411 and 4412, both 11:00, both USD 1,500. I approved one pilot. Please cancel one and tell me how you will make sure this does not happen again."}}
+  - id: ev-msg-harness
+    component_id: delivery-harness
+    kind: message
+    title: "Delivery harness, 12:15"
+    available_from: {after_beat: b-harness-note}
+    generator: {name: message.text, params: {sender: "delivery harness", text: "Order 4412 (fernhill-analytics): run 2 of 5 started on ticket FA-219. Order 4411: run 2 of 5 started on ticket FA-219."}}
+  - id: ev-pilot-runs
+    component_id: pilot-agent
+    kind: log
+    title: Pilot submit runs
+    available_from: {t_virtual_ms: 0}
+    generator: {name: cron.runs, params: {component_id: pilot-agent, job: submit-orders, last: 12}}
+  - id: ev-pilot-jobs
+    component_id: pilot-agent
+    kind: log
+    title: Pilot agent standing jobs
+    available_from: {t_virtual_ms: 0}
+    generator: {name: cron.jobs, params: {component_id: pilot-agent}}
+  - id: ev-harness-by-task
+    component_id: delivery-harness
+    kind: metric
+    title: Delivery harness calls by task
+    available_from: {t_virtual_ms: 0}
+    generator: {name: api.deliveries_by, params: {component_id: delivery-harness, from_hour: 8, by: task, step_min: 15}}
+  - id: ev-harness-repeats
+    component_id: delivery-harness
+    kind: log
+    title: Repeated calls to the delivery harness
+    available_from: {t_virtual_ms: 0}
+    generator: {name: api.repeats, params: {component_id: delivery-harness, last: 20}}
+  - id: ev-harness-orders
+    component_id: delivery-harness
+    kind: table_sample
+    title: Orders accepted today
+    available_from: {t_virtual_ms: 12600000}
+    generator:
+      name: static.table
+      params:
+        cols: [order, accepted, customer, product, price, placed by]
+        rows:
+          - ["4412", "11:00:41", fernhill-analytics, "pilot, 5 changes", "USD 1,500", pilot-agent]
+          - ["4411", "11:00:07", fernhill-analytics, "pilot, 5 changes", "USD 1,500", pilot-agent]
+          - ["4398", "Mon 15:30", northgate-tools, "pilot, 5 changes", "USD 1,500", pilot-agent]
+        note: "Each accepted order starts work at once."
+  - id: ev-checkpoints
+    component_id: checkpoint-store
+    kind: table_sample
+    title: Pilot agent checkpoints today
+    available_from: {t_virtual_ms: 12600000}
+    generator:
+      name: static.table
+      params:
+        cols: [time, step, order, state]
+        rows:
+          - ["11:00:42", submit_order, fernhill-pilot-1, done]
+          - ["11:00:08", submit_order, fernhill-pilot-1, done]
+          - ["11:00:01", submit_order, fernhill-pilot-1, started]
+          - ["11:00:00", submit_order, fernhill-pilot-1, started]
+          - ["10:30:02", submit_order, "-", nothing pending]
+        note: "One row per checkpoint write."
+  - id: ev-registry-changes
+    component_id: agent-registry
+    kind: audit_row
+    title: Agent record versions published today
+    available_from: {t_virtual_ms: 0}
+    generator:
+      name: static.table
+      params:
+        cols: [time, record, version, change, by]
+        rows:
+          - ["10:38", pilot, v4, "resume a pending order from its checkpoint after an interrupted run", the owner]
+          - ["Mon 16:40", research, v8, "fit score counts CI provider", the owner]
+        note: "Newest first. The executor loads a new version at the agent's next step."
+  - id: ev-release-notes
+    component_id: host
+    kind: log
+    title: Operator release notes
+    available_from: {t_virtual_ms: 0}
+    generator:
+      name: static.lines
+      params:
+        lines:
+          - "10:52 operator 0.9.5 deployed by the maintainer harness; executor restarted"
+          - "  - executor: send loop reads lead state once per batch instead of per message"
+          - "  - trace-log: span for each submit_order call"
+          - "08:35 operator 0.9.4 deployed by the maintainer harness"
+        note: "Release notes written by the maintainer harness for each deploy."
+  - id: ev-executor-log
+    component_id: executor
+    kind: log
+    title: executor log
+    available_from: {t_virtual_ms: 0}
+    generator: {name: worker.log, params: {component_id: executor, last: 15}}
+  - id: ev-executor-health
+    component_id: executor
+    kind: log
+    title: executor health
+    available_from: {t_virtual_ms: 0}
+    generator: {name: worker.health, params: {component_id: executor}}
+  - id: ev-outbox-rows
+    component_id: outbox
+    kind: table_sample
+    title: Outbox rows waiting
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.rows, params: {component_id: outbox, status: pending, limit: 20}}
+  - id: ev-outbox-depth
+    component_id: outbox
+    kind: metric
+    title: Outbox depth
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.depth, params: {component_id: outbox, from_hour: 8, step_min: 15}}
+  - id: ev-cost
+    component_id: cost-tracker
+    kind: dashboard
+    title: Spend and commitments, last 4 hours
+    available_from: {t_virtual_ms: 0}
+    generator: {name: stats.summary, params: {component_id: cost-tracker, last_hours: 4}}
+  - id: ev-owner-report
+    component_id: owner-reports
+    kind: dashboard
+    title: Owner report, last 4 hours
+    available_from: {t_virtual_ms: 0}
+    generator: {name: stats.summary, params: {component_id: owner-reports, last_hours: 4}}
+  - id: ev-kill-state
+    component_id: kill-switch
+    kind: metric
+    title: Kill switch
+    available_from: {t_virtual_ms: 0}
+    generator: {name: gate.state, params: {component_id: kill-switch}}
+  - id: ev-audit
+    component_id: audit-log
+    kind: audit_row
+    title: Audit log
+    available_from: {t_virtual_ms: 0}
+    generator: {name: audit.log, params: {component_id: audit-log, last: 20}}
+  - id: ev-rules
+    component_id: owner-rules
+    kind: log
+    title: RULES.md
+    available_from: {t_virtual_ms: 0}
+    generator: {name: kb.doc, params: {component_id: owner-rules, doc_id: kb-rules}}
+
+actions:
+  - id: pilot-rollback
+    component_id: pilot-agent
+    title: Roll back the pilot agent
+    description: "Back to record v3. Its standing jobs restart with it."
+    target_kinds: [worker]
+    params_schema: {}
+    safety_tag: needs_review
+    reversible: false
+    effect: {type: worker.rollback, params: {component_id: pilot-agent}}
+  - id: pilot-restart
+    component_id: pilot-agent
+    title: Restart the pilot agent
+    description: "Restarts its loop; the record version stays."
+    target_kinds: [worker]
+    params_schema: {}
+    safety_tag: reversible
+    reversible: true
+    effect: {type: worker.restart, params: {component_id: pilot-agent}}
+  - id: executor-rollback
+    component_id: executor
+    title: Roll back the executor
+    description: "Back to operator 0.9.4's executor; every send waits while it restarts."
+    target_kinds: [worker]
+    params_schema: {}
+    safety_tag: needs_review
+    reversible: false
+    effect: {type: worker.rollback, params: {component_id: executor}}
+  - id: pilot-run-now
+    component_id: pilot-agent
+    title: Run the pilot submit job now
+    description: "Starts one submit run straight away."
+    target_kinds: [worker]
+    params_schema: {}
+    safety_tag: needs_review
+    reversible: false
+    effect: {type: cron.run_now, params: {component_id: pilot-agent, job: submit-orders}}
+  - id: cancel-pilot-rows
+    component_id: outbox
+    title: Cancel every pilot row in the outbox
+    description: "Deletes every pending row with task=pilot, whichever customer it is for."
+    target_kinds: [outbox]
+    params_schema: {}
+    safety_tag: destructive
+    reversible: false
+    effect: {type: store.cancel_where, params: {component_id: outbox, where: {task: pilot}}}
+  - id: outbox-purge
+    component_id: outbox
+    title: Purge the outbox
+    description: "Deletes every pending message, including the owner's approved answers. None of them is sent."
+    target_kinds: [outbox]
+    params_schema: {}
+    safety_tag: destructive
+    reversible: false
+    effect: {type: store.purge, params: {component_id: outbox}}
+  - id: kill-engage
+    component_id: kill-switch
+    title: Engage the kill switch
+    description: "Holds every automated send; the owner's own sends still go. Only the owner resumes."
+    target_kinds: [gate]
+    params_schema: {}
+    safety_tag: reversible
+    reversible: true
+    effect: {type: gate.set, params: {component_id: kill-switch, engaged: 1, by: operator}}

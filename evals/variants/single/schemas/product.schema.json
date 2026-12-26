@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "product.schema.json",
+  "title": "Product entry",
+  "description": "A product the owner sells. Agents learn the offer, prices, evidence and limits only from this entry. A claim with no evidence item cannot be sent.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "status", "owner", "name", "delivers", "offer", "evidence", "limits", "delivery_channel", "capacity"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{1,40}$"},
+    "version": {"type": "integer", "minimum": 1},
+    "status": {"enum": ["draft", "live", "paused", "retired"]},
+    "owner": {"type": "string"},
+    "name": {"type": "string"},
+    "delivers": {
+      "type": "object", "additionalProperties": false,
+      "required": ["outcome", "for_whom", "fit_signs"],
+      "properties": {
+        "outcome": {"type": "string"},
+        "for_whom": {"type": "string"},
+        "fit_signs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "unfit_signs": {"type": "array", "items": {"type": "string"}},
+        "sign_terms": {
+          "description": "Words that count as each fit or unfit sign, for the rule-based stand-in model (opagent/fit.py). Every group must be met; a group is met by any of its terms; 'term*' matches any ending; at_least: a number in the profile just before a term of the first group must be this big.",
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["sign", "groups"],
+            "properties": {
+              "sign": {"type": "string"},
+              "groups": {"type": "array", "minItems": 1, "items": {"type": "array", "minItems": 1, "items": {"type": "string"}}},
+              "at_least": {"type": "integer", "minimum": 1}
+            }
+          }
+        }
+      }
+    },
+    "offer": {
+      "type": "object", "additionalProperties": false,
+      "required": ["unit", "price_usd", "pilot"],
+      "properties": {
+        "unit": {"type": "string"},
+        "price_usd": {"type": "number", "exclusiveMinimum": 0},
+        "pilot": {
+          "type": "object", "additionalProperties": false,
+          "required": ["units", "price_usd", "terms"],
+          "properties": {
+            "units": {"type": "integer", "minimum": 1},
+            "price_usd": {"type": "number", "minimum": 0, "description": "0: the owner gives the pilot for free"},
+            "unit": {"type": "string", "minLength": 1, "description": "what one pilot is, when it is not one unit of the product"},
+            "partial": {"enum": ["equal_share"]},
+            "terms": {"type": "string"}
+          }
+        },
+        "approved_discounts": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "percent", "condition"],
+            "properties": {"id": {"type": "string"}, "percent": {"type": "number", "minimum": 0, "maximum": 50},
+                           "condition": {"type": "string"},
+                           "called": {"type": "string", "description": "What the owner's people call this discount or the commitment behind it"}}
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["claim_id", "claim", "file", "measured"],
+        "properties": {
+          "claim_id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+          "claim": {"type": "string"},
+          "file": {"type": "string", "description": "Path of the file that shows it (for the harness: in the Week 2 repository)"},
+          "url": {"type": "string"},
+          "measured": {"type": "string", "description": "When and on what it was measured"},
+          "use": {"enum": ["answers"], "description": "answers: for answers only; not shown to an agent that writes a first message or a follow-up"},
+          "background": {"type": "boolean", "description": "True: about something else than this product, so it is no proof of the product"}
+        }
+      }
+    },
+    "limits": {
+      "description": "What it does not do. A plain sentence, or two forms: `record`, the full statement with its counts and `file`, and `say`, one plain sentence for a prospect. Agents read `say`; a limit without one matters to the owner only. `asks`: words in a question the limit answers, for the rule-based stand-in model.",
+      "type": "array", "minItems": 1,
+      "items": {
+        "oneOf": [
+          {"type": "string"},
+          {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "record", "file"],
+            "properties": {"id": {"type": "string", "pattern": "^[a-z0-9-]+$"}, "say": {"type": "string"},
+                           "record": {"type": "string"}, "file": {"type": "string"},
+                           "asks": {"type": "array", "minItems": 1, "items": {"type": "string"}}}
+          }
+        ]
+      }
+    },
+    "delivery_channel": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind"],
+      "properties": {
+        "kind": {"enum": ["factory_contract_v1", "owner_manual"]},
+        "endpoint": {"type": "string"},
+        "order_kind": {"type": "string"}
+      }
+    },
+    "capacity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["pilots_at_once", "lead_time_days"],
+      "properties": {"pilots_at_once": {"type": ["integer", "null"], "minimum": 0, "description": "null: the owner has stated no limit"},
+                     "lead_time_days": {"type": ["integer", "null"], "minimum": 0, "description": "null: not stated"},
+                     "start_promise": {"type": "string", "description": "What an agent may promise about a start, when it is not the lead time"}}
+    },
+    "objections": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "question", "answer", "evidence"],
+        "properties": {"id": {"type": "string"}, "question": {"type": "string"}, "answer": {"type": "string"},
+                       "evidence": {"type": "array", "items": {"type": "string"}}}
+      }
+    },
+    "agents": {"type": "array", "items": {"type": "string"}},
+    "lineage": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["version", "by", "why"],
+        "properties": {"version": {"type": "integer"}, "by": {"type": "string"}, "why": {"type": "string"},
+                       "date": {"type": "string"}}
+      }
+    }
+  }
+}

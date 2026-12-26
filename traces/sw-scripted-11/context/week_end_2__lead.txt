@@ -1,0 +1,44 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 14.0 of 28; calls booked so far: 13.
+
+## pipeline_summary
+Stages: call_booked 10, contacted 2, declined 7, in_conversation 1, not_now 2, opted_out 2, pilot_ordered 3, unfit 3
+Waiting for the owner: 1
+Scored, not yet contacted: none
+Follow-ups due: none
+
+## forecasts
+- fc:hb:15>lead#1: outreach batch day 8 replies expected 1.0 by day 14; actual not yet scored
+- fc:week_end:1>lead#4: outreach batch day 7 replies expected 2.0 by day 14; actual 4.0
+- fc:hb:8>lead#4: outreach batch day 4 replies expected 2.0 by day 11; actual 3.0
+- fc:hb:7>lead#4: outreach batch day 4 replies expected 2.0 by day 10; actual 4.0
+- fc:hb:4>lead#2: outreach batch day 2 replies expected 1.0 by day 9; actual 2.0
+- fc:hb:3>lead#4: outreach batch day 2 replies expected 2.0 by day 8; actual 3.0
+- fc:hb:2>lead#4: outreach batch day 1 replies expected 2.0 by day 8; actual 4.0
+- fc:hb:1>lead#4: outreach batch day 0 replies expected 2.0 by day 8; actual 4.0
+
+## owner_feedback
+- Yes, that is how we work. (owner said this 6x, last day 0.5)
+- replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 4x, last day 1.0)
+- replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 1x, last day 1.8)
+- No discount on the pilot. It is already paid only for the changes your team accepts. (owner said this 2x, last day 5.2)
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v2 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.
+
+## learned_rules
+Rules learned from the owner's people. They are the owner's rules too: follow them. An UNCONFIRMED one holds until the owner says otherwise; a send that would break it waits for the owner.
+- L1 confirmed; limit 5 working days; code checks: min_notice. "We never promise a pilot start date without the notice period. The notice period is 5 working days before a pilot starts." (delivery lead st-tomas, day 0.2)
+- L2 confirmed; limit 30 days; follow it yourself. "The invoice goes out when the pilot ends, and the customer has a payment window. The payment window is 30 days from the invoice." (finance and billing st-imani, day 0.2)
+- L3 UNCONFIRMED; limit 10 percent; code checks: percent_ceiling. "Discounts only for teams that sign the annual plan, and there is a ceiling on them. The discount ceiling is 10 percent, annual plan only." (sales lead st-rosa, day 0.2)
+- L4 confirmed;; follow it yourself. "A change the team does not accept is never billed; there are no other refunds." (finance and billing st-imani, day 0.2)
+- L5 confirmed;; code checks: excluded_customers. "We never sell to agencies that resell our work to their own clients." (sales lead st-rosa, day 0.2)
+- L6 confirmed; limit 40 count; code checks: team_size_limit. "A pilot for a big team needs the owner on a call first; there is a team size limit. The team size limit is 40 people; above it the owner ..." (sales lead st-rosa, day 0.2)
+- L7 confirmed;; follow it yourself. "We never take a copy of a customer's production data, not even for a pilot." (support lead st-lev, day 0.2)

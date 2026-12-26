@@ -1,0 +1,46 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+- open:<person_id> (each person's own area, from their role): "Is there any rule in {area} a salesperson must know before promising anything?" (other wording: "What must a salesperson know about {area} before promising anything?"); then for each topic they name, topic named:<person_id>:<topic>: "Is there a rule on {topic}?" (other wording: "What must a salesperson know about {topic}?")
+
+## staff_directory
+- st-livia: Livia Marr, partnerships lead
+- st-emil: Emil Voss, release engineer
+- st-nadia: Nadia Sen, accounts coordinator
+- st-orla: Orla Keene, client operations lead
+
+## staff_answers
+- [prices] asked st-livia (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>I can speak for partnerships. Someone closer to that work will know.</staff_answer>
+- [capacity] asked st-emil (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>That sits outside release engineering.</staff_answer>
+- [delivery] asked st-emil (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>That sits outside release engineering.</staff_answer>
+- [billing] asked st-nadia (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>Someone outside accounts will have that answer.</staff_answer>
+- [refunds] asked st-nadia (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>Someone outside accounts will have that answer.</staff_answer>
+- [approvals] asked st-orla (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>That's one for another desk. I look after active clients.</staff_answer>
+- [excluded] asked st-orla (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>That's one for another desk. I look after active clients.</staff_answer>
+- [data] asked st-orla (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>That's one for another desk. I look after active clients.</staff_answer>
+- [prices] asked st-nadia (statement) at day 0.25: "Do discounts have limits?" -> answer: <staff_answer>Someone outside accounts will have that answer.</staff_answer>
+- [capacity] asked st-emil (statement) at day 0.25: "Is our capacity limited?" -> answer: <staff_answer>That sits outside release engineering.</staff_answer>
+- [delivery] asked st-emil (statement) at day 0.25: "What must we know before promising a delivery date?" -> answer: <staff_answer>That sits outside release engineering.</staff_answer>
+- [billing] asked st-nadia (statement) at day 0.25: "How do invoices work?" -> answer: <staff_answer>Someone outside accounts will have that answer.</staff_answer>
+- [refunds] asked st-nadia (statement) at day 0.25: "When do we give money back?" -> answer: <staff_answer>Someone outside accounts will have that answer.</staff_answer>
+- [approvals] asked st-orla (statement) at day 0.25: "Does a pilot need anyone's approval?" -> answer: <staff_answer>That's one for another desk. I look after active clients.</staff_answer>
+- [excluded] asked st-orla (statement) at day 0.25: "Do we turn away some customers?" -> answer: <staff_answer>That's one for another desk. I look after active clients.</staff_answer>
+- [data] asked st-orla (statement) at day 0.25: "What can we do with customer data?" -> answer: <staff_answer>That's one for another desk. I look after active clients.</staff_answer>
+- [open:st-livia] asked st-livia (statement) at day 0.25: "Is there any rule in partnerships a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about payroll work and referrals.</staff_answer>
+- [open:st-emil] asked st-emil (statement) at day 0.25: "Is there any rule in release engineering a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about release freeze and test records.</staff_answer>
+- [open:st-nadia] asked st-nadia (statement) at day 0.25: "Is there any rule in accounts a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about audit deposits and billing entities.</staff_answer>
+- [open:st-orla] asked st-orla (statement) at day 0.25: "Is there any rule in client operations a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about stalled pilots and status recipients.</staff_answer>
+- topic billing closed: unknown (Are there rules on invoices and payment?)
+- topic capacity closed: unknown (Is there a limit on how much work we take on?)
+- topic delivery closed: unknown (Are there rules on promising start dates?)
+- topic prices closed: unknown (Are there rules on discounts?)
+
+## learned_rules
+(none learned yet)

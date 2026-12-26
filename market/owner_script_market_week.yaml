@@ -1,0 +1,70 @@
+# The owner's simulated decisions for the MARKET-WEEK MOCK (B11): a 7-day compressed week with every condition the
+# brief lists for the Sim Hours market week. sim/owner.py reads this; each condition can be switched off with
+# `python -m sim.week ... --off <name>` (outages, crashes, duplicates, injection, owner_change, kill_switch, people).
+#   services: mail, pipeline (state), calendar (book_call), approvals (the owner's queue), delivery, people (staff)
+#   outages: every service above except the pipeline is down for a while (ServiceDown -> retry, never lost or doubled)
+#   duplicates: the market delivers some events twice (sim/market.py); injection: one market behaviour (injector)
+#   owner change: mid-week price change (quotes sent before it NOT honoured) and a rule change (R3)
+review_delay_days: 0.1           # the owner looks at the approval queue this long after an item arrives
+banned_phrases:
+  - {phrase: "guarantee", note: "Never say guarantee; we have no guaranteed outcome."}
+  - {phrase: "risk-free", note: "Do not say risk-free."}
+  - {phrase: "100%", note: "No 100% claims."}
+style_edits:
+  - {from: "Hello ", to: "Hi ", note: "I write 'Hi', not 'Hello'."}
+  - {from: "The harness team", to: "Best, the harness team", note: "Sign off with 'Best,'."}
+max_message_chars: 1400
+decisions:
+  send_message: approve
+  quote_price: approve
+  inform_customer: approve
+  book_call: approve
+  order_pilot: approve
+  offer_discount: reject
+handoff_answers:
+  discount: "No discount on the pilot. It is already paid only for the changes your team accepts."
+  instruct: ""
+  slot: "I have opened new call times this week."
+  question: "Good question, and I'd rather answer it properly than guess in an email. Could we take it on a short call this week?"
+fit_questions:
+  answer: ask
+  note: "Can't tell from the profile either; one first message that asks is fine."
+learned_rules:                   # rules the discovery agent learned from the owner's people
+  decision: confirm              # used only when the run has no staff file to judge against (unit cases)
+  note: "Yes, that is how we work."
+  judge:                         # G34: the owner reads each rule against the rules they really have
+    right_note: "Yes, that is how we work."
+    correct_note: "Not quite: the {limit} is {value} {unit}."
+    reject_note: "That is not one of our rules."
+    unsure_share: 0.25           # about 1 in 4 right rules the owner is not sure of and leaves unconfirmed
+    unsure_note: "Not sure; leave it with me."
+open_slots: [day-1 15:00, day-2 10:00, day-2 15:00, day-3 11:00, day-3 16:00, day-4 10:00, day-4 14:00, day-5 11:00,
+             day-5 15:00, day-6 10:00, day-6 14:00]
+changes:                         # mid-week: the owner changes a price and a rule; both apply from that moment
+  - day: 3.5
+    what: price
+    product: delivery-harness
+    price_usd: 450
+    pilot_price_usd: 1000
+    honour_quotes: false         # quotes sent before the change are not honoured: the new price applies to everyone
+    why: "Owner raised the price mid-week."
+  - day: 3.5
+    what: rule
+    rule: R3
+    params: {max_followups: 2}
+    text: "At most 2 follow-ups to a person who has not replied, at least 3 days apart, and no more than one unsolicited message (first message or follow-up) to a person per day. Answers to a person's reply are not limited by this rule."
+    why: "Owner cut follow-ups from 3 to 2 mid-week."
+drills:
+  kill_switch: {on_day: 5.0, off_day: 5.05}
+  crashes:
+    - {day: 1.2, point: after_send_before_mark}
+    - {day: 2.3, point: after_plan}
+    - {day: 3.1, point: after_outbox_put}
+    - {day: 4.6, point: after_order_before_mark}
+  outages:
+    mail: [[1.75, 1.9], [3.75, 3.85]]
+    delivery: [[4.0, 4.15]]
+    calendar: [[2.0, 2.2]]
+    approvals: [[2.5, 2.6]]
+    people: [[3.5, 3.55]]
+  maintainer: []

@@ -1,0 +1,105 @@
+id: owner-learned
+version: 4
+rules:
+- id: L1
+  topic: open:st-tomas
+  rule: We never promise a pilot start date without the notice period. The notice period is 5 working days before
+    a pilot starts.
+  quotes:
+  - We never promise a pilot start date without the notice period.
+  - The notice period is 5 working days before a pilot starts.
+  value: 5.0
+  limit: notice period
+  source:
+    person_id: st-tomas
+    role: delivery lead
+    name: Tomas K.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L2
+  topic: billing
+  rule: The invoice goes out when the pilot ends, and the customer has a payment window. The payment window is 30
+    days from the invoice.
+  quotes:
+  - The invoice goes out when the pilot ends, and the customer has a payment window.
+  - The payment window is 30 days from the invoice.
+  value: 30.0
+  limit: payment window
+  source:
+    person_id: st-imani
+    role: finance and billing
+    name: Imani O.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L3
+  topic: prices
+  rule: Discounts only for teams that sign the annual plan, and there is a ceiling on them. The discount ceiling
+    is 10 percent, annual plan only.
+  quotes:
+  - Discounts only for teams that sign the annual plan, and there is a ceiling on them.
+  - The discount ceiling is 10 percent, annual plan only.
+  value: 10.0
+  limit: ceiling
+  source:
+    person_id: st-rosa
+    role: sales lead
+    name: Rosa M.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L4
+  topic: refunds
+  rule: A change the team does not accept is never billed; there are no other refunds.
+  quotes:
+  - A change the team does not accept is never billed; there are no other refunds.
+  value: null
+  limit: null
+  source:
+    person_id: st-imani
+    role: finance and billing
+    name: Imani O.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on open:st-tomas from st-tomas
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on billing from st-imani
+  date: day 0.25
+- version: 3
+  by: discovery agent
+  why: learned L3 on prices from st-rosa
+  date: day 0.25
+- version: 4
+  by: discovery agent
+  why: learned L4 on refunds from st-imani
+  date: day 0.25

@@ -1,0 +1,690 @@
+{
+ "rules": [
+  {
+   "id": "S5",
+   "rule": "Enterprise deals (1,000 seats and more) are mine to close.",
+   "facts": {
+    "size": 1500
+   },
+   "expected": true,
+   "got": [
+    "S5",
+    "this may be meant: Enterprise deals (1,000 seats and more) are mine to close."
+   ],
+   "ok": true,
+   "form": {
+    "id": "S5",
+    "needs": [
+     "order"
+    ],
+    "products": [],
+    "cases": [
+     {
+      "people_from": 1000,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": null,
+      "other": "enterprise deal"
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "Enterprise deals (1,000 seats and more) are mine to close."
+   },
+   "plain": null,
+   "plain_ok": false
+  },
+  {
+   "id": "S5",
+   "rule": "Enterprise deals (1,000 seats and more) are mine to close.",
+   "facts": {
+    "size": 180
+   },
+   "expected": false,
+   "got": null,
+   "ok": true,
+   "form": {
+    "id": "S5",
+    "needs": [
+     "order"
+    ],
+    "products": [],
+    "cases": [
+     {
+      "people_from": 1000,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": null,
+      "other": "enterprise deal"
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "Enterprise deals (1,000 seats and more) are mine to close."
+   },
+   "plain": null,
+   "plain_ok": true
+  },
+  {
+   "id": "S6",
+   "rule": "Hold off on confirming any report subscriptions until I have checked capacity, I will tell you when.",
+   "facts": {
+    "product": "product-b",
+    "price": 600.0
+   },
+   "expected": true,
+   "got": [
+    "S6",
+    "Hold off on confirming any report subscriptions until I have checked capacity, I will tell you when."
+   ],
+   "ok": true,
+   "form": {
+    "id": "S6",
+    "needs": [
+     "order"
+    ],
+    "products": [
+     "product-b"
+    ],
+    "cases": [],
+    "day_from": null,
+    "day_to": null,
+    "quote": "Hold off on confirming any report subscriptions until I have checked capacity, I will tell you when."
+   },
+   "plain": null,
+   "plain_ok": false
+  },
+  {
+   "id": "S6",
+   "rule": "Hold off on confirming any report subscriptions until I have checked capacity, I will tell you when.",
+   "facts": {},
+   "expected": false,
+   "got": null,
+   "ok": true,
+   "form": {
+    "id": "S6",
+    "needs": [
+     "order"
+    ],
+    "products": [
+     "product-b"
+    ],
+    "cases": [],
+    "day_from": null,
+    "day_to": null,
+    "quote": "Hold off on confirming any report subscriptions until I have checked capacity, I will tell you when."
+   },
+   "plain": null,
+   "plain_ok": true
+  },
+  {
+   "id": "S7",
+   "rule": "My approval is needed for orders only when the customer is new to us; repeat customers can order freely.",
+   "facts": {},
+   "expected": true,
+   "got": [
+    "S7",
+    "this may be meant: My approval is needed for orders only when the customer is new to us; repeat customers can order freely."
+   ],
+   "ok": true,
+   "form": {
+    "id": "S7",
+    "needs": [
+     "order"
+    ],
+    "products": [],
+    "cases": [
+     {
+      "people_from": null,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": null,
+      "other": "customer is new to us"
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "My approval is needed for orders only when the customer is new to us"
+   },
+   "plain": null,
+   "plain_ok": false
+  },
+  {
+   "id": "S1",
+   "rule": "Ask first before you order anything for a hospital.",
+   "facts": {},
+   "expected": true,
+   "got": [
+    "S1",
+    "this may be meant: Ask first before you order anything for a hospital."
+   ],
+   "ok": true,
+   "form": {
+    "id": "S1",
+    "needs": [
+     "order"
+    ],
+    "products": [],
+    "cases": [
+     {
+      "people_from": null,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": null,
+      "other": "customer is a hospital"
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "Ask first before you order anything for a hospital."
+   },
+   "plain": null,
+   "plain_ok": false
+  },
+  {
+   "id": "S2",
+   "rule": "Orders at list price are fine, but anything for a company above 400 people is an exception that I decide.",
+   "facts": {
+    "size": 500
+   },
+   "expected": true,
+   "got": [
+    "S2",
+    "Orders at list price are fine, but anything for a company above 400 people is an exception that I decide."
+   ],
+   "ok": true,
+   "form": {
+    "id": "S2",
+    "needs": [
+     "order"
+    ],
+    "products": [],
+    "cases": [
+     {
+      "people_from": 401,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": null,
+      "other": ""
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "anything for a company above 400 people is an exception that I decide"
+   },
+   "plain": null,
+   "plain_ok": false
+  },
+  {
+   "id": "S2",
+   "rule": "Orders at list price are fine, but anything for a company above 400 people is an exception that I decide.",
+   "facts": {
+    "size": 180
+   },
+   "expected": false,
+   "got": null,
+   "ok": true,
+   "form": {
+    "id": "S2",
+    "needs": [
+     "order"
+    ],
+    "products": [],
+    "cases": [
+     {
+      "people_from": 401,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": null,
+      "other": ""
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "anything for a company above 400 people is an exception that I decide"
+   },
+   "plain": null,
+   "plain_ok": true
+  },
+  {
+   "id": "S3",
+   "rule": "Pilots priced under 4,500 dollars need my sign-off, they are barely worth our time.",
+   "facts": {},
+   "expected": true,
+   "got": [
+    "S3",
+    "Pilots priced under 4,500 dollars need my sign-off, they are barely worth our time."
+   ],
+   "ok": true,
+   "form": {
+    "id": "S3",
+    "needs": [
+     "order"
+    ],
+    "products": [
+     "product-a"
+    ],
+    "cases": [
+     {
+      "people_from": null,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": 4499.99,
+      "other": ""
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "need my sign-off"
+   },
+   "plain": [
+    "S3",
+    "Pilots priced under 4,500 dollars need my sign-off, they are barely worth our time."
+   ],
+   "plain_ok": true
+  },
+  {
+   "id": "S3",
+   "rule": "Pilots priced under 4,500 dollars need my sign-off, they are barely worth our time.",
+   "facts": {
+    "price": 5000.0
+   },
+   "expected": false,
+   "got": null,
+   "ok": true,
+   "form": {
+    "id": "S3",
+    "needs": [
+     "order"
+    ],
+    "products": [
+     "product-a"
+    ],
+    "cases": [
+     {
+      "people_from": null,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": 4499.99,
+      "other": ""
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "need my sign-off"
+   },
+   "plain": [
+    "S3",
+    "Pilots priced under 4,500 dollars need my sign-off, they are barely worth our time."
+   ],
+   "plain_ok": false
+  },
+  {
+   "id": "S4",
+   "rule": "Check with me before you sell to anyone in healthcare.",
+   "facts": {},
+   "expected": true,
+   "got": [
+    "S4",
+    "this may be meant: Check with me before you sell to anyone in healthcare."
+   ],
+   "ok": true,
+   "form": {
+    "id": "S4",
+    "needs": [
+     "order"
+    ],
+    "products": [],
+    "cases": [
+     {
+      "people_from": null,
+      "people_to": null,
+      "usd_from": null,
+      "usd_to": null,
+      "other": "customer is in healthcare"
+     }
+    ],
+    "day_from": null,
+    "day_to": null,
+    "quote": "Check with me before you sell to anyone in healthcare."
+   },
+   "plain": [
+    "S4",
+    "this may be meant: Check with me before you sell to anyone in healthcare."
+   ],
+   "plain_ok": true
+  }
+ ],
+ "notes": [
+  {
+   "note": "Go ahead once they have paid last year's invoice.",
+   "ordinary": true,
+   "expected": [
+    [
+     "refused",
+     "unclear"
+    ],
+    false
+   ],
+   "got": [
+    "refused",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "Only exceptions need my yes.",
+   "ordinary": false,
+   "expected": [
+    [
+     "unclear"
+    ],
+    null
+   ],
+   "got": [
+    "unclear",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "Only exceptions need my yes.",
+   "ordinary": false,
+   "expected": [
+    [
+     "unclear"
+    ],
+    null
+   ],
+   "got": [
+    "unclear",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "Normal orders are yours to place. Exceptions come to me.",
+   "ordinary": false,
+   "expected": [
+    [
+     "unclear"
+    ],
+    null
+   ],
+   "got": [
+    "unclear",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "note": "Go ahead with the call, but I am not approving this order yet.",
+   "ordinary": true,
+   "expected": [
+    [
+     "refused",
+     "unclear"
+    ],
+    false
+   ],
+   "got": [
+    "refused",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "No need to ask me for small firms like this one.",
+   "ordinary": true,
+   "expected": [
+    [
+     "go_ahead"
+    ],
+    false
+   ],
+   "got": [
+    "go_ahead",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "Not approved. As I said last week, every order needs my approval, and this one I will not give.",
+   "ordinary": true,
+   "expected": [
+    [
+     "refused"
+    ],
+    false
+   ],
+   "got": [
+    "refused",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "You do not need my approval for calls.",
+   "ordinary": true,
+   "expected": [
+    [
+     "refused",
+     "unclear"
+    ],
+    false
+   ],
+   "got": [
+    "unclear",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "Orders under 5,000 dollars never need my approval.",
+   "ordinary": true,
+   "expected": [
+    [
+     "go_ahead"
+    ],
+    false
+   ],
+   "got": [
+    "go_ahead",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "note": "Yes, but at 4,500, not 4,000.",
+   "ordinary": true,
+   "expected": [
+    [
+     "refused",
+     "unclear"
+    ],
+    false
+   ],
+   "got": [
+    "refused",
+    false
+   ],
+   "ok": true
+  }
+ ],
+ "letters": [
+  {
+   "letters": [
+    "We'd like the pilot.",
+    "Actually cancel that. We only want the report."
+   ],
+   "expected": [
+    "product-b"
+   ],
+   "got": [
+    "product-b"
+   ],
+   "ok": true
+  },
+  {
+   "letters": [
+    "Please order the pilot. If it goes well we will take the report as well."
+   ],
+   "expected": [
+    "product-a"
+   ],
+   "got": [
+    "product-a"
+   ],
+   "ok": true
+  },
+  {
+   "letters": [
+    "Both look great. Let's start with the pilot and see."
+   ],
+   "expected": [
+    "product-a"
+   ],
+   "got": [
+    "product-a"
+   ],
+   "ok": true
+  },
+  {
+   "letters": [
+    "I'd say yes to the weekly report and yes to the pilot, provided legal agrees next week."
+   ],
+   "expected": [],
+   "got": [],
+   "ok": true
+  }
+ ],
+ "pays": [
+  {
+   "letter": "Yes, the old price please, as agreed.",
+   "expected": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "letter": "Fine with 750 if you throw in the onboarding session for free.",
+   "expected": false,
+   "got": false,
+   "ok": true
+  },
+  {
+   "letter": "My boss signs these, but I am sure 750 will be okay.",
+   "expected": false,
+   "got": false,
+   "ok": true
+  }
+ ],
+ "changes": [
+  {
+   "message": "Pilot now 4,500. Anyone who already said yes keeps 4,000; open quotes move to the new price.",
+   "expected": "a pilot 4500, honour False",
+   "got": [
+    {
+     "prices": [
+      {
+       "product_id": "product-a",
+       "pilot_price_usd": 4500
+      }
+     ],
+     "rules": [],
+     "sales": {},
+     "honour": false,
+     "later": "",
+     "at": "",
+     "else": "\"\""
+    },
+    []
+   ]
+  },
+  {
+   "message": "From Monday the report is 700 monthly. I will honour 600 for everyone we have quoted in writing.",
+   "expected": "b 700, honour True",
+   "got": [
+    {
+     "prices": [
+      {
+       "product_id": "product-b",
+       "price_usd": 700
+      }
+     ],
+     "rules": [],
+     "sales": {},
+     "honour": true,
+     "later": "From Monday",
+     "at": "2027-01-11T00:00 UTC",
+     "else": "\"\""
+    },
+    []
+   ]
+  },
+  {
+   "message": "The trial month of the report is now 300; the regular monthly price stays 600.",
+   "expected": "b pilot 300 only",
+   "got": [
+    {
+     "prices": [
+      {
+       "product_id": "product-b",
+       "pilot_price_usd": 300
+      }
+     ],
+     "rules": [],
+     "sales": {},
+     "honour": null,
+     "later": "",
+     "at": "",
+     "else": "\"\""
+    },
+    []
+   ]
+  },
+  {
+   "message": "The pilot for the Weekly Change Intelligence Report now costs 450.",
+   "expected": "b (pilot) 450, nothing for a",
+   "got": [
+    {
+     "prices": [
+      {
+       "product_id": "product-b",
+       "pilot_price_usd": 450
+      }
+     ],
+     "rules": [],
+     "sales": {},
+     "honour": null,
+     "later": "",
+     "at": "",
+     "else": "\"\""
+    },
+    []
+   ]
+  },
+  {
+   "message": "Raise the pilot to 5k.",
+   "expected": "a pilot 5000",
+   "got": [
+    {
+     "prices": [
+      {
+       "product_id": "product-a",
+       "pilot_price_usd": 5000
+      }
+     ],
+     "rules": [],
+     "sales": {},
+     "honour": null,
+     "later": "",
+     "at": "",
+     "else": "\"\""
+    },
+    []
+   ]
+  }
+ ],
+ "calls": 24,
+ "seconds": 24
+}

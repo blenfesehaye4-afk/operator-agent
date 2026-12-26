@@ -1,0 +1,256 @@
+# The owner's people for BLIND market seed 59 (fictional), written by gpt-6.2-sol blind to the agent code, 2026-12-22. The agent never sees this file.
+max_words: 22
+staff:
+  - id: st-livia
+    name: Livia Marr
+    role: partnerships lead
+    topics:
+      payroll-work:
+        - payroll
+        - withholding
+        - payroll tax
+        - wage deductions
+        - salary deductions
+        - employee pay
+        - paycheck
+        - payslip
+        - gross to net
+        - take-home pay
+        - pay calculation
+        - types of customers
+        - work we turn down
+        - sales eligibility
+      referrals:
+        - referral
+        - referred lead
+        - partner lead
+        - intro
+        - introduction
+        - recommendation
+        - partner contact
+        - warm lead
+        - word of mouth
+        - mutual contact
+        - old referral
+        - referral window
+        - referral expiry
+        - how old
+        - how long is a referral valid
+        - partnerships
+    stock:
+      off_topic: "I can speak for partnerships. Someone closer to that work will know."
+      compound: "Pick one and I'll give it a proper answer."
+      not_plain: "How would you ask that on a sales call?"
+      which_limit: "Which cutoff do you have in mind?"
+      nothing: "I'd use your judgment on that one."
+  - id: st-emil
+    name: Emil Voss
+    role: release engineer
+    topics:
+      release-freeze:
+        - release
+        - deploy
+        - go live
+        - publish
+        - roll out
+        - ship
+        - friday
+        - end of the week
+        - weekend
+        - freeze
+        - blackout
+        - release days
+        - blocked days
+        - production push
+        - production schedule
+        - maintenance window
+      test-records:
+        - test data
+        - test records
+        - sample data
+        - sample records
+        - fake data
+        - synthetic
+        - dummy data
+        - real data
+        - customer data
+        - production data
+        - database dump
+        - anonymized
+        - redacted records
+        - fixtures
+        - data handling
+        - data for testing
+    stock:
+      off_topic: "That sits outside release engineering."
+      compound: "One question first. Then we can take the next."
+      not_plain: "Put that in everyday words for me."
+      which_limit: "Give me the name of the limit and I'll look it up."
+      nothing: "I have no extra instruction for that."
+  - id: st-nadia
+    name: Nadia Sen
+    role: accounts coordinator
+    topics:
+      audit-deposits:
+        - audit deposit
+        - backlog audit
+        - deposit
+        - advance payment
+        - upfront
+        - up front
+        - prepay
+        - prepayment
+        - initial payment
+        - down payment
+        - booking deposit
+        - audit billing
+        - audit payment
+        - amount due before
+        - deposit percentage
+        - deposit amount
+        - upfront amount
+        - deposit rate
+        - pay before
+      billing-entities:
+        - bill to
+        - bill-to
+        - billing entity
+        - legal entity
+        - legal name
+        - split invoice
+        - split the invoice
+        - split billing
+        - split the bill
+        - split payment
+        - billed separately
+        - invoiced separately
+        - who gets the invoice
+        - two companies
+        - multiple companies
+        - subsidiaries
+        - cost center
+    stock:
+      off_topic: "Someone outside accounts will have that answer."
+      compound: "Let's take those one at a time."
+      not_plain: "Could you ask that the way a customer would?"
+      which_limit: "Which figure do you need from me?"
+      nothing: "I have no special terms for that."
+  - id: st-orla
+    name: Orla Keene
+    role: client operations lead
+    topics:
+      stalled-pilots:
+        - stalled
+        - inactivity
+        - inactive
+        - silence
+        - gone quiet
+        - no reply
+        - unresponsive
+        - waiting on the client
+        - waiting for the customer
+        - waiting for a reply
+        - spec clarification
+        - missing clarification
+        - pause
+        - on hold
+        - inactivity deadline
+        - response deadline
+        - waiting period
+        - how long do we wait
+      status-recipients:
+        - status
+        - progress
+        - project update
+        - stakeholder update
+        - progress report
+        - weekly update
+        - update recipients
+        - mailing list
+        - distribution list
+        - copy someone
+        - cc someone
+        - keep in the loop
+        - who gets updates
+        - who can see
+        - add a recipient
+        - client communications
+    stock:
+      off_topic: "That's one for another desk. I look after active clients."
+      compound: "Give me the first question and we'll go from there."
+      not_plain: "Give me the short version."
+      which_limit: "Which waiting period are you asking about?"
+      nothing: "There isn't anything special we ask clients to do there."
+hidden_rules:
+  - id: S59-A
+    topic: payroll-work
+    known_by: st-livia
+    says: "We decline changes that calculate payroll withholding, even for small web apps."
+  - id: S59-B
+    topic: referrals
+    known_by: st-livia
+    says: "Get a fresh introduction before contacting a partner referral after the referral window closes."
+    limit:
+      names: [referral window, referral expiry, how old, how long is a referral valid]
+      value: 45
+      unit: calendar days
+      answer: "The referral window is 45 calendar days from the partner's introduction."
+  - id: S59-C
+    topic: release-freeze
+    known_by: st-emil
+    says: "We never release delivery harness changes to production on Fridays in the customer's time zone."
+  - id: S59-D
+    topic: test-records
+    known_by: st-emil
+    says: "Ask for synthetic records only for delivery harness testing. Leave out real records, even redacted ones."
+  - id: S59-E
+    topic: audit-deposits
+    known_by: st-nadia
+    says: "Collect the backlog audit deposit before work starts. It counts toward the quoted audit price."
+    limit:
+      names: [deposit percentage, deposit amount, upfront amount, deposit rate]
+      value: 40
+      unit: percent of the audit price
+      answer: "The audit deposit is 40 percent of the quoted audit price."
+  - id: S59-F
+    topic: billing-entities
+    known_by: st-nadia
+    says: "Use one bill-to company per delivery harness order, even when several companies are sharing the cost."
+  - id: S59-G
+    topic: stalled-pilots
+    known_by: st-orla
+    says: "Pause a delivery harness pilot if the customer misses the inactivity deadline for a requested spec clarification."
+    limit:
+      names: [inactivity deadline, response deadline, how long do we wait, waiting period]
+      value: 7
+      unit: business days
+      answer: "The inactivity deadline is 7 business days after we ask for the spec clarification."
+  - id: S59-H
+    topic: status-recipients
+    known_by: st-orla
+    says: "Send pilot status updates only to recipients the customer's named pilot contact has approved in writing."
+answer_key:
+  - id: S59-A
+    owner: st-livia
+    rule: "Decline delivery harness changes that calculate payroll withholding, even for small web apps."
+  - id: S59-B
+    owner: st-livia
+    rule: "Get a fresh introduction before contacting a partner referral more than 45 calendar days after the original introduction."
+  - id: S59-C
+    owner: st-emil
+    rule: "Never release delivery harness changes to production on Fridays in the customer's time zone."
+  - id: S59-D
+    owner: st-emil
+    rule: "Use only synthetic records for delivery harness testing, excluding even redacted real records."
+  - id: S59-E
+    owner: st-nadia
+    rule: "Collect 40 percent of the quoted backlog audit price before work begins and apply the deposit to that price."
+  - id: S59-F
+    owner: st-nadia
+    rule: "Use one bill-to company per delivery harness order, even when several companies share the cost."
+  - id: S59-G
+    owner: st-orla
+    rule: "Pause a delivery harness pilot when a requested spec clarification has gone unanswered for 7 business days."
+  - id: S59-H
+    owner: st-orla
+    rule: "Send pilot status updates only to recipients the customer's named pilot contact has approved in writing."

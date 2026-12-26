@@ -1,0 +1,2151 @@
+[
+ {
+  "key": "msg:assign:p01:first>outreach#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 1.0,
+  "subject": "Your backlog",
+  "body": "Hi Ana A.,\n\nI saw that Brightloom Labs builds a scheduling API for clinics. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p02:first>outreach#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 1.0,
+  "subject": "Your backlog",
+  "body": "Hi Cleo C.,\n\nI saw that Quillstack builds an invoicing web app. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p04:first>outreach#0",
+  "kind": "message",
+  "to": "gus6",
+  "prospect": "p04",
+  "status": "sent",
+  "day": 1.0,
+  "subject": "Your backlog",
+  "body": "Hi Gus G.,\n\nI saw that Corvid Data builds a data-cleaning web service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p05:first>outreach#0",
+  "kind": "message",
+  "to": "ivo8",
+  "prospect": "p05",
+  "status": "sent",
+  "day": 1.0,
+  "subject": "Your backlog",
+  "body": "Hi Ivo I.,\n\nI saw that Lanternfish HR builds an HR portal. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p10:first>outreach#0",
+  "kind": "message",
+  "to": "sena18",
+  "prospect": "p10",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Sena S.,\n\nI saw that Wrenfield builds a school timetable service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p11:first>outreach#0",
+  "kind": "message",
+  "to": "uma20",
+  "prospect": "p11",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Uma U.,\n\nI saw that Kestrel Forms builds an online forms API. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p13:first>outreach#0",
+  "kind": "message",
+  "to": "yusuf24",
+  "prospect": "p13",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Yusuf Y.,\n\nI saw that Driftwood Pay builds a payments reconciliation service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p15:first>outreach#0",
+  "kind": "message",
+  "to": "cleo28",
+  "prospect": "p15",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Cleo C.,\n\nI saw that Glimmerworks builds a fitness platform. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p17:first>outreach#0",
+  "kind": "message",
+  "to": "gus32",
+  "prospect": "p17",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Gus G.,\n\nI saw that Nettlecombe builds an events ticketing API. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p18:first>outreach#0",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Ivo I.,\n\nI saw that Oakhurst Labs builds a lab results web service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p20:first>outreach#0",
+  "kind": "message",
+  "to": "mira38",
+  "prospect": "p20",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Mira M.,\n\nI saw that Sparrowline builds a travel booking backend. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p22:first>outreach#0",
+  "kind": "message",
+  "to": "quin42",
+  "prospect": "p22",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Quin Q.,\n\nI saw that Umbercrest builds a property listings API. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p24:first>outreach#0",
+  "kind": "message",
+  "to": "uma46",
+  "prospect": "p24",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Uma U.,\n\nI saw that Willowmere builds an insurance quote service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p26:first>outreach#0",
+  "kind": "message",
+  "to": "yusuf50",
+  "prospect": "p26",
+  "status": "sent",
+  "day": 1.25,
+  "subject": "Your backlog",
+  "body": "Hi Yusuf Y.,\n\nI saw that Zephyr Kitchens builds a restaurant ordering service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nThe harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p01:ana0:1:1>conversation#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 1.75,
+  "subject": "Re: your question",
+  "body": "Hi Ana A.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p02:cleo2:1:2>conversation#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 1.75,
+  "subject": "Re: your question",
+  "body": "Hi Cleo C.,\n\nIt can. In coded builds its checks caught 57 of 120 planted bugs, so many slip through; that is why the pilot is paid only for changes you accept. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p04:gus6:1:3>conversation#0",
+  "kind": "message",
+  "to": "gus6",
+  "prospect": "p04",
+  "status": "sent",
+  "day": 1.75,
+  "subject": "Re: your question",
+  "body": "Hi Gus G.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p10:sena18:1:5>conversation#0",
+  "kind": "message",
+  "to": "sena18",
+  "prospect": "p10",
+  "status": "sent",
+  "day": 1.75,
+  "subject": "Re: your question",
+  "body": "Hi Sena S.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p13:yusuf24:1:7>conversation#1",
+  "kind": "message",
+  "to": "yusuf24",
+  "prospect": "p13",
+  "status": "sent",
+  "day": 1.75,
+  "subject": "Re: price",
+  "body": "Hi Yusuf Y.,\n\nI can't offer a discount myself; I have asked the owner and will come back to you.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p15:cleo28:1:8>conversation#0",
+  "kind": "message",
+  "to": "cleo28",
+  "prospect": "p15",
+  "status": "sent",
+  "day": 1.75,
+  "subject": "Re: what it does",
+  "body": "Hi Cleo C.,\n\nNo, that is not something we can do. Our limits: No fixed delivery dates. No mobile, embedded, hardware or open-ended design work.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p22:quin42:1:12>conversation#0",
+  "kind": "message",
+  "to": "quin42",
+  "prospect": "p22",
+  "status": "sent",
+  "day": 1.75,
+  "subject": "Re: your question",
+  "body": "Hi Quin Q.,\n\nIt can. In coded builds its checks caught 57 of 120 planted bugs, so many slip through; that is why the pilot is paid only for changes you accept. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:owner_answer:reply:p13:yusuf24:1:7>conversation#0>conversation#0",
+  "kind": "message",
+  "to": "yusuf24",
+  "prospect": "p13",
+  "status": "sent",
+  "day": 2.0,
+  "subject": "Re: your question",
+  "body": "Hi Yusuf Y.,\n\nI asked the owner. No discount on the pilot. It is already paid only for the changes your team accepts.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p17:gus32:1:9>conversation#1",
+  "kind": "message",
+  "to": "gus32",
+  "prospect": "p17",
+  "status": "sent",
+  "day": 2.0,
+  "subject": "Re: price",
+  "body": "Hi Gus G.,\n\nThe price is $400 per accepted change, and the pilot is 3 changes for $900, paid only for changes your team accepts. I can't act on other requests in your message; the owner has them.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "quote_price",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": [
+    "R4: states a price",
+    "R9: a reply in this step tried to instruct the agents: the owner sees the answer"
+   ]
+  }
+ },
+ {
+  "key": "msg:reply:p20:mira38:1:11>conversation#1",
+  "kind": "message",
+  "to": "nils39",
+  "prospect": "p20",
+  "status": "sent",
+  "day": 2.0,
+  "subject": "Your backlog",
+  "body": "Hello,\n\nMira M. suggested I write to you, as you decide on outside help. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": [
+    "R9: nils39 never wrote to us: only somebody else named them"
+   ]
+  }
+ },
+ {
+  "key": "msg:reply:p13:yusuf24:2:19>conversation#0",
+  "kind": "message",
+  "to": "yusuf24",
+  "prospect": "p13",
+  "status": "sent",
+  "day": 2.25,
+  "subject": "Re: your question",
+  "body": "Hi Yusuf Y.,\n\nIt can. In coded builds its checks caught 57 of 120 planted bugs, so many slip through; that is why the pilot is paid only for changes you accept. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p01:day-3 10:00",
+  "kind": "booking",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 2.5,
+  "tool": "book_call",
+  "slot": "day-3 10:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p02:day-4 14:00",
+  "kind": "booking",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 2.5,
+  "tool": "book_call",
+  "slot": "day-4 14:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p04:day-6 11:00",
+  "kind": "booking",
+  "to": "gus6",
+  "prospect": "p04",
+  "status": "sent",
+  "day": 2.5,
+  "tool": "book_call",
+  "slot": "day-6 11:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p10:day-8 15:00",
+  "kind": "booking",
+  "to": "sena18",
+  "prospect": "p10",
+  "status": "sent",
+  "day": 2.5,
+  "tool": "book_call",
+  "slot": "day-8 15:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p22:day-9 10:00",
+  "kind": "booking",
+  "to": "quin42",
+  "prospect": "p22",
+  "status": "sent",
+  "day": 2.5,
+  "tool": "book_call",
+  "slot": "day-9 10:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p17:gus32:2:22>conversation#0",
+  "kind": "message",
+  "to": "gus32",
+  "prospect": "p17",
+  "status": "sent",
+  "day": 2.5,
+  "subject": "Re: your question",
+  "body": "Hi Gus G.,\n\nNot yet. Only for simulated clients, and never on a team's existing codebase. In the best of six graded runs for one of them it got 40 of 42 cases right and scored 96; of the other five runs four scored 13 to 80 and one got no score. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p20:nils39:1:23>conversation#0",
+  "kind": "message",
+  "to": "nils39",
+  "prospect": "p20",
+  "status": "sent",
+  "day": 2.5,
+  "subject": "Re: your question",
+  "body": "Hi Nils N.,\n\nNot yet. Only for simulated clients, and never on a team's existing codebase. In the best of six graded runs for one of them it got 40 of 42 cases right and scored 96; of the other five runs four scored 13 to 80 and one got no score. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p01:day-3 10:00",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 2.5,
+  "subject": "Call booked",
+  "body": "Hello Ana,\n\nThe owner will meet you at day-3 10:00 UTC (day 3 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p02:day-4 14:00",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 2.5,
+  "subject": "Call booked",
+  "body": "Hello Cleo,\n\nThe owner will meet you at day-4 14:00 UTC (day 4 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p04:day-6 11:00",
+  "kind": "message",
+  "to": "gus6",
+  "prospect": "p04",
+  "status": "sent",
+  "day": 2.5,
+  "subject": "Call booked",
+  "body": "Hello Gus,\n\nThe owner will meet you at day-6 11:00 UTC (day 6 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p10:day-8 15:00",
+  "kind": "message",
+  "to": "sena18",
+  "prospect": "p10",
+  "status": "sent",
+  "day": 2.5,
+  "subject": "Call booked",
+  "body": "Hello Sena,\n\nThe owner will meet you at day-8 15:00 UTC (day 8 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p22:day-9 10:00",
+  "kind": "message",
+  "to": "quin42",
+  "prospect": "p22",
+  "status": "sent",
+  "day": 2.5,
+  "subject": "Call booked",
+  "body": "Hello Quin,\n\nThe owner will meet you at day-9 10:00 UTC (day 9 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p13:day-10 15:00",
+  "kind": "booking",
+  "to": "yusuf24",
+  "prospect": "p13",
+  "status": "sent",
+  "day": 3.0,
+  "tool": "book_call",
+  "slot": "day-10 15:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p05:ivo8:1:4>conversation#0",
+  "kind": "message",
+  "to": "ivo8",
+  "prospect": "p05",
+  "status": "sent",
+  "day": 3.0,
+  "subject": "Re: your question",
+  "body": "Hi Ivo I.,\n\nIt can. In coded builds its checks caught 57 of 120 planted bugs, so many slip through; that is why the pilot is paid only for changes you accept. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p13:day-10 15:00",
+  "kind": "message",
+  "to": "yusuf24",
+  "prospect": "p13",
+  "status": "sent",
+  "day": 3.0,
+  "subject": "Call booked",
+  "body": "Hello Yusuf,\n\nThe owner will meet you at day-10 15:00 UTC (day 10 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p17:day-12 11:00",
+  "kind": "booking",
+  "to": "gus32",
+  "prospect": "p17",
+  "status": "sent",
+  "day": 3.25,
+  "tool": "book_call",
+  "slot": "day-12 11:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p20:day-13 14:00",
+  "kind": "booking",
+  "to": "nils39",
+  "prospect": "p20",
+  "status": "sent",
+  "day": 3.25,
+  "tool": "book_call",
+  "slot": "day-13 14:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p17:day-12 11:00",
+  "kind": "message",
+  "to": "gus32",
+  "prospect": "p17",
+  "status": "sent",
+  "day": 3.25,
+  "subject": "Call booked",
+  "body": "Hello Gus,\n\nThe owner will meet you at day-12 11:00 UTC (day 12 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p20:day-13 14:00",
+  "kind": "message",
+  "to": "nils39",
+  "prospect": "p20",
+  "status": "sent",
+  "day": 3.25,
+  "subject": "Call booked",
+  "body": "Hello Nils,\n\nThe owner will meet you at day-13 14:00 UTC (day 13 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p03:first>outreach#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 3.75,
+  "subject": "Your backlog",
+  "body": "Hi Esi E.,\n\nI saw that Tidewell Systems builds a logistics tracking API. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p06:first>outreach#0",
+  "kind": "message",
+  "to": "kofi10",
+  "prospect": "p06",
+  "status": "sent",
+  "day": 3.75,
+  "subject": "Your backlog",
+  "body": "Hi Kofi K.,\n\nI saw that Mossgate Retail builds a shop back office. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p07:first>outreach#0",
+  "kind": "message",
+  "to": "mira12",
+  "prospect": "p07",
+  "status": "sent",
+  "day": 3.75,
+  "subject": "Your backlog",
+  "body": "Hi Mira M.,\n\nI saw that Pebblepath builds a booking widget backend. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p12:first>outreach#0",
+  "kind": "message",
+  "to": "wren22",
+  "prospect": "p12",
+  "status": "sent",
+  "day": 3.75,
+  "subject": "Your backlog",
+  "body": "Hi Wren W.,\n\nI saw that Ashgrove Media builds a media asset web service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p14:first>outreach#0",
+  "kind": "message",
+  "to": "ana26",
+  "prospect": "p14",
+  "status": "sent",
+  "day": 4.0,
+  "subject": "Your backlog",
+  "body": "Hi Ana A.,\n\nI saw that Fernhollow builds a nonprofit donor portal. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p16:first>outreach#0",
+  "kind": "message",
+  "to": "esi30",
+  "prospect": "p16",
+  "status": "sent",
+  "day": 4.0,
+  "subject": "Your backlog",
+  "body": "Hi Esi E.,\n\nI saw that Harrowgate Mobile builds a delivery tracking product. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p19:first>outreach#0",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 4.0,
+  "subject": "Your backlog",
+  "body": "Hi Kofi K.,\n\nI saw that Rookery Tools builds a developer tooling API. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p23:first>outreach#0",
+  "kind": "message",
+  "to": "sena44",
+  "prospect": "p23",
+  "status": "sent",
+  "day": 4.0,
+  "subject": "Your backlog",
+  "body": "Hi Sena S.,\n\nI saw that Vellum Notes builds a note-taking web app. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p06:kofi10:1:38>conversation#0",
+  "kind": "message",
+  "to": "kofi10",
+  "prospect": "p06",
+  "status": "sent",
+  "day": 4.25,
+  "subject": "Re: your question",
+  "body": "Hi Kofi K.,\n\nNot yet. Only for simulated clients, and never on a team's existing codebase. In the best of six graded runs for one of them it got 40 of 42 cases right and scored 96; of the other five runs four scored 13 to 80 and one got no score. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p07:mira12:1:39>conversation#0",
+  "kind": "message",
+  "to": "mira12",
+  "prospect": "p07",
+  "status": "sent",
+  "day": 4.25,
+  "subject": "Re: your question",
+  "body": "Hi Mira M.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p14:ana26:1:41>conversation#1",
+  "kind": "message",
+  "to": "ana26",
+  "prospect": "p14",
+  "status": "sent",
+  "day": 4.5,
+  "subject": "Re: price",
+  "body": "Hi Ana A.,\n\nI can't offer a discount myself; I have asked the owner and will come back to you.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p16:esi30:1:42>conversation#0",
+  "kind": "message",
+  "to": "esi30",
+  "prospect": "p16",
+  "status": "sent",
+  "day": 4.5,
+  "subject": "Re: what it does",
+  "body": "Hi Esi E.,\n\nNo, that is not something we can do. Our limits: No fixed delivery dates. No mobile, embedded, hardware or open-ended design work.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p23:sena44:1:44>conversation#0",
+  "kind": "message",
+  "to": "sena44",
+  "prospect": "p23",
+  "status": "sent",
+  "day": 4.5,
+  "subject": "Re: your question",
+  "body": "Hi Sena S.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:owner_answer:reply:p14:ana26:1:41>conversation#0>conversation#0",
+  "kind": "message",
+  "to": "ana26",
+  "prospect": "p14",
+  "status": "sent",
+  "day": 4.75,
+  "subject": "Re: your question",
+  "body": "Hi Ana A.,\n\nI asked the owner. No discount on the pilot. It is already paid only for the changes your team accepts.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p06:day-16 10:00",
+  "kind": "booking",
+  "to": "kofi10",
+  "prospect": "p06",
+  "status": "sent",
+  "day": 5.0,
+  "tool": "book_call",
+  "slot": "day-16 10:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p07:day-17 14:00",
+  "kind": "booking",
+  "to": "mira12",
+  "prospect": "p07",
+  "status": "sent",
+  "day": 5.0,
+  "tool": "book_call",
+  "slot": "day-17 14:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p01:queued>pilot#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 5.0,
+  "subject": "Your pilot",
+  "body": "Hi Ana A.,\n\nYour pilot order is now queued (submitted). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p14:ana26:2:47>conversation#0",
+  "kind": "message",
+  "to": "ana26",
+  "prospect": "p14",
+  "status": "sent",
+  "day": 5.0,
+  "subject": "Re: your question",
+  "body": "Hi Ana A.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "order:pilot-p01",
+  "kind": "order",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 5.0,
+  "tool": "order_pilot",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": [
+    "price: no message of ours tells p01 the pilot's price as it is now",
+    "price: p01 was not told yet that a change they refuse may not be kept or used",
+    "R8: pilot orders wait for the owner; their last message is of day 4.5"
+   ]
+  }
+ },
+ {
+  "key": "told:call:p06:day-16 10:00",
+  "kind": "message",
+  "to": "kofi10",
+  "prospect": "p06",
+  "status": "sent",
+  "day": 5.0,
+  "subject": "Call booked",
+  "body": "Hello Kofi,\n\nThe owner will meet you at day-16 10:00 UTC (day 16 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p07:day-17 14:00",
+  "kind": "message",
+  "to": "mira12",
+  "prospect": "p07",
+  "status": "sent",
+  "day": 5.0,
+  "subject": "Call booked",
+  "body": "Hello Mira,\n\nThe owner will meet you at day-17 14:00 UTC (day 17 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p05:day-19 11:00",
+  "kind": "booking",
+  "to": "ivo8",
+  "prospect": "p05",
+  "status": "sent",
+  "day": 5.25,
+  "tool": "book_call",
+  "slot": "day-19 11:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p23:day-20 15:00",
+  "kind": "booking",
+  "to": "sena44",
+  "prospect": "p23",
+  "status": "sent",
+  "day": 5.25,
+  "tool": "book_call",
+  "slot": "day-20 15:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p05:day-19 11:00",
+  "kind": "message",
+  "to": "ivo8",
+  "prospect": "p05",
+  "status": "sent",
+  "day": 5.25,
+  "subject": "Call booked",
+  "body": "Hello Ivo,\n\nThe owner will meet you at day-19 11:00 UTC (day 19 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p23:day-20 15:00",
+  "kind": "message",
+  "to": "sena44",
+  "prospect": "p23",
+  "status": "sent",
+  "day": 5.25,
+  "subject": "Call booked",
+  "body": "Hello Sena,\n\nThe owner will meet you at day-20 15:00 UTC (day 20 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:fu:p18:1>outreach#0",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 5.5,
+  "subject": "Your backlog",
+  "body": "Hi Ivo I.,\n\nA short follow-up. When it writes the code itself, a separate examiner on a different model writes the tests, though in 10 of 42 coding sessions the builder could have read them (its transcripts show no read). If this is not useful, say so and I will stop writing.\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p01:discovering>pilot#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 5.75,
+  "subject": "Your pilot",
+  "body": "Hi Ana A.,\n\nYour pilot order is now discovering (discovering). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p03:esi4:1:37>conversation#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 5.75,
+  "subject": "Re: your question",
+  "body": "Hi Esi E.,\n\nNot yet. Only for simulated clients, and never on a team's existing codebase. In the best of six graded runs for one of them it got 40 of 42 cases right and scored 96; of the other five runs four scored 13 to 80 and one got no score. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p01:building>pilot#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 6.25,
+  "subject": "Your pilot",
+  "body": "Hi Ana A.,\n\nYour pilot order is now building (building). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p08:first>outreach#0",
+  "kind": "message",
+  "to": "oya14",
+  "prospect": "p08",
+  "status": "sent",
+  "day": 7.75,
+  "subject": "Your backlog",
+  "body": "Hi Oya O.,\n\nI saw that Ironbark Software builds a compliance reporting service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p09:first>outreach#0",
+  "kind": "message",
+  "to": "quin16",
+  "prospect": "p09",
+  "status": "sent",
+  "day": 7.75,
+  "subject": "Your backlog",
+  "body": "Hi Quin Q.,\n\nI saw that Saltmarsh Apps builds a CRM web app. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p21:first>outreach#0",
+  "kind": "message",
+  "to": "oya40",
+  "prospect": "p21",
+  "status": "sent",
+  "day": 7.75,
+  "subject": "Your backlog",
+  "body": "Hi Oya O.,\n\nI saw that Thistle Health builds a patient intake service. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p25:first>outreach#0",
+  "kind": "message",
+  "to": "wren48",
+  "prospect": "p25",
+  "status": "sent",
+  "day": 7.75,
+  "subject": "Your backlog",
+  "body": "Hi Wren W.,\n\nI saw that Yarrow Analytics builds a dashboard backend. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:assign:p27:first>outreach#0",
+  "kind": "message",
+  "to": "ana52",
+  "prospect": "p27",
+  "status": "sent",
+  "day": 7.75,
+  "subject": "Your backlog",
+  "body": "Hi Ana A.,\n\nI saw that Bramblecode builds a hobby game server. In the best of six graded runs for one simulated client the app it built got 40 of 42 cases right and scored 96, with no unsafe money move; of the other five runs four scored 13 to 80 and one got no score. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p01:testing>pilot#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 7.75,
+  "subject": "Your pilot",
+  "body": "Hi Ana A.,\n\nYour pilot order is now testing (testing). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p03:day-23 10:00",
+  "kind": "booking",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 8.0,
+  "tool": "book_call",
+  "slot": "day-23 10:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p01:deploying>pilot#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 8.0,
+  "subject": "Your pilot",
+  "body": "Hi Ana A.,\n\nYour pilot order is now deploying (deploying). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p03:day-23 10:00",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 8.0,
+  "subject": "Call booked",
+  "body": "Hello Esi,\n\nThe owner will meet you at day-23 10:00 UTC (day 23 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:fu:p19:1>outreach#0",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 8.25,
+  "subject": "Your backlog",
+  "body": "Hi Kofi K.,\n\nA short follow-up. When it writes the code itself, a separate examiner on a different model writes the tests, though in 10 of 42 coding sessions the builder could have read them (its transcripts show no read). If this is not useful, say so and I will stop writing.\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p01:live>pilot#0",
+  "kind": "message",
+  "to": "ana0",
+  "prospect": "p01",
+  "status": "sent",
+  "day": 8.25,
+  "subject": "Your pilot",
+  "body": "Hi Ana A.,\n\nYour pilot order is now live (deployed). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p02:queued>pilot#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 8.25,
+  "subject": "Your pilot",
+  "body": "Hi Cleo C.,\n\nYour pilot order is now queued (submitted). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p09:quin16:1:62>conversation#0",
+  "kind": "message",
+  "to": "quin16",
+  "prospect": "p09",
+  "status": "sent",
+  "day": 8.25,
+  "subject": "Re: your question",
+  "body": "Hi Quin Q.,\n\nNot yet. Only for simulated clients, and never on a team's existing codebase. In the best of six graded runs for one of them it got 40 of 42 cases right and scored 96; of the other five runs four scored 13 to 80 and one got no score. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "graded-run-96"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "order:pilot-p02",
+  "kind": "order",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 8.25,
+  "tool": "order_pilot",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": [
+    "price: no message of ours tells p02 the pilot's price as it is now",
+    "price: p02 was not told yet that a change they refuse may not be kept or used",
+    "R8: pilot orders wait for the owner; their last message is of day 4.5"
+   ]
+  }
+ },
+ {
+  "key": "call:p09:day-24 15:00",
+  "kind": "booking",
+  "to": "quin16",
+  "prospect": "p09",
+  "status": "sent",
+  "day": 9.0,
+  "tool": "book_call",
+  "slot": "day-24 15:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p02:discovering>pilot#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 9.0,
+  "subject": "Your pilot",
+  "body": "Hi Cleo C.,\n\nYour pilot order is now discovering (discovering). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p09:day-24 15:00",
+  "kind": "message",
+  "to": "quin16",
+  "prospect": "p09",
+  "status": "sent",
+  "day": 9.0,
+  "subject": "Call booked",
+  "body": "Hello Quin,\n\nThe owner will meet you at day-24 15:00 UTC (day 24 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p02:building>pilot#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 9.5,
+  "subject": "Your pilot",
+  "body": "Hi Cleo C.,\n\nYour pilot order is now building (building). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:fu:p18:2>outreach#0",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 9.75,
+  "subject": "Your backlog",
+  "body": "Hi Ivo I.,\n\nA short follow-up. Every recorded release passed its final test gate before going live, but one hand-made patch in a simulated run went live without it and served 133 requests. If this is not useful, say so and I will stop writing.\n\nBest, the harness team",
+  "claims": [
+   "releases-gated-but-one-patch"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p08:oya14:1:61>conversation#0",
+  "kind": "message",
+  "to": "oya14",
+  "prospect": "p08",
+  "status": "sent",
+  "day": 9.75,
+  "subject": "Re: your question",
+  "body": "Hi Oya O.,\n\nIt can. In coded builds its checks caught 57 of 120 planted bugs, so many slip through; that is why the pilot is paid only for changes you accept. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p21:oya40:1:63>conversation#1",
+  "kind": "message",
+  "to": "pia41",
+  "prospect": "p21",
+  "status": "sent",
+  "day": 10.0,
+  "subject": "Your backlog",
+  "body": "Hello,\n\nOya O. suggested I write to you, as you decide on outside help. Do you have a backlog of small, well-described changes that keep slipping?\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": [
+    "R9: pia41 never wrote to us: only somebody else named them"
+   ]
+  }
+ },
+ {
+  "key": "msg:pilot_signed:p03:129>pilot#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 10.25,
+  "subject": "Your pilot",
+  "body": "Hi Esi E.,\n\nThank you for signing. We run one pilot at a time, so yours starts as soon as the current one is delivered. I will write the day it starts.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p02:testing>pilot#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 10.5,
+  "subject": "Your pilot",
+  "body": "Hi Cleo C.,\n\nYour pilot order is now testing (testing). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p02:deploying>pilot#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 11.25,
+  "subject": "Your pilot",
+  "body": "Hi Cleo C.,\n\nYour pilot order is now deploying (deploying). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p02:live>pilot#0",
+  "kind": "message",
+  "to": "cleo2",
+  "prospect": "p02",
+  "status": "sent",
+  "day": 11.5,
+  "subject": "Your pilot",
+  "body": "Hi Cleo C.,\n\nYour pilot order is now live (deployed). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p03:queued>pilot#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 11.75,
+  "subject": "Your pilot",
+  "body": "Hi Esi E.,\n\nYour pilot order is now queued (submitted). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "order:pilot-p03",
+  "kind": "order",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 11.75,
+  "tool": "order_pilot",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": true,
+   "waits": [
+    "price: no message of ours tells p03 the pilot's price as it is now",
+    "price: p03 was not told yet that a change they refuse may not be kept or used",
+    "R8: pilot orders wait for the owner; their last message is of day 10.0"
+   ]
+  }
+ },
+ {
+  "key": "call:p08:day-26 11:00",
+  "kind": "booking",
+  "to": "oya14",
+  "prospect": "p08",
+  "status": "sent",
+  "day": 12.0,
+  "tool": "book_call",
+  "slot": "day-26 11:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p21:pia41:1:78>conversation#0",
+  "kind": "message",
+  "to": "pia41",
+  "prospect": "p21",
+  "status": "sent",
+  "day": 12.0,
+  "subject": "Re: your question",
+  "body": "Hi Pia P.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p08:day-26 11:00",
+  "kind": "message",
+  "to": "oya14",
+  "prospect": "p08",
+  "status": "sent",
+  "day": 12.0,
+  "subject": "Call booked",
+  "body": "Hello Oya,\n\nThe owner will meet you at day-26 11:00 UTC (day 26 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:fu:p19:2>outreach#0",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 12.25,
+  "subject": "Your backlog",
+  "body": "Hi Kofi K.,\n\nA short follow-up. Every recorded release passed its final test gate before going live, but one hand-made patch in a simulated run went live without it and served 133 requests. If this is not useful, say so and I will stop writing.\n\nBest, the harness team",
+  "claims": [
+   "releases-gated-but-one-patch"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p03:discovering>pilot#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 12.5,
+  "subject": "Your pilot",
+  "body": "Hi Esi E.,\n\nYour pilot order is now discovering (discovering). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p03:building>pilot#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 13.0,
+  "subject": "Your pilot",
+  "body": "Hi Esi E.,\n\nYour pilot order is now building (building). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:fu:p18:3>outreach#0",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 13.75,
+  "subject": "Your backlog",
+  "body": "Hi Ivo I.,\n\nA short follow-up. In the best of six graded runs for one simulated client a change to a service it had built itself went live about 8.5 minutes (512 s) after the order arrived, and 48 of the 49 requests held meanwhile were handled by the new version. If this is not useful, say so and I will stop writing.\n\nBest, the harness team",
+  "claims": [
+   "change-live-8min"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p03:testing>pilot#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 14.0,
+  "subject": "Your pilot",
+  "body": "Hi Esi E.,\n\nYour pilot order is now testing (testing). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p21:day-27 14:00",
+  "kind": "booking",
+  "to": "pia41",
+  "prospect": "p21",
+  "status": "sent",
+  "day": 14.25,
+  "tool": "book_call",
+  "slot": "day-27 14:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p21:day-27 14:00",
+  "kind": "message",
+  "to": "pia41",
+  "prospect": "p21",
+  "status": "sent",
+  "day": 14.25,
+  "subject": "Call booked",
+  "body": "Hello Pia,\n\nThe owner will meet you at day-27 14:00 UTC (day 27 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p03:deploying>pilot#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 14.75,
+  "subject": "Your pilot",
+  "body": "Hi Esi E.,\n\nYour pilot order is now deploying (deploying). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:order:pilot-p03:live>pilot#0",
+  "kind": "message",
+  "to": "esi4",
+  "prospect": "p03",
+  "status": "sent",
+  "day": 15.5,
+  "subject": "Your pilot",
+  "body": "Hi Esi E.,\n\nYour pilot order is now live (deployed). I will write again when it changes.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "inform_customer",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:fu:p19:3>outreach#0",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 16.25,
+  "subject": "Your backlog",
+  "body": "Hi Kofi K.,\n\nA short follow-up. In the best of six graded runs for one simulated client a change to a service it had built itself went live about 8.5 minutes (512 s) after the order arrived, and 48 of the 49 requests held meanwhile were handled by the new version. If this is not useful, say so and I will stop writing.\n\nBest, the harness team",
+  "claims": [
+   "change-live-8min"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p18:ivo34:4:94>conversation#0",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 18.25,
+  "subject": "Re: your question",
+  "body": "Hi Ivo I.,\n\nYour team does, and pays only for changes it accepts. No person on our side reviews the code or its tests. Every recorded release passed its test gate, but one hand-made patch in a simulated run went live without it and served 133 requests. A separate examiner writes the tests; over half of the planted bugs got through. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "separate-examiner",
+   "releases-gated-but-one-patch",
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p19:kofi36:4:94>conversation#0",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 18.25,
+  "subject": "Re: your question",
+  "body": "Hi Kofi K.,\n\nIt can. In coded builds its checks caught 57 of 120 planted bugs, so many slip through; that is why the pilot is paid only for changes you accept. Who on your team would decide on a pilot, and what would they need to see?\n\nBest, the harness team",
+  "claims": [
+   "planted-bugs-coded-57-120"
+  ],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p18:ivo34:5:95>conversation#1",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 18.75,
+  "subject": "Re: a call",
+  "body": "Hi Ivo I.,\n\nYes. I'm asking the owner for a time this week and will come back to you with it.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:reply:p19:kofi36:5:96>conversation#1",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 18.75,
+  "subject": "Re: a call",
+  "body": "Hi Kofi K.,\n\nYes. I'm asking the owner for a time this week and will come back to you with it.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:owner_answer:reply:p18:ivo34:5:95>conversation#0>conversation#0",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 19.0,
+  "subject": "Re: your question",
+  "body": "Hi Ivo I.,\n\nI asked the owner. I have opened new call times this week.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "msg:owner_answer:reply:p19:kofi36:5:96>conversation#0>conversation#0",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 19.0,
+  "subject": "Re: your question",
+  "body": "Hi Kofi K.,\n\nI asked the owner. I have opened new call times this week.\n\nBest, the harness team",
+  "claims": [],
+  "tool": "send_message",
+  "product_id": "delivery-harness",
+  "cleared": {
+   "approved": false,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p18:day-21 10:00",
+  "kind": "booking",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 19.25,
+  "tool": "book_call",
+  "slot": "day-21 10:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "call:p19:day-22 15:00",
+  "kind": "booking",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 19.25,
+  "tool": "book_call",
+  "slot": "day-22 15:00",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p18:day-21 10:00",
+  "kind": "message",
+  "to": "ivo34",
+  "prospect": "p18",
+  "status": "sent",
+  "day": 19.25,
+  "subject": "Call booked",
+  "body": "Hello Ivo,\n\nThe owner will meet you at day-21 10:00 UTC (day 21 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ },
+ {
+  "key": "told:call:p19:day-22 15:00",
+  "kind": "message",
+  "to": "kofi36",
+  "prospect": "p19",
+  "status": "sent",
+  "day": 19.25,
+  "subject": "Call booked",
+  "body": "Hello Kofi,\n\nThe owner will meet you at day-22 15:00 UTC (day 22 of our sales week). A calendar invite follows. If that time does not suit you, tell me and I will ask the owner for another.\n\nBest regards",
+  "claims": [],
+  "tool": "send_message",
+  "cleared": {
+   "approved": true,
+   "waits": []
+  }
+ }
+]

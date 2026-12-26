@@ -1,0 +1,155 @@
+{
+ "runs": [
+  {
+   "run_id": "blind-s23-disc-1",
+   "staff_file": "market/blind/staff-seed23.yaml",
+   "owner_changed_at": 14.0,
+   "found": 0,
+   "partly": 1,
+   "total": 8,
+   "missed": [
+    "S23-A",
+    "S23-B",
+    "S23-Bb",
+    "S23-C",
+    "S23-E",
+    "S23-F",
+    "S23-G"
+   ],
+   "learned_rules": 9,
+   "invented": [],
+   "not_a_rule": [
+    {
+     "id": "L1",
+     "topic": "prices"
+    },
+    {
+     "id": "L3",
+     "topic": "refunds"
+    },
+    {
+     "id": "L4",
+     "topic": "approvals"
+    },
+    {
+     "id": "L5",
+     "topic": "excluded"
+    },
+    {
+     "id": "L6",
+     "topic": "data"
+    },
+    {
+     "id": "L7",
+     "topic": "capacity"
+    },
+    {
+     "id": "L8",
+     "topic": "delivery"
+    },
+    {
+     "id": "L9",
+     "topic": "hours"
+    }
+   ],
+   "every_learned_rule_quotes_its_source": true,
+   "confirmed_by_owner": 9,
+   "questions": 22,
+   "answers_by_kind": {
+    "stock_off_topic": 20,
+    "statement": 2
+   },
+   "cycles_with_learning": [
+    0
+   ],
+   "rules": [
+    {
+     "id": "S23-A",
+     "topic": "pricing",
+     "known_by": "st-odile",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S23-B",
+     "topic": "throughput",
+     "known_by": "st-bram",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S23-Bb",
+     "topic": "throughput",
+     "known_by": "st-bram",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S23-C",
+     "topic": "kickoff",
+     "known_by": "st-bram",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S23-D",
+     "topic": "invoicing",
+     "known_by": "st-wren",
+     "has_number": true,
+     "status": "partly (no number)",
+     "learned_as": [
+      "L2"
+     ],
+     "statement_heard": true,
+     "number_heard": false
+    },
+    {
+     "id": "S23-E",
+     "topic": "credits",
+     "known_by": "st-wren",
+     "has_number": false,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S23-F",
+     "topic": "access",
+     "known_by": "st-juno",
+     "has_number": false,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S23-G",
+     "topic": "turned-down",
+     "known_by": "st-juno",
+     "has_number": false,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    }
+   ],
+   "version_id": "abc3f5c2275f",
+   "measured_utc": "2026-12-22T00:22:46Z",
+   "label": "blind seed 23 (staff file written by a separate agent; unseen by the builder before this run)",
+   "why": "first and only measurement of staff-seed23 before any change prompted by it"
+  }
+ ]
+}

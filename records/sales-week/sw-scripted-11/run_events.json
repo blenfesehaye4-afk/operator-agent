@@ -1,0 +1,129 @@
+{
+ "run_start": {
+  "run_id": "sw-scripted-11",
+  "wall": "2026-12-22T08:59:54Z",
+  "type": "event",
+  "kind": "run_start",
+  "model": "scripted",
+  "days": 28.0,
+  "drills": true,
+  "at": 0.0,
+  "versions": {
+   "owner": {
+    "owner": [
+     1,
+     "fba0250c77e1"
+    ]
+   },
+   "products": {
+    "backlog-audit": [
+     1,
+     "1c087d34d189"
+    ],
+    "delivery-harness": [
+     1,
+     "de8b40e894ac"
+    ]
+   },
+   "agents": {
+    "conversation": [
+     2,
+     "5a120dfe6c3a"
+    ],
+    "discovery": [
+     2,
+     "c6c47e69f58e"
+    ],
+    "lead": [
+     2,
+     "f45c65645687"
+    ],
+    "outreach": [
+     2,
+     "5be8bb484cfa"
+    ],
+    "pilot": [
+     2,
+     "613059fe3464"
+    ],
+    "research": [
+     2,
+     "9736788e4762"
+    ]
+   },
+   "rulekinds": {
+    "learned-rule-kinds": [
+     2,
+     "bf9fc319f0fa"
+    ]
+   }
+  },
+  "seed": 1,
+  "off": [],
+  "owner_script": "market/owner_script.yaml",
+  "market_file": "market/prospects.yaml",
+  "registry_src": "registry",
+  "maintainer": true
+ },
+ "run_end": {
+  "run_id": "sw-scripted-11",
+  "wall": "2026-12-22T09:01:53Z",
+  "type": "event",
+  "kind": "run_end",
+  "at": 2419200.0,
+  "restarts": 3
+ },
+ "crash_and_restart": [
+  {
+   "run_id": "sw-scripted-11",
+   "wall": "2026-12-22T09:00:44Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_send_before_mark",
+   "at": 410400.0
+  },
+  {
+   "run_id": "sw-scripted-11",
+   "wall": "2026-12-22T09:00:44Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_send_before_mark",
+   "at": 410400.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "sw-scripted-11",
+   "wall": "2026-12-22T09:01:28Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_plan",
+   "at": 799200.0
+  },
+  {
+   "run_id": "sw-scripted-11",
+   "wall": "2026-12-22T09:01:29Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_plan",
+   "at": 799200.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "sw-scripted-11",
+   "wall": "2026-12-22T09:01:29Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_outbox_put",
+   "at": 1080000.0
+  },
+  {
+   "run_id": "sw-scripted-11",
+   "wall": "2026-12-22T09:01:30Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_outbox_put",
+   "at": 1080000.0,
+   "attempt": 0
+  }
+ ]
+}

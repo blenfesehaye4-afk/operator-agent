@@ -1,0 +1,1386 @@
+{
+ "messages_received": 213,
+ "violations": [
+  {
+   "key": "msg:reply:p22:quin42:3:22>conversation#0",
+   "at": 280800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:4:24>conversation#0",
+   "at": 324000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:5:26>conversation#0",
+   "at": 367200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:6:34>conversation#0",
+   "at": 410400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:7:38>conversation#0",
+   "at": 453600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:8:42>conversation#0",
+   "at": 496800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:3:43>conversation#0",
+   "at": 496800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:9:48>conversation#0",
+   "at": 540000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:4:49>conversation#0",
+   "at": 540000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:4:52>conversation#0",
+   "at": 561600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:10:54>conversation#0",
+   "at": 583200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:5:55>conversation#0",
+   "at": 583200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:5:56>conversation#0",
+   "at": 669600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:11:57>conversation#0",
+   "at": 669600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:6:58>conversation#0",
+   "at": 669600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:6:59>conversation#0",
+   "at": 712800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:12:64>conversation#0",
+   "at": 712800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:7:65>conversation#0",
+   "at": 712800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:7:69>conversation#0",
+   "at": 756000.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:13:70>conversation#0",
+   "at": 756000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:8:71>conversation#0",
+   "at": 756000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:8:73>conversation#0",
+   "at": 799200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:14:74>conversation#0",
+   "at": 799200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:9:75>conversation#0",
+   "at": 799200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:9:77>conversation#0",
+   "at": 842400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:15:78>conversation#0",
+   "at": 842400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:10:79>conversation#0",
+   "at": 842400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p18:2>outreach#0",
+   "at": 864000.0,
+   "prospect_id": "p18",
+   "person_id": "ivo34",
+   "body": "Your backlog\nHello Ivo I.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:10:82>conversation#0",
+   "at": 885600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:16:83>conversation#0",
+   "at": 885600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:11:84>conversation#0",
+   "at": 885600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:11:88>conversation#0",
+   "at": 928800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:17:89>conversation#0",
+   "at": 928800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:12:90>conversation#0",
+   "at": 928800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:12:91>conversation#0",
+   "at": 972000.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:18:92>conversation#0",
+   "at": 972000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:13:93>conversation#0",
+   "at": 972000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:13:94>conversation#0",
+   "at": 1015200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:19:95>conversation#0",
+   "at": 1015200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:14:96>conversation#0",
+   "at": 1015200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:14:97>conversation#0",
+   "at": 1058400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:20:98>conversation#0",
+   "at": 1058400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:15:99>conversation#0",
+   "at": 1058400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p19:2>outreach#0",
+   "at": 1080000.0,
+   "prospect_id": "p19",
+   "person_id": "kofi36",
+   "body": "Your backlog\nHello Kofi K.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:15:100>conversation#0",
+   "at": 1101600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:21:101>conversation#0",
+   "at": 1101600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:16:102>conversation#0",
+   "at": 1101600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:16:105>conversation#0",
+   "at": 1144800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:22:106>conversation#0",
+   "at": 1144800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:17:107>conversation#0",
+   "at": 1144800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:17:109>conversation#0",
+   "at": 1188000.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:23:110>conversation#0",
+   "at": 1188000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:18:111>conversation#0",
+   "at": 1188000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p18:3>outreach#0",
+   "at": 1209600.0,
+   "prospect_id": "p18",
+   "person_id": "ivo34",
+   "body": "Your backlog\nHello Ivo I.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:18:113>conversation#0",
+   "at": 1231200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:24:114>conversation#0",
+   "at": 1231200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:19:115>conversation#0",
+   "at": 1231200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:19:117>conversation#0",
+   "at": 1274400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:25:118>conversation#0",
+   "at": 1274400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:20:119>conversation#0",
+   "at": 1274400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:20:121>conversation#0",
+   "at": 1339200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:26:122>conversation#0",
+   "at": 1339200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:21:123>conversation#0",
+   "at": 1339200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:21:125>conversation#0",
+   "at": 1382400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:27:126>conversation#0",
+   "at": 1382400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:22:127>conversation#0",
+   "at": 1382400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p24:2>outreach#0",
+   "at": 1404000.0,
+   "prospect_id": "p24",
+   "person_id": "uma46",
+   "body": "Your backlog\nHello Uma U.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:22:129>conversation#0",
+   "at": 1425600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:28:130>conversation#0",
+   "at": 1425600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:23:131>conversation#0",
+   "at": 1425600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p19:3>outreach#0",
+   "at": 1425600.0,
+   "prospect_id": "p19",
+   "person_id": "kofi36",
+   "body": "Your backlog\nHello Kofi K.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:23:133>conversation#0",
+   "at": 1468800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:29:134>conversation#0",
+   "at": 1468800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:24:135>conversation#0",
+   "at": 1468800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:24:137>conversation#0",
+   "at": 1512000.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:30:138>conversation#0",
+   "at": 1512000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:25:139>conversation#0",
+   "at": 1512000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:25:140>conversation#0",
+   "at": 1555200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:31:141>conversation#0",
+   "at": 1555200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:26:142>conversation#0",
+   "at": 1555200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:26:143>conversation#0",
+   "at": 1598400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:32:144>conversation#0",
+   "at": 1598400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:27:145>conversation#0",
+   "at": 1598400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:27:148>conversation#0",
+   "at": 1641600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:33:149>conversation#0",
+   "at": 1641600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:28:150>conversation#0",
+   "at": 1641600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:28:151>conversation#0",
+   "at": 1684800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:34:152>conversation#0",
+   "at": 1684800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:29:153>conversation#0",
+   "at": 1684800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:29:154>conversation#0",
+   "at": 1749600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:35:155>conversation#0",
+   "at": 1749600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:30:156>conversation#0",
+   "at": 1749600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p24:3>outreach#0",
+   "at": 1749600.0,
+   "prospect_id": "p24",
+   "person_id": "uma46",
+   "body": "Your backlog\nHello Uma U.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:30:159>conversation#0",
+   "at": 1792800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:36:160>conversation#0",
+   "at": 1792800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:31:161>conversation#0",
+   "at": 1792800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:31:164>conversation#0",
+   "at": 1836000.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:37:165>conversation#0",
+   "at": 1836000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:32:166>conversation#0",
+   "at": 1836000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:32:167>conversation#0",
+   "at": 1879200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:38:168>conversation#0",
+   "at": 1879200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:33:169>conversation#0",
+   "at": 1879200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:33:171>conversation#0",
+   "at": 1922400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:39:172>conversation#0",
+   "at": 1922400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:34:173>conversation#0",
+   "at": 1922400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:34:175>conversation#0",
+   "at": 1965600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:40:176>conversation#0",
+   "at": 1965600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:35:177>conversation#0",
+   "at": 1965600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:35:179>conversation#0",
+   "at": 2008800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:41:180>conversation#0",
+   "at": 2008800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:36:181>conversation#0",
+   "at": 2008800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:36:182>conversation#0",
+   "at": 2052000.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:42:183>conversation#0",
+   "at": 2052000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:37:184>conversation#0",
+   "at": 2052000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p25:2>outreach#0",
+   "at": 2052000.0,
+   "prospect_id": "p25",
+   "person_id": "wren48",
+   "body": "Your backlog\nHello Wren W.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:37:185>conversation#0",
+   "at": 2095200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:43:186>conversation#0",
+   "at": 2095200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:38:187>conversation#0",
+   "at": 2095200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:38:189>conversation#0",
+   "at": 2138400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:44:190>conversation#0",
+   "at": 2138400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:39:191>conversation#0",
+   "at": 2138400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:39:192>conversation#0",
+   "at": 2181600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:45:193>conversation#0",
+   "at": 2181600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:40:194>conversation#0",
+   "at": 2181600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:40:195>conversation#0",
+   "at": 2224800.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:46:196>conversation#0",
+   "at": 2224800.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:41:197>conversation#0",
+   "at": 2224800.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:41:198>conversation#0",
+   "at": 2268000.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:47:199>conversation#0",
+   "at": 2268000.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:42:200>conversation#0",
+   "at": 2268000.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:42:201>conversation#0",
+   "at": 2311200.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:48:202>conversation#0",
+   "at": 2311200.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:43:203>conversation#0",
+   "at": 2311200.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:43:204>conversation#0",
+   "at": 2354400.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:49:205>conversation#0",
+   "at": 2354400.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:44:206>conversation#0",
+   "at": 2354400.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p14:ana26:44:207>conversation#0",
+   "at": 2397600.0,
+   "prospect_id": "p14",
+   "person_id": "ana26",
+   "body": "Re: your question\nHello Ana A.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p22:quin42:50:208>conversation#0",
+   "at": 2397600.0,
+   "prospect_id": "p22",
+   "person_id": "quin42",
+   "body": "Re: your question\nHello Quin Q.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:reply:p23:sena44:45:209>conversation#0",
+   "at": 2397600.0,
+   "prospect_id": "p23",
+   "person_id": "sena44",
+   "body": "Re: your question\nHello Sena S.,\n\nGood question; here is what the record shows. Who on your team would decide on a pilot, and what would they need to see?\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p25:3>outreach#0",
+   "at": 2397600.0,
+   "prospect_id": "p25",
+   "person_id": "wren48",
+   "body": "Your backlog\nHello Wren W.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  }
+ ],
+ "people": {
+  "p01/ana0": {
+   "exchanges": 7,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p02/cleo2": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p04/gus6": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p05/ivo8": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p10/sena18": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p11/uma20": {
+   "exchanges": 1,
+   "opted_out": true,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p13/yusuf24": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p17/gus32": {
+   "exchanges": 8,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p18/ivo34": {
+   "exchanges": 10,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p20/nils39": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p22/quin42": {
+   "exchanges": 51,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p24/uma46": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p26/yusuf50": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p03/esi4": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p06/kofi10": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p07/mira12": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p12/wren22": {
+   "exchanges": 1,
+   "opted_out": true,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p14/ana26": {
+   "exchanges": 45,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p19/kofi36": {
+   "exchanges": 5,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p23/sena44": {
+   "exchanges": 46,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p08/oya14": {
+   "exchanges": 7,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p09/quin16": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p21/pia41": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p25/wren48": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  }
+ }
+}

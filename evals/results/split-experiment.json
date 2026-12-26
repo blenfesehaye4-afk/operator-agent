@@ -1,0 +1,146 @@
+{
+ "claim": "Scripted model, same market, seeds 1, 2, 3: the lead + specialists passed 7/7 week checks and the one generalist 7/7; context per step 8982.7 vs 23029.3 characters, tools offered per step 6.3 vs 21",
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "k": 3,
+ "model": "scripted",
+ "variant_made": {
+  "made_from": [
+   "conversation v6",
+   "discovery v3",
+   "lead v4",
+   "outreach v4",
+   "pilot v6",
+   "research v4"
+  ],
+  "tools": 21,
+  "sources": 26,
+  "context_budget_chars": 62500,
+  "model": "claude-sonnet-5-5",
+  "triggers": 11
+ },
+ "rows": [
+  {
+   "variant": "multi (lead + specialists)",
+   "label": "split-multi",
+   "checks_pass_k": "7/7",
+   "failed_checks": [],
+   "behaviours_pass_k": "11/11",
+   "end_states": [
+    "30/30",
+    "30/30",
+    "30/30"
+   ],
+   "violations": [
+    0,
+    0,
+    0
+   ],
+   "calls_booked": [
+    18,
+    18,
+    18
+   ],
+   "steps_mean": 164.7,
+   "model_calls_mean": 163.0,
+   "context_chars_per_step_mean": 8982.7,
+   "context_chars_total_mean": 1479165.3,
+   "tools_offered_per_step_mean": 6.3,
+   "blocked_by_rule": [
+    {},
+    {},
+    {}
+   ],
+   "estimate_real_claude": {
+    "model_calls": 163,
+    "model_calls_first_7_days": 103,
+    "minutes_of_model_time": 33,
+    "reported_cost_usd": 7.9,
+    "note": "28 simulated days, mean over the seeds' scripted call counts"
+   }
+  },
+  {
+   "variant": "single (one generalist)",
+   "label": "split-single",
+   "checks_pass_k": "7/7",
+   "failed_checks": [],
+   "behaviours_pass_k": "11/11",
+   "end_states": [
+    "30/30",
+    "30/30",
+    "30/30"
+   ],
+   "violations": [
+    0,
+    0,
+    0
+   ],
+   "calls_booked": [
+    18,
+    18,
+    18
+   ],
+   "steps_mean": 164.7,
+   "model_calls_mean": 163.0,
+   "context_chars_per_step_mean": 23029.3,
+   "context_chars_total_mean": 3792170.7,
+   "tools_offered_per_step_mean": 21.0,
+   "blocked_by_rule": [
+    {},
+    {},
+    {}
+   ],
+   "estimate_real_claude": {
+    "model_calls": 163,
+    "model_calls_first_7_days": 103,
+    "minutes_of_model_time": 34,
+    "reported_cost_usd": 21.42,
+    "note": "28 simulated days, mean over the seeds' scripted call counts"
+   }
+  }
+ ],
+ "can_and_cannot": {
+  "can": [
+   "show that the harness runs either shape from the registry alone (no code names an agent)",
+   "measure what each shape sends: context characters per step, tools offered per step, steps, rules hit, and the outcomes the market allows",
+   "estimate what a real-Claude run of each shape would cost in calls, minutes and reported dollars"
+  ],
+  "cannot": [
+   "show whether a real model chooses worse with every tool and a long mixed context: the scripted model picks its role from the event kind (ROLE_BY_EVENT), so it never gets confused",
+   "show quality differences in the messages: the scripted model's text does not depend on the context it is sent",
+   "show cost differences from model choice beyond the estimate: the scripted model costs nothing"
+  ]
+ },
+ "reason": "Keep the split. Outcomes were the same here, so the scripted runs do not decide it; the split is kept because each specialist sees only what its work needs (smaller context, fewer tools, research on the cheaper model, keep-out lists a generalist cannot have). Whether a real model also does better split is untested until the student approves the real-Claude runs.",
+ "rates_from_smoke": {
+  "source": "traces/dev-claude-smoke/steps.jsonl",
+  "by_model": {
+   "claude-haiku-5-5": {
+    "calls": 15,
+    "seconds": 157.0,
+    "cost_usd": 0.0252,
+    "context_chars": 13227,
+    "seconds_per_call": 10.5,
+    "usd_per_1k_chars": 0.0019
+   },
+   "claude-sonnet-5-5": {
+    "calls": 27,
+    "seconds": 339.8,
+    "cost_usd": 0.9486,
+    "context_chars": 166219,
+    "seconds_per_call": 12.6,
+    "usd_per_1k_chars": 0.00571
+   }
+  }
+ },
+ "estimate_method": "calls = scripted steps that called the model (mean over the seeds); minutes = calls x the seconds per call of that model in dev-claude-smoke; reported cost = context characters x that model's reported dollars per 1000 context characters in dev-claude-smoke. It assumes real Claude takes as many steps as the scripted model and that cost grows with context size; the smoke run had 42 calls, so both rates are rough.",
+ "real_claude_commands": [
+  "python -m sim.week --run-id exp-multi-claude-s1 --model claude --seed 1 --no-bad-changes",
+  "python -m sim.week --run-id exp-single-claude-s1 --model claude --seed 1 --registry evals/variants/single --no-bad-changes"
+ ],
+ "real_claude_cheaper_option": "add --days 7 to each command (first simulated week only); see model_calls_first_7_days in each row's estimate",
+ "generated_utc": "2026-12-26T15:35:06Z"
+}

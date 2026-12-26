@@ -1,0 +1,138 @@
+{
+ "run_start": {
+  "run_id": "blind-s23-disc-1",
+  "wall": "2026-12-22T00:21:00Z",
+  "type": "event",
+  "kind": "run_start",
+  "model": "scripted",
+  "days": 28.0,
+  "drills": true,
+  "at": 0.0,
+  "versions": {
+   "owner": {
+    "owner": [
+     1,
+     "fba0250c77e1"
+    ]
+   },
+   "products": {
+    "backlog-audit": [
+     1,
+     "1c087d34d189"
+    ],
+    "delivery-harness": [
+     1,
+     "de8b40e894ac"
+    ]
+   },
+   "agents": {
+    "conversation": [
+     1,
+     "85bb0b112cb5"
+    ],
+    "discovery": [
+     1,
+     "b07f0cb6a721"
+    ],
+    "lead": [
+     1,
+     "680fdd15a1ec"
+    ],
+    "outreach": [
+     1,
+     "6fd083d1c778"
+    ],
+    "pilot": [
+     1,
+     "56ecb63d23c8"
+    ],
+    "research": [
+     1,
+     "136655cead11"
+    ]
+   }
+  },
+  "seed": 1,
+  "market_file": "market/blind/prospects-seed23.yaml",
+  "registry_src": "registry",
+  "maintainer": true
+ },
+ "run_end": {
+  "run_id": "blind-s23-disc-1",
+  "wall": "2026-12-22T00:22:27Z",
+  "type": "event",
+  "kind": "run_end",
+  "at": 2419200.0,
+  "restarts": 4
+ },
+ "crash_and_restart": [
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:21:06Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_send_before_mark",
+   "at": 410400.0
+  },
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:21:06Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_send_before_mark",
+   "at": 410400.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:21:20Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_plan",
+   "at": 799200.0
+  },
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:21:20Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_plan",
+   "at": 799200.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:21:46Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_outbox_put",
+   "at": 1101600.0
+  },
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:21:46Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_outbox_put",
+   "at": 1101600.0,
+   "attempt": 0
+  },
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:22:26Z",
+   "type": "event",
+   "kind": "crash",
+   "point": "after_order_before_mark",
+   "at": 1576800.0
+  },
+  {
+   "run_id": "blind-s23-disc-1",
+   "wall": "2026-12-22T00:22:27Z",
+   "type": "event",
+   "kind": "restart",
+   "after_crash": "after_order_before_mark",
+   "at": 1576800.0,
+   "attempt": 0
+  }
+ ]
+}

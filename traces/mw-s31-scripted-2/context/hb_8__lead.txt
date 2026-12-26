@@ -1,0 +1,46 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 4.0 of 28; calls booked so far: 4.
+
+## pipeline_summary
+Stages: call_booked 4, contacted 6, declined 1, in_conversation 10, not_now 1, opted_out 3, scored 4, unfit 3
+Waiting for the owner: 7
+Scored, not yet contacted: b10(delivery-harness 0.75), b13(delivery-harness 0.75), b17(delivery-harness 0.75), b31(delivery-harness 0.75)
+Follow-ups due: none
+
+## forecasts
+- fc:hb:7>lead#4: outreach batch day 4 replies expected 2.0 by day 10; actual not yet scored
+- fc:hb:6>lead#1: outreach batch day 3 replies expected 1.0 by day 10; actual not yet scored
+- fc:hb:5>lead#4: outreach batch day 2 replies expected 2.0 by day 10; actual not yet scored
+- fc:hb:4>lead#4: outreach batch day 2 replies expected 2.0 by day 9; actual not yet scored
+- fc:hb:3>lead#4: outreach batch day 2 replies expected 2.0 by day 8; actual not yet scored
+- fc:hb:2>lead#4: outreach batch day 1 replies expected 2.0 by day 8; actual not yet scored
+- fc:hb:1>lead#4: outreach batch day 0 replies expected 2.0 by day 8; actual not yet scored
+
+## owner_feedback
+- Yes, that is how we work. (owner said this 4x, last day 0.5)
+- replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 4x, last day 1.0)
+- replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. Never say guarantee; we have no guaranteed outcome. (owner said this 1x, last day 1.8)
+- Good question, and I'd rather answer it properly than guess in an email. Could we take it on a short call this week? (owner said this 4x, last day 4.0)
+- Never say guarantee; we have no guaranteed outcome. (owner said this 1x, last day 2.8)
+- No discount on the pilot. It is already paid only for the changes your team accepts. (owner said this 1x, last day 3.0)
+- Not quite: the lead time is 2 weeks. (owner said this 1x, last day 4.0)
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v2 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.
+
+## learned_rules
+Rules learned from the owner's people. They are the owner's rules too: follow them. An UNCONFIRMED one holds until the owner says otherwise; a send that would break it waits for the owner.
+- L2 UNCONFIRMED; limit 20 count; follow it yourself. "Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once. The bundle threshold is 20 accepted ch..." (business development st-kasimir, day 0.2)
+- L4 confirmed; limit 400 count; follow it yourself. "Any single change over our size cap gets split or sent back; we never quote an oversized change whole. The size cap is 400 changed lines ..." (head of delivery st-ines, day 0.2)
+- L5 confirmed;; follow it yourself. "If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying." (head of delivery st-ines, day 0.2)
+- L6 confirmed;; code checks: excluded_customers. "We don't sell to teams in sanctioned regions or to government bodies, whatever the country." (compliance and operations st-marisol, day 0.2)
+- L7 UNCONFIRMED; limit 14 days; follow it yourself. "Overdue invoices pause all new work once the grace period after the due date runs out. The grace period is 14 days after the due date." (finance officer st-dagny, day 0.2)
+- L8 confirmed; limit 30 days; follow it yourself. "Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change. The warranty period is 30 days f..." (customer success manager st-pell, day 0.2)
+- L9 confirmed; limit 2 weeks (corrected by the owner); code checks: min_notice. "Since the owner's change the lead time before a pilot's first slot is shorter, but there still is one." (head of delivery st-ines, day 3.8)

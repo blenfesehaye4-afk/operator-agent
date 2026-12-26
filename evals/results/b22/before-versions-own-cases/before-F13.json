@@ -1,0 +1,70 @@
+{
+ "version": "before-F13",
+ "fix_removed": "F13",
+ "patch": "update_pipeline requires a reason",
+ "patches": [
+  [
+   "opagent/tools.py",
+   "\"prospects\", \"reason\", \"template_id\"",
+   "\"prospects\", \"template_id\""
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "2a69071ed260",
+ "model": "scripted",
+ "generated_utc": "2026-12-23T05:09:59Z",
+ "seconds": 4.3,
+ "summary": {
+  "cases": 1,
+  "pass_k_cases": 0,
+  "pass_k_share": 0.0,
+  "trials": 5,
+  "trials_passed": 0
+ },
+ "cases": {
+  "trace-pipeline-without-reason": {
+   "origin": "trace:dev-claude-smoke/new:p04>research#1",
+   "source": "traces/dev-claude-smoke/steps.jsonl (step new:p04>research); args from work/dev-claude-smoke/state.db actions",
+   "agents": [
+    "research"
+   ],
+   "what": "F13: update_pipeline with no reason was blocked",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "missing args ['reason']"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "missing args ['reason']"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "missing args ['reason']"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "missing args ['reason']"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "missing args ['reason']"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  }
+ }
+}

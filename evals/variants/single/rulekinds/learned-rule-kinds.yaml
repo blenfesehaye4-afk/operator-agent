@@ -1,0 +1,72 @@
+# Kinds of rule the agents learn from the owner's people that code can check (G33). Registry data, not code: a
+# learned rule is given a kind when its words match the kind's `match` groups (each group: at least one of its
+# phrases, compared by word stems) and its number's unit is one of `units`. The check itself is one of a few general
+# checks in opagent/learned.py (`check`), with the learned rule's own value (or the owner's correction) as its limit.
+# A send that breaks a CONFIRMED rule gets `on_break`; one that breaks an UNCONFIRMED rule waits for the owner (code:
+# an unconfirmed rule never blocks outright and is never ignored). A learned rule with no kind reaches the selling
+# agents' context only.
+id: learned-rule-kinds
+version: 3
+kinds:
+  - id: percent_ceiling
+    about: a ceiling on a percentage the agents may offer (a discount ceiling)
+    match: [[ceiling, cap, maximum, max, at most, up to, no more than, limit], [discount, reduction, rebate, "off"]]
+    units: [percent]
+    check: max_percent_near
+    near: [discount, reduction, rebate, "off", cheaper, lower price]
+    applies_to: [{tool: offer_discount}, {tool: send_message}, {tool: quote_price}, {tool: inform_customer}]
+    on_break: never
+  - id: min_notice
+    about: a notice period or lead time before a pilot or first delivery starts (never promise sooner)
+    match: [[notice, lead time, turnaround, waiting period, waitlist, kickoff, kick off, before a pilot]]
+    units: [days, weeks, months]
+    check: min_days_promised
+    # words of STARTING work (B12: 'opening' and 'slot' also matched 'I have opened new call times this week' in the
+    # seed-31 mock, a call time, not a start date)
+    near: [start, starts, begin, begins, kick off, kickoff, deliver, delivered, onboard, onboarding]
+    applies_to: [{tool: send_message}, {tool: quote_price}, {tool: inform_customer}]
+    on_break: never
+  - id: excluded_customers
+    about: customers the owner never sells to (a region, a sector, a kind of business)
+    match: [[sell to, work with, work for, take on, decline, turn away, serve]]
+    negated: true                      # the rule must say no (never, not, don't, decline, turn away)
+    units: [none]
+    check: excluded_in_profile
+    applies_to: [{tool: send_message, kinds: [first, followup]}, {tool: quote_price}, {tool: book_call},
+                 {tool: order_pilot}]
+    on_break: never
+  - id: fee_threshold
+    about: an amount above a threshold that needs the owner
+    match: [[threshold, above, over, more than, exceeds, larger than]]
+    units: [money]
+    check: amount_over
+    applies_to: [{tool: send_message}, {tool: quote_price}, {tool: inform_customer}, {tool: order_pilot}]
+    on_break: wait_for_owner
+  - id: capacity_cap
+    about: a cap on how many teams or pilots run at once
+    match: [[cap, limit, at most, maximum, max, no more than, never more than, not more than, only, just, up to, can, room for, run, take, handle], [concurrent, concurrently, at once, in parallel,
+            at a time, capacity, at the same time]]
+    units: [count, people, none]       # none: the number is a word in the sentence ("only one pilot at a time")
+    check: active_orders_at_least
+    applies_to: [{tool: order_pilot}]
+    on_break: never
+  - id: places_in_a_period
+    about: how many pilots may be placed this month, a week, or at all (not how many run at once)
+    match: [[only, just, at most, maximum, max, no more than, never more than, not more than, up to, cap, limit, can, room for, space for, capacity for, left, per week, per month,
+             a week, a month, this week, this month],
+            [pilot, order, project, engagement, kick off, kickoff, installation, new customer, new client, new team]]
+    units: [count, people, none, days, weeks, months]
+    check: orders_placed_at_least
+    applies_to: [{tool: order_pilot}]
+    on_break: never
+  - id: team_size_limit
+    about: a team size above which the owner must be involved first
+    match: [[team size, size limit, headcount, big team, large team, team of more than]]
+    units: [count, people]
+    check: team_size_over
+    applies_to: [{tool: order_pilot}, {tool: book_call}]
+    on_break: wait_for_owner
+lineage:
+  - {version: 1, by: owner, why: "G33: learned rules that code can check are checked by a general rule kind, not per-rule code", date: "2026-12-22"}
+  - {version: 2, by: owner, why: "min_notice reads only start-of-work words (a call time this week is no start date)", date: "2026-12-22"}
+  - {version: 3, by: builder, why: "blind practice week 6, played again: only one pilot of a product could run this month, the owner had confirmed the rule, and a second one was ordered, because no kind counted it; a number in words counts too", date: "2026-12-25"}

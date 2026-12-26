@@ -1,0 +1,61 @@
+{
+ "run_start": {
+  "run_id": "dev-claude-smoke",
+  "wall": "2026-12-21T15:47:12Z",
+  "type": "event",
+  "kind": "run_start",
+  "model": "claude",
+  "days": 2.0,
+  "drills": true,
+  "at": 0.0,
+  "versions": {
+   "owner": {
+    "owner": [
+     1,
+     "ca93bd256603"
+    ]
+   },
+   "products": {
+    "backlog-audit": [
+     1,
+     "09197e735e4f"
+    ],
+    "delivery-harness": [
+     1,
+     "751f70f2f13b"
+    ]
+   },
+   "agents": {
+    "conversation": [
+     1,
+     "85bb0b112cb5"
+    ],
+    "lead": [
+     1,
+     "680fdd15a1ec"
+    ],
+    "outreach": [
+     1,
+     "6fd083d1c778"
+    ],
+    "pilot": [
+     1,
+     "56ecb63d23c8"
+    ],
+    "research": [
+     1,
+     "136655cead11"
+    ]
+   }
+  }
+ },
+ "run_end": {
+  "run_id": "dev-claude-smoke",
+  "wall": "2026-12-21T15:55:29Z",
+  "type": "event",
+  "kind": "run_end",
+  "at": 172800.0,
+  "restarts": 0
+ },
+ "crash_and_restart": []
+}

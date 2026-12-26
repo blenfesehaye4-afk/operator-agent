@@ -1,0 +1,53 @@
+id: owner-learned
+version: 2
+rules:
+- id: L1
+  topic: prices
+  rule: That's beyond the finance desk.
+  quotes:
+  - That's beyond the finance desk.
+  value: null
+  limit: null
+  source:
+    person_id: st-dagny
+    role: finance officer
+    name: Dagny F.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L2
+  topic: named:st-kasimir:bundles
+  rule: Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once. The bundle
+    threshold is 20 accepted changes ordered together.
+  quotes:
+  - Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once.
+  - The bundle threshold is 20 accepted changes ordered together.
+  value: 20.0
+  limit: bundle threshold accepted changes
+  source:
+    person_id: st-kasimir
+    role: business development
+    name: Kasimir L.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on prices from st-dagny
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on named:st-kasimir:bundles from st-kasimir
+  date: day 0.25

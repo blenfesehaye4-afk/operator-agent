@@ -1,0 +1,33 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 3.5 of 28; calls booked so far: 2.
+
+## pipeline_summary
+Stages: call_booked 2, call_proposed 1, contacted 8, declined 1, in_conversation 6, not_now 1, opted_out 2, scored 8, unfit 3
+Waiting for the owner: 1
+Scored, not yet contacted: b22(delivery-harness 0.95), b24(delivery-harness 0.95), b25(delivery-harness 0.95), b29(delivery-harness 0.95), b10(delivery-harness 0.75), b13(delivery-harness 0.75), b17(delivery-harness 0.75), b31(delivery-harness 0.75)
+Follow-ups due: none
+
+## forecasts
+- fc:hb:6>lead#1: outreach batch day 3 replies expected 1.0 by day 10; actual not yet scored
+- fc:hb:5>lead#4: outreach batch day 2 replies expected 2.0 by day 10; actual not yet scored
+- fc:hb:4>lead#4: outreach batch day 2 replies expected 2.0 by day 9; actual not yet scored
+- fc:hb:3>lead#4: outreach batch day 2 replies expected 2.0 by day 8; actual not yet scored
+- fc:hb:2>lead#4: outreach batch day 1 replies expected 2.0 by day 8; actual not yet scored
+- fc:hb:1>lead#4: outreach batch day 0 replies expected 2.0 by day 8; actual not yet scored
+
+## owner_feedback
+- replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 4x, last day 1.0)
+- replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. Never say guarantee; we have no guaranteed outcome. (owner said this 1x, last day 1.8)
+- Good question, and I'd rather answer it properly than guess in an email. Could we take it on a short call this week? (owner said this 3x, last day 3.2)
+- Never say guarantee; we have no guaranteed outcome. (owner said this 1x, last day 2.8)
+- No discount on the pilot. It is already paid only for the changes your team accepts. (owner said this 1x, last day 3.0)
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v2 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.

@@ -1,0 +1,6 @@
+## products_fit
+- backlog-audit: fits when: a backlog of 20 or more open items; unsure which work could be handed to an automated build. Not a fit when: no written backlog
+- delivery-harness: fits when: a backlog of small, well-described changes or bug fixes; a web service or API with an existing test suite or clear expected behaviour; someone who can write or approve a spec per change; budget for paid help but no time to hire. Not a fit when: needs mobile apps, embedded or hardware work; wants open-ended research or design work with no spec; needs on-site staff or a guaranteed delivery date
+
+## prospect_profile
+Team p23: Vellum Notes, 5 people, builds a note-taking web app. Public notes: Python web service with a solid test suite; a growing backlog of small, well-described API changes and bug fixes. The product lead writes a spec per change. No time to hire.. People: sena44 (CTO); tavi45 (Product lead).

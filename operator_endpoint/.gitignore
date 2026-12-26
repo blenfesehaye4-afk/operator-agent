@@ -1,0 +1,3 @@
+# run state: SQLite, opagent state.db, the run's registry copy, traces, and the world's run credential once a run sends one
+data/
+crashed-*

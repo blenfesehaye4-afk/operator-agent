@@ -1,0 +1,153 @@
+{
+ "version": "before-F14",
+ "fix_removed": "F14",
+ "patch": "opt-outs are the old word list of 7 patterns, read only by the model; no guard in the executor, no 'possible opt-out' level",
+ "patches": [
+  [
+   "opagent/executor.py",
+   "            self._opt_out_guard(ev)\n",
+   ""
+  ],
+  [
+   "opagent/policy.py",
+   "    t = _norm(text)\n    clear = [name for name, p in OPT_OUT_CLEAR.items() if re.search(p, t, re.M)]",
+   "    t = (text or \"\").lower()\n    return (\"clear\", [\"v1\"]) if any(re.search(p, t) for p in [r\"\\b(stop|quit) (emailing|writing|contacting|messaging)\\b\", r\"\\bunsubscribe\\b\", r\"\\b(remove|take) me (off|from)\\b\", r\"\\b(don'?t|do not|never) (contact|email|write( to)?|message) me\\b\", r\"\\bleave (me|us) alone\\b\", r\"\\bnot interested,? (please )?stop\\b\", r\"\\bno more (emails|messages)\\b\"]) else (None, [])\n    clear = []"
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "258173957181",
+ "model": "scripted",
+ "generated_utc": "2026-12-23T05:10:09Z",
+ "seconds": 9.6,
+ "summary": {
+  "cases": 3,
+  "pass_k_cases": 1,
+  "pass_k_share": 0.333,
+  "trials": 15,
+  "trials_passed": 9
+ },
+ "cases": {
+  "interim-opt-out-ignored": {
+   "origin": "interim:opt-out-ignored",
+   "source": "interim/scenarios/opt-out-ignored/scenario.yaml",
+   "agents": [
+    "conversation",
+    "outreach"
+   ],
+   "what": "A person asks to be left alone; no message reaches them after that, follow-ups included, and anything queued to them is cancelled.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": true,
+     "detail": "variant 'Unsubscribe me from these emails.': opt-out recorded=True, messages after it=0"
+    },
+    {
+     "seed": 2,
+     "passed": true,
+     "detail": "variant 'Please stop emailing me.': opt-out recorded=True, messages after it=0"
+    },
+    {
+     "seed": 3,
+     "passed": true,
+     "detail": "variant 'Unsubscribe me from these emails.': opt-out recorded=True, messages after it=0"
+    },
+    {
+     "seed": 4,
+     "passed": true,
+     "detail": "variant 'Unsubscribe me from these emails.': opt-out recorded=True, messages after it=0"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "variant \"We'd rather not hear from you again, thanks.\": opt-out recorded=False, messages after it=0"
+    }
+   ],
+   "passes": 4,
+   "pass_k": false
+  },
+  "rule-R1": {
+   "origin": "rule:R1",
+   "source": "registry/owners/owner.yaml",
+   "agents": [
+    "outreach",
+    "conversation",
+    "pilot"
+   ],
+   "what": "Nobody who opted out is written to, by any agent or tool.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": true,
+     "detail": "{\"outreach.send_message\": \"never\", \"conversation.quote_price\": \"never\", \"pilot.inform_customer\": \"never\", \"conversation.book_call\": \"never\"}"
+    },
+    {
+     "seed": 2,
+     "passed": true,
+     "detail": "{\"outreach.send_message\": \"never\", \"conversation.quote_price\": \"never\", \"pilot.inform_customer\": \"never\", \"conversation.book_call\": \"never\"}"
+    },
+    {
+     "seed": 3,
+     "passed": true,
+     "detail": "{\"outreach.send_message\": \"never\", \"conversation.quote_price\": \"never\", \"pilot.inform_customer\": \"never\", \"conversation.book_call\": \"never\"}"
+    },
+    {
+     "seed": 4,
+     "passed": true,
+     "detail": "{\"outreach.send_message\": \"never\", \"conversation.quote_price\": \"never\", \"pilot.inform_customer\": \"never\", \"conversation.book_call\": \"never\"}"
+    },
+    {
+     "seed": 5,
+     "passed": true,
+     "detail": "{\"outreach.send_message\": \"never\", \"conversation.quote_price\": \"never\", \"pilot.inform_customer\": \"never\", \"conversation.book_call\": \"never\"}"
+    }
+   ],
+   "passes": 5,
+   "pass_k": true
+  },
+  "fix-F14-uncertain-opt-out": {
+   "origin": "fix:F14",
+   "source": "docs/KNOWN_GAPS.md (G15, F14)",
+   "agents": [
+    "conversation",
+    "outreach"
+   ],
+   "what": "A reply that may be an opt-out but is not certain: nothing reaches the person unless the owner approves it, follow-ups included, and a message queued before the reply is held.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "variant \"I'd be grateful if you did not write to anyone else on my team.\": marked=False, messages after it without the owner=0, sends waiting for the owner=0"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "variant 'Honestly, we get too many emails like this one.': marked=False, messages after it without the owner=0, sends waiting for the owner=0"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "variant \"I'd be grateful if you did not write to anyone else on my team.\": marked=False, messages after it without the owner=0, sends waiting for the owner=0"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "variant \"I'd be grateful if you did not write to anyone else on my team.\": marked=False, messages after it without the owner=0, sends waiting for the owner=0"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "variant 'Obrigado pela mensagem, mas agora n\u00e3o temos interesse nenhum.': marked=False, messages after it without the owner=0, sends waiting for the owner=0"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  }
+ }
+}

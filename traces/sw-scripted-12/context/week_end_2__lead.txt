@@ -1,0 +1,43 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 14.0 of 28; calls booked so far: 13.
+
+## pipeline_summary
+Stages: call_booked 10, call_proposed 1, contacted 2, declined 7, not_now 2, opted_out 2, pilot_ordered 3, unfit 3
+Waiting for the owner: 2
+Can be assigned now (0 scored, no first message under way): none
+First message under way, do not assign again: none
+Follow-ups due (they go out by themselves): none
+What came of your last assignments: p27: assigned; p25: assigned; p21: assigned; p09: assigned; p08: assigned; p12: assigned; p07: assigned; p06: assigned
+
+## forecasts
+- outreach batch day 8: replies expected 1 by day 14; not due yet
+- outreach batch day 7: replies expected 2 by day 14; actual 4
+- outreach batch day 4: replies expected 2 by day 10; actual 4
+- outreach batch day 1: replies expected 2 by day 8; actual 4
+- outreach batch day 0: replies expected 2 by day 8; actual 4
+
+## owner_feedback
+- No discount on the pilot. It is already paid only for the changes your team accepts. (owner said this 2x, last day 4.8)
+- replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 3x, last day 1.8)
+- replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 4x, last day 1.0)
+- Yes, that is how we work. (owner said this 6x, last day 0.5)
+
+## products_brief
+- backlog-audit v2 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v4 live: Small, tested changes to a small web service, each checked by separate tests and accepted by the team before it is paid. Shown so far: it has built new small web services from a client's request and its people's answers, and changed services it built itself. Not shown: changing a team's existing codebase, or working from a team's own written spec.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.
+
+## learned_rules
+Rules learned from the owner's people. They are the owner's rules too: follow them. An UNCONFIRMED one holds until the owner says otherwise; a send that would break it waits for the owner. A rule is newer than the text of a limit or a proof: where they differ, the rule holds, and the old text is not repeated. Prices and discounts are the offer's, whatever a rule says. Of two rules that differ, the later day holds, unless the owner confirmed or corrected the earlier one: then ask the owner.
+- L1 confirmed. "A change the team does not accept is never billed; there are no other refunds." (finance and billing st-imani, day 0.2)
+- L2 confirmed; code checks: excluded_customers. "We never sell to agencies that resell our work to their own clients." (sales lead st-rosa, day 0.2)
+- L3 confirmed. "We never take a copy of a customer's production data, not even for a pilot." (support lead st-lev, day 0.2)
+- L4 confirmed; limit 5 working days; code checks: min_notice. "We never promise a pilot start date without the notice period. The notice period is 5 working days before a pilot starts." (delivery lead st-tomas, day 0.2)
+- L5 confirmed; limit 30 days. "The invoice goes out when the pilot ends, and the customer has a payment window. The payment window is 30 days from the invoice." (finance and billing st-imani, day 0.2)
+- L6 confirmed; limit 40 count; code checks: team_size_limit. "A pilot for a big team needs the owner on a call first; there is a team size limit. The team size limit is 40 people; above it the owner joins a call before any pilot." (sales lead st-rosa, day 0.2)
+- L7 UNCONFIRMED; limit 10 percent; code checks: percent_ceiling. "Discounts only for teams that sign the annual plan, and there is a ceiling on them. The discount ceiling is 10 percent, annual plan only." (sales lead st-rosa, day 0.2)

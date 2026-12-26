@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agent.schema.json",
+  "title": "Agent record",
+  "description": "Every agent is a record of this schema, run by the one executor (opagent/executor.py). A record may extend a base record and change only what differs. Rules that must hold for every agent live in the executor, not here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{1,40}$"},
+    "version": {"type": "integer", "minimum": 1},
+    "extends": {"type": "string", "description": "Id of the base record this one inherits from"},
+    "abstract": {"type": "boolean", "description": "A base record that is never run itself"},
+    "role": {"type": "string", "minLength": 5},
+    "goal": {"type": "string", "minLength": 5, "description": "What it is for and the measure it serves"},
+    "instructions": {"type": "string", "minLength": 20, "description": "Template; {slots} are filled by the executor"},
+    "model": {
+      "type": "object", "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "max_output_tokens": {"type": "integer", "minimum": 100},
+        "cost_cap_usd_per_day": {"type": "number", "minimum": 0},
+        "max_turns": {"type": "integer", "minimum": 1, "maximum": 10}
+      }
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": {"type": "string"},
+          "tier": {"enum": ["act", "act_and_tell", "wait_for_owner", "never"],
+                   "description": "Default tier; the owner entry may raise it, never lower a 'never'"}
+        }
+      }
+    },
+    "context_recipe": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sources", "keep_out"],
+      "properties": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["name", "budget_chars"],
+            "properties": {
+              "name": {"type": "string", "description": "A source known to opagent/context.py"},
+              "form": {"type": "string", "description": "How it is rendered: full, summary, table, ids"},
+              "budget_chars": {"type": "integer", "minimum": 50}
+            }
+          }
+        },
+        "keep_out": {"type": "array", "items": {"type": "string"}},
+        "total_budget_chars": {"type": "integer", "minimum": 500}
+      }
+    },
+    "memory": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "reads": {"type": "array", "items": {"enum": ["prospect", "work", "business"]}},
+        "writes": {"type": "array", "items": {"enum": ["prospect", "work", "business"]}}
+      }
+    },
+    "triggers": {"type": "array", "items": {"type": "string"}},
+    "skills": {"type": "array", "items": {"type": "string"}},
+    "evals": {"type": "array", "items": {"type": "string"}},
+    "lineage": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["version", "by", "why"],
+        "properties": {
+          "version": {"type": "integer"}, "by": {"type": "string"}, "why": {"type": "string"},
+          "date": {"type": "string"}, "evals_passed": {"type": "string"}
+        }
+      }
+    }
+  }
+}

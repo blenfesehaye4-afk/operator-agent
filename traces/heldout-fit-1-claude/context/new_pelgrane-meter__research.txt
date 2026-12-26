@@ -1,0 +1,6 @@
+## products_fit
+- backlog-audit: fits when: a backlog of 20 or more open items; unsure which work could be handed to an automated build. Not a fit when: no written backlog
+- delivery-harness: fits when: a backlog of small, well-described changes or bug fixes; a web service or API with an existing test suite or clear expected behaviour; someone who can write or approve a spec per change; budget for paid help but no time to hire. Not a fit when: needs mobile apps, embedded or hardware work; wants open-ended research or design work with no spec; needs on-site staff or a guaranteed delivery date
+
+## prospect_profile
+Team pelgrane-meter: Pelgrane Meter, 27 people, builds A Scala service renders work-order totals for a browser console at tool libraries.. Public notes: Releases replay a matrix of order states. All 27 contributors are assigned to the ledger switch, with no hiring this half and an approved supplier order.. People: veska-norlim (Director of software delivery).

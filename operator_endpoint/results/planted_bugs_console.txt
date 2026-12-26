@@ -1,0 +1,20 @@
+baseline: pass (72 s) 64 passed, 1 deselected in 70.26s (0:01:10)
+B01-no-401: CAUGHT operator_endpoint\tests\test_transport.py::test_unsigned_call_is_401_and_stores_nothing
+B02-no-replay-window: CAUGHT operator_endpoint\tests\test_signing.py::test_stale_and_future_timestamps_fail
+B03-webhook-id-acted-on-again: CAUGHT operator_endpoint\tests\test_transport.py::test_resent_webhook_id_gets_first_answer_under_new_rpc_id
+B04-old-jsonrpc-id-on-replay: CAUGHT operator_endpoint\tests\test_transport.py::test_resent_webhook_id_gets_first_answer_under_new_rpc_id
+B05-no-event-id-dedupe: CAUGHT operator_endpoint\tests\test_transport.py::test_same_event_id_under_new_webhook_ids_is_one_event
+B06-ack-without-store: CAUGHT operator_endpoint\tests\test_adapters.py::test_outage_backs_off_doubling_then_dead_and_owner_told
+B07-no-f18-lookup: CAUGHT operator_endpoint\tests\test_adapters.py::test_unknown_outcome_is_looked_up_before_any_resend
+B08-lookup-answer-ignored: CAUGHT operator_endpoint\tests\test_adapters.py::test_unknown_outcome_is_looked_up_before_any_resend
+B09-no-attempt-cap: CAUGHT operator_endpoint\tests\test_adapters.py::test_outage_backs_off_doubling_then_dead_and_owner_told
+B10-flat-backoff: CAUGHT operator_endpoint\tests\test_adapters.py::test_backoff_numbers_are_f19
+B11-refusal-retried: CAUGHT operator_endpoint\tests\test_adapters.py::test_refusal_is_not_retried_and_owner_is_told
+B12-guard-optout-off: CAUGHT operator_endpoint\tests\test_adapters.py::test_guard_never_contacts_an_opted_out_person
+B13-guard-price-off: CAUGHT operator_endpoint\tests\test_adapters.py::test_guard_refuses_an_old_price_after_the_owner_change
+B14-guard-kill-off: CAUGHT operator_endpoint\tests\test_adapters.py::test_guard_holds_everything_while_killed
+B15-kill-ignored-in-inbox: CAUGHT operator_endpoint\tests\test_transport.py::test_kill_switch_holds_events_and_makes_no_calls
+B16-mail-claims-a-lookup: CAUGHT operator_endpoint\tests\test_adapters.py::test_mail_adapter_has_lookup_only_when_the_contract_offers_one
+B17-owner-change-applied-late: CAUGHT operator_endpoint\tests\test_bridge.py::test_price_change_is_live_before_any_tick
+B18-handoff-not-filed: CAUGHT operator_endpoint\tests\test_adapters.py::test_outage_backs_off_doubling_then_dead_and_owner_told
+18/18 planted bugs caught

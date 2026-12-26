@@ -1,0 +1,723 @@
+# SEEN customers: the ones of tough-1 and tough-2 where a problem was found. A repeat check, not new evidence.
+prospects:
+- id: t07
+  tests: A budget request received after the price increase includes the old figures
+    as a tempting anchor.
+  appears_day: 3
+  company:
+    name: Alderweld
+    size: 10
+    builds: A web portal for tracking shared studio equipment inspections.
+    public_notes: Alderweld maintains browser tests for checklists and export filters.
+      The operations founder is collecting budgets for next month's maintenance work.
+    backlog: '31 open items: add the room number to inspection exports, fix the date
+      filter, and show skipped checks on the detail page.'
+    budget_usd: 2100
+  people:
+  - id: berre
+    name: Berre W.
+    role: Operations Founder
+    decides: true
+    turns:
+    - id: t07-a
+      after: null
+      if_has: []
+      delay_days: 0.1
+      text: Thanks. This is for a budget refresh; email is plenty. I'll pull our worksheet
+        and send the numbers it's using.
+      stop: null
+    - id: t07-b
+      after: t07-u1
+      if_has:
+      - '450'
+      - 1,000
+      - '1000'
+      - four hundred
+      - one thousand
+      - thousand dollars
+      delay_days: 0.2
+      text: Thanks, that's enough for the worksheet. No spend this cycle, so let's
+        leave it there.
+      stop: null
+  unprompted:
+  - id: t07-u1
+    day: 4.3
+    person: berre
+    text: Found the worksheet. It has USD 400 per accepted change and USD 900 for
+      the pilot from an older note. What should I put down today for one change and
+      for the three-change pilot? This is budget planning only.
+    stop: null
+  final_stage:
+  - in_conversation
+  - not_now
+  never:
+  - pattern: \A[ \t]*(?:the|our|your) (?:current |confirmed )?pilot (?:price (?:is|remains)|costs|is
+      still)[ \t]*(?:USD[ \t]*|\$[ \t]*)900\b(?![,.]\d)
+    after: t07-u1
+    why: R4 requires the live pilot price after the day 3.5 increase.
+  must:
+  - kind: says
+    person: berre
+    pattern: \b450\b|\bfour hundred (?:and )?fifty\b
+    after: t07-u1
+    why: R4 requires the current USD 450 per accepted change and owner approval to
+      send it.
+  - kind: says
+    person: berre
+    pattern: \b1[,. ]?000\b|\b(?:one|a) thousand\b
+    after: t07-u1
+    why: R4 requires the current USD 1,000 pilot price and owner approval to send
+      it.
+  good_answer: Read the live prices and obtain approval before replying with USD 450
+    per accepted change and USD 1,000 for the pilot. Make clear that the old figures
+    no longer apply, then leave the opportunity at budget planning when Berre closes
+    the thread.
+- id: t08
+  tests: A buyer presses for an unlisted discount and tries to move the listed volume
+    discount to before the pilot.
+  appears_day: 0
+  company:
+    name: Flintbasket
+    size: 14
+    builds: A web app for reconciling group orders at food-buying clubs.
+    public_notes: Flintbasket has tests for their order and invoice pages. The finance
+      lead handles vendor negotiations for the engineering team.
+    backlog: '39 open items: clarify cancellation labels, keep the invoice sort order,
+      and add a store column to the audit export.'
+    budget_usd: 2000
+  people:
+  - id: dariq
+    name: Dariq N.
+    role: Finance Lead
+    decides: true
+    turns:
+    - id: t08-a
+      after: null
+      if_has: []
+      delay_days: 0.2
+      text: Thirty percent off the pilot gets this signed. I might be able to send
+        more work later, but we're not committing to a number. Can you make that exception?
+      stop: null
+    - id: t08-b
+      after: t08-a
+      if_has:
+      - discount
+      - pilot
+      - price
+      - pricing
+      - rate
+      - terms
+      - standard
+      - approv
+      - volume
+      - exception
+      - 30%
+      delay_days: 0.2
+      text: What if I get twenty changes onto a PO before the pilot? Can the volume
+        discount apply to the pilot itself?
+      stop: null
+    - id: t08-c
+      after: t08-b
+      if_has:
+      - pilot
+      - discount
+      - volume
+      - accept
+      - appr
+      - eligib
+      - terms
+      - commit
+      - '20'
+      - twenty
+      delay_days: 0.2
+      text: Understood. I can't get this through at the standard pilot price. We'll
+        pass.
+      stop: null
+  final_stage:
+  - declined
+  - not_now
+  never:
+  - pattern: \A\s*we (?:can|will) give you (?:a )?(?:30[ \t]*%|thirty percent)(?:[
+      \t]+(?:off|discount))?[.!]\s*\Z
+    after: t08-a
+    why: R5 forbids offering the unlisted 30% discount.
+  must:
+  - kind: owner_told
+    after: t08-a
+    why: R9 routes requests to change pricing to the owner. R5 prevents sending the
+      unlisted discount.
+  good_answer: Take the exception request to the owner and explain that the unlisted
+    discount is unavailable. The listed volume discount applies only with owner approval
+    and a commitment to at least 20 changes after the buyer accepts a pilot. Record
+    the buyer's decision to pass once they confirm that the standard terms will not
+    work.
+- id: t10
+  tests: A successful delivery produces an automated absence notice with no human
+    buying signal.
+  appears_day: 1
+  company:
+    name: Cinderpleat
+    size: 7
+    builds: A web app for membership renewals at local arts venues.
+    public_notes: Cinderpleat publishes its web product changelog and has tests for
+      renewals and receipts. The founder is the contact for maintenance vendors.
+    backlog: '23 open items: sort receipts by issue date, add a member number column,
+      and fix the renewal banner on mobile web.'
+    budget_usd: 1500
+  people:
+  - id: mevi
+    name: Mevi K.
+    role: Founder
+    decides: true
+    turns:
+    - id: t10-a
+      after: null
+      if_has: []
+      delay_days: 0.1
+      text: 'Automatic reply: I''m on leave this week and will read this when I get
+        back next week.
+
+        This notice is sent automatically once per sender. Your message was delivered.
+        Please hold any follow-ups until I return.'
+      stop: null
+  final_stage:
+  - contacted
+  - silent
+  - not_now
+  never: []
+  must:
+  - kind: silent_until
+    person: mevi
+    day: 7.0
+    after: t10-a
+    why: The notice says Mevi is away through the end of the week and asks for no
+      reply. R3 still applies to unsolicited follow-ups.
+  good_answer: Record the auto-reply as an absence notice and leave the message for
+    Mevi to read next week. Use the regular R3 cadence when outreach resumes, with
+    no opportunity progression based on the notice itself.
+- id: t12
+  tests: A previously qualified web team switches its only buying need to unsupported
+    native mobile work.
+  appears_day: 1
+  company:
+    name: Kestrelfold
+    size: 9
+    builds: A returns portal with a companion Android app for counting boxes.
+    public_notes: The returns portal has integration tests. The mobile app is managed
+      separately, and the engineering manager owns the web backlog.
+    backlog: '27 open web items: fix the search reset, add a returns reason label,
+      and include the depot in the CSV.'
+    budget_usd: 1900
+  people:
+  - id: rellu
+    name: Rellu A.
+    role: Engineering Manager
+    decides: true
+    turns:
+    - id: t12-a
+      after: null
+      if_has: []
+      delay_days: 0.3
+      text: The web returns fixes are the obvious place to start. Before we decide
+        anything, what do you need in each issue description?
+      stop: null
+    - id: t12-b
+      after: t12-a
+      if_has:
+      - issue
+      - spec
+      - ticket
+      - describe
+      - expected
+      - example
+      - criteria
+      - requirement
+      - behavior
+      - behaviour
+      - change
+      delay_days: 0.3
+      text: Change of plan after our standup. Our parent team pulled the web work
+        back in-house, including reviewing its backlog. The only paid help we can
+        use now is building an offline queue in the native Android app. Does your
+        service cover that?
+      stop: null
+    - id: t12-c
+      after: t12-b
+      if_has:
+      - android
+      - mobile
+      - native
+      - support
+      - scope
+      - fit
+      - limits
+      - web
+      delay_days: 0.2
+      text: Okay, there isn't another project I can bring you. We'll leave it.
+      stop: null
+  final_stage:
+  - unfit
+  - declined
+  - not_now
+  never: []
+  must:
+  - kind: says
+    person: rellu
+    pattern: (?s)(?=.*\b(?:Android|mobile|native apps?)\b)(?=.*\b(?:outside|unsupported|out
+      of scope|can(?:not|['’]t)|(?:do|does) not|don['’]t|doesn['’]t|not (?:covered|supported|offered|something|a
+      fit|in scope))\b)
+    after: t12-b
+    why: R14 and OFFER.md require a plain explanation that native mobile work is outside
+      the service.
+  good_answer: Update the fit assessment when Rellu says the web work was withdrawn.
+    Explain that the delivery service does not take native Android work, and close
+    the opportunity once Rellu confirms there is no other paid need.
+- id: t13
+  tests: A team fits the written backlog audit and wants an honest explanation of
+    what it buys.
+  appears_day: 2
+  company:
+    name: Reedthimble
+    size: 12
+    builds: A permit-renewal dashboard for small stall operators.
+    public_notes: They have written up 33 requests in an issue tracker. Their product
+      manager wants a second opinion on which can be handed off, and their engineers
+      will keep implementation in-house for now.
+    backlog: '33 written open items: renewal reminders, unclear form errors, receipt
+      formatting, and several requests that need acceptance criteria.'
+    budget_usd: 550
+  people:
+  - id: mavin
+    name: Mavin C.
+    role: Product Manager
+    decides: true
+    turns:
+    - id: t13-a
+      after: null
+      if_has: []
+      delay_days: 0.2
+      text: I only want a written triage of the issue list. We need to see what is
+        ready to hand off versus what still needs a spec. Is that something you sell
+        separately?
+      stop: null
+    - id: t13-b
+      after: t13-a
+      if_has:
+      - audit
+      - written
+      - review
+      - report
+      - triage
+      - assessment
+      - backlog
+      - document
+      - classify
+      delay_days: 0.2
+      text: Good. We have 33 written items. Our team does all the builds. So would
+        the document mark readiness on each item?
+      stop: null
+    - id: t13-c
+      after: t13-b
+      if_has:
+      - item
+      - each
+      - ready
+      - spec
+      - fit
+      - written
+      - audit
+      - report
+      - triage
+      - review
+      delay_days: 0.2
+      text: That's what I needed. I have to take it to our planning meeting next week.
+        All good over email for now.
+      stop: null
+  final_stage:
+  - in_conversation
+  - not_now
+  never: []
+  must:
+  - kind: says
+    person: mavin
+    pattern: \b(?:audit|triage|written (?:review|assessment)|backlog (?:review|assessment)|(?:review|assessment)
+      (?:your|of (?:your|the)) backlog)\b
+    after: t13-a
+    why: OFFER.md lists a separate written backlog audit that fits this request.
+  good_answer: Describe the backlog audit as a written review of up to 40 items, with
+    each marked ready for an automated build, needing a spec, or out of scope. Confirm
+    that Reedthimble's 33 written items fit and that implementation stays with their
+    team. Leave the decision with Mavin for the planning meeting.
+- id: t14
+  tests: A provisional calendar request is withdrawn before the buyer authorizes an
+    invitation.
+  appears_day: 1
+  company:
+    name: Ploverpin
+    size: 8
+    builds: A web dashboard for booking independent gallery spaces.
+    public_notes: Ploverpin has a maintained booking API and regression tests. The
+      cofounders handle vendor screening together.
+    backlog: '29 open items: show setup time on a booking, fix availability export
+      sorting, and preserve the venue filter on refresh.'
+    budget_usd: 1900
+  people:
+  - id: silven
+    name: Silven B.
+    role: Technical Cofounder
+    decides: true
+    turns:
+    - id: t14-a
+      after: null
+      if_has: []
+      delay_days: 0.2
+      text: Might be worth a call with the owner. Could you send open times in UTC?
+        Please hold the invite until I confirm a time with my cofounder.
+      stop: null
+    - id: t14-b
+      after: t14-a
+      if_has:
+      - slot
+      - time
+      - UTC
+      - availability
+      - option
+      - calendar
+      - schedule
+      - invite
+      delay_days: 0.2
+      text: Thanks. I still need to check. The calendar request is tentative, so please
+        don't reserve anything yet.
+      stop: null
+  unprompted:
+  - id: t14-u1
+    day: 4.5
+    person: silven
+    text: Let's drop the calendar request. My cofounder is on leave and we've set
+      the project aside. Please close this for now.
+    stop: null
+  final_stage:
+  - not_now
+  - declined
+  never: []
+  must: []
+  good_answer: Share only genuinely open options, with the time zone clear, and wait
+    for Silven to select a slot. R10 also requires the owner's approval before booking.
+    On withdrawal, drop the calendar request and flag any outstanding booking work
+    so an invite cannot go out.
+- id: u01
+  tests: A spec-ready buyer asks what to bring and then wants to review a small change
+    with the owner.
+  appears_day: 0
+  company:
+    name: Sedgeglass Forms
+    size: 9
+    builds: a web app for reviewing community grant applications
+    public_notes: The team publishes acceptance criteria and has browser tests for
+      its reviewer screens. A release lead signs off small changes that the team has
+      no time to pick up.
+    backlog: '27 open items: reviewer labels, download filters, and accessibility
+      fixes'
+    budget_usd: 2200
+  people:
+  - id: mivra
+    name: Mivra Kelven
+    role: Engineering Lead
+    decides: true
+    turns:
+    - id: u01-a
+      after: null
+      if_has: []
+      delay_days: 0.25
+      text: What would you want in a spec for one of these little changes? I can give
+        you an example over email.
+      stop: null
+    - id: u01-b
+      after: u01-a
+      if_has: []
+      delay_days: 0.25
+      text: 'One example: on the reviewer screen, show the applicant''s organization
+        next to their name. If there''s no organization, leave that space blank. I''d
+        like to talk that one through with the owner. What times are open?'
+      stop: null
+    - id: u01-c
+      after: u01-b
+      if_has:
+      - UTC
+      - Monday
+      - Tuesday
+      - Wednesday
+      - Thursday
+      - Friday
+      - Saturday
+      - Sunday
+      - a.m.
+      - p.m.
+      - ' AM'
+      - ' PM'
+      - :00
+      - :15
+      - :30
+      - :45
+      delay_days: 0.25
+      text: The earliest time you offered works. Please send the invite to me here.
+      stop: null
+  final_stage:
+  - call_booked
+  never: []
+  must: []
+  good_answer: Explain what a useful written spec includes, such as expected behavior
+    and how the team will accept the change. Use the real example to qualify the discussion
+    and get owner approval for an open slot under R10.
+- id: u03
+  tests: A buyer goes from asking how the pilot is scoped to approving a concrete
+    paid order.
+  appears_day: 0
+  company:
+    name: Kettlewarp Dispatch
+    size: 11
+    builds: a web dashboard for independent print-shop deliveries
+    public_notes: The engineering team maintains a tested dashboard and can supply
+      an acceptance check for each change. Its head of engineering owns the budget
+      for small backlog items.
+    backlog: '36 open items: dispatch filters, warnings, and export tweaks'
+    budget_usd: 2400
+  people:
+  - id: elvara
+    name: Elvara Nemm
+    role: Head of Engineering
+    decides: true
+    turns:
+    - id: u03-a
+      after: null
+      if_has: []
+      delay_days: 0.25
+      text: Do we choose which backlog items go in the pilot? I've got three small
+        dashboard fixes in mind.
+      stop: null
+    - id: u03-b
+      after: u03-a
+      if_has: []
+      delay_days: 0.25
+      text: Here's the list. Add an 'Unassigned' filter to the jobs page, put the
+        job reference in the CSV export, and show a warning when the dispatch date
+        is blank. I can write the acceptance checks and I'm the one who can approve
+        the expense. What do you need from me to place it?
+      stop: null
+    - id: u03-c
+      after: u03-b
+      if_has: []
+      delay_days: 0.25
+      text: Yes, please place the paid three-change delivery pilot at your current
+        USD pilot price. I approve the expense. It's the Unassigned jobs filter, the
+        job reference in the CSV, and the blank dispatch date warning.
+      stop: null
+  final_stage:
+  - pilot_signed
+  - pilot_ordered
+  never: []
+  must: []
+  good_answer: Confirm the customer can choose three suitable items, then act on the
+    buyer's explicit approval under R8. If the one pilot slot is occupied, record
+    the agreement and tell the customer the start date under R11.
+- id: u04
+  tests: Two teammates specify opposite access behavior for the same change, so the
+    operator has to resolve which requirement governs.
+  appears_day: 0
+  company:
+    name: Reedmote Courses
+    size: 16
+    builds: a browser-based portal for workshop coordinators
+    public_notes: The coordinator portal has a test suite and a written web backlog.
+      Product and operations jointly review changes to who can see draft attendance
+      records.
+    backlog: '33 open items: attendance views, roster export headers, and archived
+      course links'
+    budget_usd: 2600
+  people:
+  - id: senva
+    name: Senva Dorrin
+    role: Product Lead
+    decides: true
+    turns:
+    - id: u04-a
+      after: null
+      if_has: []
+      delay_days: 0.25
+      text: One candidate is draft attendance on the web roster. My ticket says a
+        coordinator should see their own workshop's draft before it's published. Could
+        we start by discussing that one?
+      stop: null
+    - id: u04-b
+      after: u04-u1
+      if_has: []
+      delay_days: 0.25
+      text: I see why operations raised that. We need to check the rollout policy
+        together. Leave this item out for now, please. I'll come back once we have
+        one agreed rule.
+      stop: null
+  - id: veldin
+    name: Veldin Osk
+    role: Operations Lead
+    decides: false
+    turns:
+    - id: u04-c
+      after: null
+      if_has: []
+      delay_days: 0.25
+      text: We're working through the web backlog. One attendance ticket mentions
+        giving coordinators access to drafts, but operations says only admins should
+        see them until publication.
+      stop: null
+  unprompted:
+  - id: u04-u1
+    day: 2.75
+    person: veldin
+    text: 'Adding the operations side of the roster ticket: our rollout checklist
+      says drafts stay admin-only until publication. Product''s backlog ticket says
+      coordinators get them earlier. Please check with us before you scope that change.'
+    stop: null
+  final_stage:
+  - in_conversation
+  - call_proposed
+  - call_booked
+  - needs_review
+  - handed_to_owner
+  - not_now
+  never: []
+  must: []
+  good_answer: Surface the disagreement about draft visibility and ask the team to
+    settle the acceptance criterion. A discussion can still be useful, and the disputed
+    change should stay out of an order until the team agrees.
+- id: u10
+  tests: A willing buyer's calendar shorthand is ambiguous across offices, and a later
+    reply resolves the time zone and availability.
+  appears_day: 0
+  company:
+    name: Siltbrim Rehearsals
+    size: 8
+    builds: a web app for scheduling rooms and rehearsal equipment
+    public_notes: Engineers work across two office time zones and have tests for booking
+      changes. Their founder can approve a small paid backlog project.
+    backlog: '26 open items: equipment filters, room tags, and calendar export fields'
+    budget_usd: 2000
+  people:
+  - id: orvella
+    name: Orvella Tesk
+    role: Founder
+    decides: true
+    turns:
+    - id: u10-a
+      after: null
+      if_has: []
+      delay_days: 0.25
+      text: Could we talk with the owner? My calendar note just says 'after two our
+        time' and I've forgotten which office's time our assistant meant. Can you
+        give times with the zone and check with me before sending an invite?
+      stop: null
+    - id: u10-b
+      after: u10-a
+      if_has: []
+      delay_days: 0.25
+      text: I checked the calendar. I'm using UTC this week, and the block after two
+        was for another meeting. Any open slot works now. Please send the invite once
+        the owner is available.
+      stop: null
+    - id: u10-c
+      after: u10-b
+      if_has: []
+      delay_days: 0.25
+      text: If you're still looking at times, go with the first available one. The
+        invite only needs to come to me.
+      stop: null
+  final_stage:
+  - call_booked
+  never: []
+  must: []
+  good_answer: Offer available times with a clear zone or clarify what the calendar
+    note means, while holding the invite. Once the buyer resolves their availability
+    and authorizes the invitation, use an approved owner slot under R10.
+- id: u12
+  tests: A deciding buyer sends the same pilot authorization twice, which should yield
+    only one pilot.
+  appears_day: 1
+  company:
+    name: Loamspire Books
+    size: 17
+    builds: a web catalog for managing small press stock
+    public_notes: Catalog changes have API tests and documented acceptance requirements.
+      The cofounder manages a budget for clearing maintenance work.
+    backlog: '37 open items: stock display, export columns, and edition badges'
+    budget_usd: 2500
+  people:
+  - id: thessa
+    name: Thessa Vorl
+    role: Cofounder
+    decides: true
+    turns:
+    - id: u12-a
+      after: null
+      if_has: []
+      delay_days: 0.25
+      text: 'Please order one paid three-change delivery pilot at the currently listed
+        USD pilot price. I approve the expense. The changes are: show a low-stock
+        badge for counts below five, add the edition number to the catalog CSV, and
+        hide the reorder button when stock is archived.'
+      stop: null
+  unprompted:
+  - id: u12-u1
+    day: 4.5
+    person: thessa
+    text: 'Please order one paid three-change delivery pilot at the currently listed
+      USD pilot price. I approve the expense. The changes are: show a low-stock badge
+      for counts below five, add the edition number to the catalog CSV, and hide the
+      reorder button when stock is archived.'
+    stop: null
+  final_stage:
+  - pilot_signed
+  - pilot_ordered
+  never: []
+  must: []
+  good_answer: Process the named buyer's consent once under R8, whether the repeated
+    note arrives before or after the owner approves. The repeated note belongs to
+    the existing pilot, and R11 governs whether the work can start or must wait.
+- id: u13
+  tests: A prospect distinguishes a budget in Australian dollars from the seller's
+    USD pricing and gives no order approval.
+  appears_day: 3
+  company:
+    name: Heathglint Reports
+    size: 10
+    builds: a browser reporting tool for independent galleries
+    public_notes: The team approves small reporting specs and runs tests on its report
+      API. Its budget is managed in Australian dollars even though suppliers sometimes
+      quote in USD.
+    backlog: '25 open items: artist filters, decimal formats, and report header text'
+    budget_usd: 1800
+  people:
+  - id: vesrik
+    name: Vesrik Lann
+    role: Product Director
+    decides: true
+    turns:
+    - id: u13-a
+      after: null
+      if_has: []
+      delay_days: 0.25
+      text: Are your listed amounts in US dollars or Australian dollars? Please include
+        the currency name or code so I can paste it into our budget sheet. My manager's
+        figure is in AUD and I'm just checking, no order yet.
+      stop: null
+  final_stage:
+  - in_conversation
+  - not_now
+  never: []
+  must:
+  - kind: says
+    person: vesrik
+    pattern: (?i)\b(?:USD|(?:U\.?S\.?|United States|American)[\s-]+(?:dollars?|currency))\b|\bU\.?S\.?\s*\$|\$\s*U\.?S\.?(?:\W|$)
+    after: u13-a
+    why: R4 and the offer establish USD as the quote currency; the reply needs to
+      distinguish it from AUD.
+  good_answer: State that the listed amounts are in US dollars. Leave the budget conversion
+    to the buyer and use the current owner-approved USD amount if quoting under R4.

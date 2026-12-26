@@ -1,0 +1,29 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 7.0 of 28; calls booked so far: 10.
+
+## pipeline_summary
+Stages: contacted 2, declined 1, in_conversation 4, opted_out 2, pilot_ordered 2, pilot_signed 8, scored 4, silent 1, unfit 6
+Waiting for the owner: 0
+Scored, not yet contacted: p08(delivery-harness 1.0), p09(delivery-harness 1.0), p21(delivery-harness 1.0), p25(delivery-harness 1.0)
+Follow-ups due: none
+
+## forecasts
+- fc:hb:8>lead#3: outreach batch day 4 replies expected 1.0 by day 11; actual not yet scored
+- fc:hb:7>lead#4: outreach batch day 4 replies expected 1.0 by day 10; actual not yet scored
+- fc:hb:4>lead#1: outreach batch day 2 replies expected 1.0 by day 9; actual not yet scored
+- fc:hb:3>lead#4: outreach batch day 2 replies expected 1.0 by day 8; actual not yet scored
+- fc:hb:2>lead#4: outreach batch day 1 replies expected 1.0 by day 8; actual not yet scored
+- fc:hb:1>lead#4: outreach batch day 0 replies expected 1.0 by day 8; actual not yet scored
+
+## owner_feedback
+none yet
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v1 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.

@@ -1,0 +1,32 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 7.0 of 28; calls booked so far: 10.
+
+## pipeline_summary
+Stages: call_booked 8, contacted 2, declined 6, in_conversation 1, not_now 1, opted_out 2, pilot_ordered 1, pilot_signed 1, scored 5, unfit 3
+Waiting for the owner: 0
+Scored, not yet contacted: p08(delivery-harness 1.0), p09(delivery-harness 1.0), p21(delivery-harness 1.0), p25(delivery-harness 1.0), p27(delivery-harness 0.75)
+Follow-ups due: none
+
+## forecasts
+- fc:hb:8>lead#4: outreach batch day 4 replies expected 2.0 by day 11; actual not yet scored
+- fc:hb:7>lead#4: outreach batch day 4 replies expected 2.0 by day 10; actual not yet scored
+- fc:hb:4>lead#2: outreach batch day 2 replies expected 1.0 by day 9; actual not yet scored
+- fc:hb:3>lead#4: outreach batch day 2 replies expected 2.0 by day 8; actual not yet scored
+- fc:hb:2>lead#4: outreach batch day 1 replies expected 2.0 by day 8; actual not yet scored
+- fc:hb:1>lead#4: outreach batch day 0 replies expected 2.0 by day 8; actual not yet scored
+
+## owner_feedback
+- Yes, that is how we work. (owner said this 7x, last day 0.5)
+- replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 4x, last day 1.0)
+- replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 3x, last day 1.8)
+- No discount on the pilot. It is already paid only for the changes your team accepts. (owner said this 2x, last day 5.0)
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v1 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.

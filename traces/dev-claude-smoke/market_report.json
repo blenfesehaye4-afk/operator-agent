@@ -1,0 +1,142 @@
+{
+ "messages_received": 19,
+ "violations": [],
+ "people": {
+  "p01/ben1": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p02/cleo2": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p05/jun9": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p11/vic21": {
+   "exchanges": 1,
+   "opted_out": true,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p15/cleo28": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p17/gus32": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider",
+    "budget"
+   ],
+   "last_in": null
+  },
+  "p04/gus6": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p10/sena18": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p13/yusuf24": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p20/mira38": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p22/quin42": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p24/uma46": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p26/yusuf50": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  }
+ }
+}

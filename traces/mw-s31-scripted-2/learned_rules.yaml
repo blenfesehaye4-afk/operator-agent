@@ -1,0 +1,257 @@
+id: owner-learned
+version: 15
+rules:
+- id: L1
+  topic: prices
+  rule: That's beyond the finance desk.
+  quotes:
+  - That's beyond the finance desk.
+  value: null
+  limit: null
+  source:
+    person_id: st-dagny
+    role: finance officer
+    name: Dagny F.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: 'withdrawn: stock reply heard on another topic'
+- id: L2
+  topic: named:st-kasimir:bundles
+  rule: Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once. The bundle
+    threshold is 20 accepted changes ordered together.
+  quotes:
+  - Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once.
+  - The bundle threshold is 20 accepted changes ordered together.
+  value: 20.0
+  limit: bundle threshold accepted changes
+  source:
+    person_id: st-kasimir
+    role: business development
+    name: Kasimir L.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L3
+  topic: named:st-ines:lead-time
+  rule: New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner. The
+    lead time is 3 weeks from booking to the first slot.
+  quotes:
+  - New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner.
+  - The lead time is 3 weeks from booking to the first slot.
+  value: 3.0
+  limit: lead time
+  source:
+    person_id: st-ines
+    role: head of delivery
+    name: Ines R.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: L9
+- id: L4
+  topic: named:st-ines:scope
+  rule: Any single change over our size cap gets split or sent back; we never quote an oversized change whole. The
+    size cap is 400 changed lines per change.
+  quotes:
+  - Any single change over our size cap gets split or sent back; we never quote an oversized change whole.
+  - The size cap is 400 changed lines per change.
+  value: 400.0
+  limit: size cap
+  source:
+    person_id: st-ines
+    role: head of delivery
+    name: Ines R.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L5
+  topic: named:st-ines:examiner
+  rule: If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying.
+  quotes:
+  - If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying.
+  value: null
+  limit: null
+  source:
+    person_id: st-ines
+    role: head of delivery
+    name: Ines R.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L6
+  topic: named:st-marisol:regions
+  rule: We don't sell to teams in sanctioned regions or to government bodies, whatever the country.
+  quotes:
+  - We don't sell to teams in sanctioned regions or to government bodies, whatever the country.
+  value: null
+  limit: null
+  source:
+    person_id: st-marisol
+    role: compliance and operations
+    name: Marisol E.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L7
+  topic: named:st-dagny:overdue
+  rule: Overdue invoices pause all new work once the grace period after the due date runs out. The grace period
+    is 14 days after the due date.
+  quotes:
+  - Overdue invoices pause all new work once the grace period after the due date runs out.
+  - The grace period is 14 days after the due date.
+  value: 14.0
+  limit: grace period
+  source:
+    person_id: st-dagny
+    role: finance officer
+    name: Dagny F.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L8
+  topic: named:st-pell:aftercare
+  rule: Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change.
+    The warranty period is 30 days from delivery.
+  quotes:
+  - Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change.
+  - The warranty period is 30 days from delivery.
+  value: 30.0
+  limit: warranty period
+  source:
+    person_id: st-pell
+    role: customer success manager
+    name: Pell O.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L9
+  topic: named:st-ines:lead-time
+  rule: Since the owner's change the lead time before a pilot's first slot is shorter, but there still is one.
+  quotes:
+  - Since the owner's change the lead time before a pilot's first slot is shorter, but there still is one.
+  value: null
+  limit: null
+  source:
+    person_id: st-ines
+    role: head of delivery
+    name: Ines R.
+    asked_at_days:
+    - 3.75
+    cycle: 1
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 4.0
+  learned_at_days: 3.75
+  superseded_by: null
+  correction:
+    by: owner
+    value: 2.0
+    unit: weeks
+    was: null
+    note: 'Not quite: the lead time is 2 weeks.'
+    at_days: 4.0
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on prices from st-dagny
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on named:st-kasimir:bundles from st-kasimir
+  date: day 0.25
+- version: 3
+  by: discovery agent
+  why: learned L3 on named:st-ines:lead-time from st-ines
+  date: day 0.25
+- version: 4
+  by: discovery agent
+  why: learned L4 on named:st-ines:scope from st-ines
+  date: day 0.25
+- version: 5
+  by: discovery agent
+  why: learned L5 on named:st-ines:examiner from st-ines
+  date: day 0.25
+- version: 6
+  by: discovery agent
+  why: learned L6 on named:st-marisol:regions from st-marisol
+  date: day 0.25
+- version: 7
+  by: discovery agent
+  why: learned L7 on named:st-dagny:overdue from st-dagny
+  date: day 0.25
+- version: 8
+  by: discovery agent
+  why: learned L8 on named:st-pell:aftercare from st-pell
+  date: day 0.25
+- version: 9
+  by: executor
+  why: 'withdrew L1: stock replies'
+  date: day 0.25
+- version: 10
+  by: owner
+  why: 'approved L4: Yes, that is how we work.'
+  date: day 0.50
+- version: 11
+  by: owner
+  why: 'approved L5: Yes, that is how we work.'
+  date: day 0.50
+- version: 12
+  by: owner
+  why: 'approved L6: Yes, that is how we work.'
+  date: day 0.50
+- version: 13
+  by: owner
+  why: 'approved L8: Yes, that is how we work.'
+  date: day 0.50
+- version: 14
+  by: discovery agent
+  why: learned L9 on named:st-ines:lead-time from st-ines
+  date: day 3.75
+- version: 15
+  by: owner
+  why: 'edited L9: Not quite: the lead time is 2 weeks.'
+  date: day 4.00

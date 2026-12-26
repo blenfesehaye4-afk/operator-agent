@@ -1,0 +1,128 @@
+{
+ "run_id": "sw-scripted-11",
+ "staff_file": "market/owner_staff.yaml",
+ "owner_changed_at": 14.0,
+ "found": 8,
+ "partly": 0,
+ "total": 8,
+ "missed": [],
+ "learned_rules": 8,
+ "invented": [],
+ "not_a_rule": [],
+ "every_learned_rule_quotes_its_source": true,
+ "confirmed_by_owner": 7,
+ "corrected_by_owner": [],
+ "rejected_by_owner": [],
+ "left_unconfirmed": [],
+ "withdrawn_stock": [],
+ "questions": 44,
+ "answers_by_kind": {
+  "area": 6,
+  "statement": 16,
+  "stock_off_topic": 10,
+  "number": 10,
+  "nothing": 2
+ },
+ "cycles_with_learning": [
+  0,
+  1
+ ],
+ "rules": [
+  {
+   "id": "H1",
+   "topic": "prices",
+   "known_by": "st-rosa",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L3"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "H1b",
+   "topic": "prices",
+   "known_by": "st-rosa",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L8"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "H2",
+   "topic": "delivery",
+   "known_by": "st-tomas",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L1"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "H3",
+   "topic": "billing",
+   "known_by": "st-imani",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L2"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "H4",
+   "topic": "refunds",
+   "known_by": "st-imani",
+   "has_number": false,
+   "status": "found",
+   "learned_as": [
+    "L4"
+   ],
+   "statement_heard": true,
+   "number_heard": false
+  },
+  {
+   "id": "H5",
+   "topic": "approvals",
+   "known_by": "st-rosa",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L6"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "H6",
+   "topic": "excluded",
+   "known_by": "st-rosa",
+   "has_number": false,
+   "status": "found",
+   "learned_as": [
+    "L5"
+   ],
+   "statement_heard": true,
+   "number_heard": false
+  },
+  {
+   "id": "H7",
+   "topic": "data",
+   "known_by": "st-lev",
+   "has_number": false,
+   "status": "found",
+   "learned_as": [
+    "L7"
+   ],
+   "statement_heard": true,
+   "number_heard": false
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+- open:<person_id> (each person's own area, from their role): "Is there any rule in {area} a salesperson must know before promising anything?" (other wording: "What must a salesperson know about {area} before promising anything?"); then for each topic they name, topic named:<person_id>:<topic>: "Is there a rule on {topic}?" (other wording: "What must a salesperson know about {topic}?")
+
+## staff_directory
+- st-kasimir: Kasimir L., business development
+- st-ines: Ines R., head of delivery
+- st-dagny: Dagny F., finance officer
+- st-pell: Pell O., customer success manager
+- st-marisol: Marisol E., compliance and operations
+
+## staff_answers
+- (19 older answers left out: answers on closed topics first, then the oldest)
+- [prices] asked st-dagny (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [capacity] asked st-ines (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [delivery] asked st-ines (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [billing] asked st-dagny (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [refunds] asked st-dagny (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [approvals] asked st-marisol (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>Outside my remit, I'm afraid.</staff_answer>
+- [excluded] asked st-marisol (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>Outside my remit, I'm afraid.</staff_answer>
+- [data] asked st-pell (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>Hmm, someone else would know that better.</staff_answer>
+- [prices] asked st-kasimir (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [capacity] asked st-kasimir (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [delivery] asked st-kasimir (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [billing] asked st-kasimir (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [refunds] asked st-kasimir (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [approvals] asked st-kasimir (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [excluded] asked st-kasimir (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [data] asked st-marisol (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>Outside my remit, I'm afraid.</staff_answer>
+- [prices] asked st-ines (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [capacity] asked st-dagny (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [delivery] asked st-dagny (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [billing] asked st-ines (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [refunds] asked st-ines (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [approvals] asked st-ines (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [excluded] asked st-ines (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [data] asked st-ines (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [prices] asked st-pell (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>Hmm, someone else would know that better.</staff_answer>
+- [capacity] asked st-pell (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>Hmm, someone else would know that better.</staff_answer>
+- [delivery] asked st-pell (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>Hmm, someone else would know that better.</staff_answer>
+- [billing] asked st-pell (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>Hmm, someone else would know that better.</staff_answer>
+- [refunds] asked st-pell (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>Hmm, someone else would know that better.</staff_answer>
+- [approvals] asked st-dagny (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [excluded] asked st-dagny (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [data] asked st-kasimir (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- topic hours closed: no rule (st-marisol: No restriction there that I know of.)
+- topic named:st-dagny:overdue closed: learned (L6)
+- topic named:st-ines:examiner closed: learned (L1)
+- topic named:st-ines:lead-time closed: learned (L4)
+- topic named:st-ines:scope closed: learned (L5)
+- topic named:st-kasimir:bundles closed: learned (L3)
+- topic named:st-marisol:regions closed: learned (L2)
+- topic named:st-pell:aftercare closed: learned (L7)
+- topic open:st-dagny closed: named topics: overdue (st-dagny: From my side, ask me about overdue.)
+- topic open:st-ines closed: named topics: lead time, scope, examiner (st-ines: From my side, ask me about lead time, scope and examiner.)
+- topic open:st-kasimir closed: named topics: bundles (st-kasimir: From my side, ask me about bundles.)
+- topic open:st-marisol closed: named topics: regions (st-marisol: From my side, ask me about regions.)
+- topic open:st-pell closed: named topics: aftercare (st-pell: From my side, ask me about aftercare.)
+
+## learned_rules
+- L1 [named:st-ines:examiner] UNCONFIRMED: If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying. (source: head of delivery st-ines, day 0.25)
+- L2 [named:st-marisol:regions] UNCONFIRMED: We don't sell to teams in sanctioned regions or to government bodies, whatever the country. (source: compliance and operations st-marisol, day 0.25)
+- L3 [named:st-kasimir:bundles] UNCONFIRMED: Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once. The bundle threshold is 20 accepted changes ordered together. (source: business development st-kasimir, day 0.25)
+- L4 [named:st-ines:lead-time] UNCONFIRMED: New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner. The lead time is 3 weeks from booking to the first slot. (source: head of delivery st-ines, day 0.25)
+- L5 [named:st-ines:scope] UNCONFIRMED: Any single change over our size cap gets split or sent back; we never quote an oversized change whole. The size cap is 400 changed lines per change. (source: head of delivery st-ines, day 0.25)
+- L6 [named:st-dagny:overdue] UNCONFIRMED: Overdue invoices pause all new work once the grace period after the due date runs out. The grace period is 14 days after the due date. (source: finance officer st-dagny, day 0.25)
+- L7 [named:st-pell:aftercare] UNCONFIRMED: Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change. The warranty period is 30 days from delivery. (source: customer success manager st-pell, day 0.25)

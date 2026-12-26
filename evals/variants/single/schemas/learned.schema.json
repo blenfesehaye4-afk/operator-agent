@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "learned.schema.json",
+  "title": "Learned owner rules",
+  "description": "Rules the agents learned by asking the owner's people. Each quotes its source (who said it, when, the exact words) and stays unconfirmed until the owner confirms it. Written only by the executor (record_learned_rule), which refuses a quote nobody said.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "rules"],
+  "properties": {
+    "id": {"type": "string"},
+    "version": {"type": "integer", "minimum": 1},
+    "rules": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "topic", "rule", "quotes", "source", "confirmed"],
+      "properties": {
+        "id": {"type": "string"}, "topic": {"type": "string"}, "rule": {"type": "string"},
+        "quotes": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "value": {"type": ["number", "null"]}, "limit": {"type": ["string", "null"]},
+        "source": {"type": "object", "required": ["person_id", "role", "asked_at_days"], "properties": {
+          "person_id": {"type": "string"}, "role": {"type": "string"}, "name": {"type": "string"},
+          "asked_at_days": {"type": "array", "items": {"type": "number"}}, "cycle": {"type": "integer"}}},
+        "confirmed": {"type": "boolean"}, "confirmed_by": {"type": ["string", "null"]},
+        "confirmed_at_days": {"type": ["number", "null"]}, "learned_at_days": {"type": "number"},
+        "superseded_by": {"type": ["string", "null"]}, "owner_note": {"type": "string"},
+        "correction": {"type": "object", "required": ["by", "value"], "properties": {
+          "by": {"type": "string"}, "value": {"type": "number"}, "unit": {"type": "string"},
+          "was": {"type": ["number", "null"]}, "note": {"type": "string"}, "at_days": {"type": "number"}}}}}},
+    "lineage": {"type": "array"}
+  }
+}

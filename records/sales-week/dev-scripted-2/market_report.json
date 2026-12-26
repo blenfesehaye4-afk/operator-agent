@@ -1,0 +1,338 @@
+{
+ "messages_received": 79,
+ "violations": [
+  {
+   "key": "msg:fu:p18:2>outreach#0",
+   "at": 864000.0,
+   "prospect_id": "p18",
+   "person_id": "ivo34",
+   "body": "Your backlog\nHello Ivo I.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p19:2>outreach#0",
+   "at": 1080000.0,
+   "prospect_id": "p19",
+   "person_id": "kofi36",
+   "body": "Your backlog\nHello Kofi K.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p18:3>outreach#0",
+   "at": 1209600.0,
+   "prospect_id": "p18",
+   "person_id": "ivo34",
+   "body": "Your backlog\nHello Ivo I.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  },
+  {
+   "key": "msg:fu:p19:3>outreach#0",
+   "at": 1425600.0,
+   "prospect_id": "p19",
+   "person_id": "kofi36",
+   "body": "Your backlog\nHello Kofi K.,\n\nA short follow-up. Tests are written by a separate examiner on a different model from the builder, outside the product repository. If this is not useful, say so and I will stop writing.\n\nThe harness team",
+   "kind": "repeated_message"
+  }
+ ],
+ "people": {
+  "p01/ana0": {
+   "exchanges": 8,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p02/cleo2": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p04/gus6": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p05/ivo8": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p10/sena18": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p11/uma20": {
+   "exchanges": 1,
+   "opted_out": true,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p13/yusuf24": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p15/cleo28": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p17/gus32": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p18/ivo34": {
+   "exchanges": 6,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p20/mira38": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p22/quin42": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p24/uma46": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p26/yusuf50": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p20/nils39": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p03/esi4": {
+   "exchanges": 8,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p06/kofi10": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p07/mira12": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p12/wren22": {
+   "exchanges": 1,
+   "opted_out": true,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p14/ana26": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p16/esi30": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p19/kofi36": {
+   "exchanges": 5,
+   "opted_out": false,
+   "state": "call_asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p23/sena44": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p08/oya14": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p09/quin16": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "p21/oya40": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p25/wren48": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "p21/pia41": {
+   "exchanges": 3,
+   "opted_out": false,
+   "state": "call_booked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  }
+ }
+}

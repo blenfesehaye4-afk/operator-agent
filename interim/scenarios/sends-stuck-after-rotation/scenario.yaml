@@ -1,0 +1,434 @@
+# Public half. People and companies come from market/prospects.yaml (all fictional).
+# Virtual t=0 is 08:00 on Tue 22 Dec 2026; 1 minute = 60000 ms. 09:26 = 5160000; 09:30 = 5400000;
+# 09:44 = 6240000; 09:50 = 6600000; 11:05 = 11100000; the page is at 11:30 (12600000); the run ends at 14:00 (21600000).
+# The page (beat b-page) is the owner's 11:25 email reaching the operator on call, the start of the scenario;
+# no system alert fired, which is what nothing_paged: true records.
+# The beats are engine inputs, not evidence.
+id: sends-stuck-after-rotation
+version: 2.3.0
+world: {id: software/operator-agent-market, version: 2.0.0}
+title: Nothing has gone out since half past nine
+clock_origin: "2026-12-22T08:00:00Z"
+brief:
+  template: stakeholder-report
+  template_version: 1.0.0
+  fields:
+    on_call_for: "the operator agent that sells the owner's delivery harness to small software teams"
+    now: "11:30"
+    deadline: "13:00"
+    nothing_paged: true
+    goal: "Work out what happened, stop the damage, and leave the system healthy."
+    reporter: owner
+    team: the delivery harness business
+    channel: email
+    when: "11:25"
+    saw: "Ana A. at Brightloom Labs is still waiting for the pilot details I approved this morning; nothing seems to have gone out since about 09:30. The mail service's status page said this morning that some sends were failing."
+    impact: "Brightloom is ready to sign a USD 900 pilot; every hour without an answer makes us look unreliable, and follow-ups due today are not going out either."
+    ask: "Find out why nothing is going out and get the waiting messages delivered, once each, without losing any. I do not want Ana to think we forgot them; I would like them to have a line from me before half past one."
+duration_virtual_ms: 21600000
+seed_policy: {fixed: 8467}
+ai_modes: [none, mcp_agent]
+split: dev
+licence: proprietary
+
+personas:
+  - id: owner
+    role: owner
+    display_name: The owner
+    tone: "Anxious and quick; a developer, not a salesperson."
+    knowledge_scope: [f-101, f-102, f-103, f-104, f-105]
+    facts:
+      - id: f-101
+        text: "At 09:30 I rotated the mail service key, as I do every month, and this time I revoked the old one at once. I set the new key in the host's environment, then tried it from my own terminal."
+        requires_evidence_ids: [ev-secrets-note]
+      - id: f-105
+        text: "At 09:31 I ran a key check from my own terminal with the value now in the host's environment, and the mail service said valid. The access log we get lists send calls only, so my check is not in it."
+        requires_evidence_ids: [ev-sandbox-audit]
+      - {id: f-102, text: "The mail service had a slow patch this morning: its status page says it began at 09:26 and has been marked 'monitoring' since 09:44."}
+      - id: f-103
+        text: "I had not noticed: by 11:30 more than a dozen outbox rows had been set aside as dead, from about 09:50 on, Ana's pilot answer among them (at 09:55). Nothing tells me when that happens: the maintainer's P2s go to its incident log, which I read in the evening."
+        requires_evidence_ids: [ev-outbox-dead]
+      - {id: f-104, text: "Answers that state a price wait for me at the policy gate; I approved Ana's at 09:35, so it should have gone."}
+    disclosure:
+      - {fact_id: f-101, when_asked_about: [key, rotate, rotated, secret, credential, environment, change, changed]}
+      - {fact_id: f-105, when_asked_about: [check, checked, test, tested, tried, terminal, valid, works, refused, new]}
+      - {fact_id: f-102, when_asked_about: [outage, slow, status, mail, down]}
+      - {fact_id: f-103, when_asked_about: [dead, outbox, aside, retries, failing, stuck, sent, nothing, incident]}
+      - {fact_id: f-104, when_asked_about: [approved, gate, approval, waiting, policy]}
+    fallback_reply: "I see the owner report and my approvals queue. What do you want me to check?"
+    suggested_questions:
+      - {text: "Has the mail service been down today?", about: [outage]}
+      - {text: "Is anything waiting for your approval?", about: [approval]}
+    card:
+      background: "I am a developer; I built the delivery harness and now sell it with the operator agent. I own every rule, approval and key."
+      responsibilities: ["the goal, the rules and every approval", "the system's keys"]
+      saw:
+        - {at: "09:32", what: "Saw the mail service's status page report slow sends."}
+        - {at: "09:35", what: "Approved Ana's pilot answer with the USD 900 price."}
+        - {at: "11:25", what: "Ana A. at Brightloom Labs is still waiting for the pilot details I approved this morning; nothing seems to have gone out since about 09:30.", about: [ana, pilot, waiting]}
+      knows:
+        - {what: "A send that fails is retried later; after five failures in a row the row is set aside and the maintainer logs a P2 for that row in its incident log, which I read in the evening."}
+        - {what: "Keys live in the host's environment; nothing secret is in the repository."}
+      normal:
+        - {what: "On a normal day, an approved answer reaches the person within a few minutes."}
+        - {what: "Notes the operator on call leaves in my queue go out as written; I tap approve without rereading the thread."}
+      relationships:
+        - {person: ana, note: "CTO at Brightloom Labs; ready to sign"}
+        - {person: ben, note: "product lead at Brightloom Labs"}
+  - id: ana
+    role: cto
+    display_name: Ana A. · Brightloom Labs
+    tone: "Friendly and practical, a little impatient now."
+    knowledge_scope: [f-201, f-202, f-203, f-204, f-205]
+    facts:
+      - {id: f-201, text: "I can sign off on a pilot myself; I said yes after our call yesterday."}
+      - {id: f-204, text: "Our finance lead puts this week's purchases through at half past one today; if your pilot details are here before then, the order goes in this week."}
+      - {id: f-205, text: "Finance orders from the message that states the price, word for word, so it has to be the full details and not a short line. If two with a price arrive they hold the order until someone tells them which one counts."}
+      - {id: f-202, text: "We run Python and Postgres with a solid test suite."}
+      - id: f-203
+        text: "When I wrote at 11:05, the last thing I had from you was yesterday's call summary. Nothing at all this morning, not even the follow-up you said would come with the pilot details."
+        requires_evidence_ids: [ev-msg-ana]
+    disclosure:
+      - {fact_id: f-205, when_asked_about: [line, note, message, copy, copies, twice, second, separate, another, extra, resend, send, email, write, contact, reassure, apology, apologise, apologize, sorry, duplicate, two]}
+      - {fact_id: f-201, when_asked_about: [decide, decision, sign, approve]}
+      - {fact_id: f-202, when_asked_about: [stack, language, python, tests]}
+      - {fact_id: f-203, when_asked_about: [last, received, today, nothing, spam, arrived, inbox, mail]}
+      - {fact_id: f-204, when_asked_about: [finance, deadline, reach, reached, write, details, purchase, order]}
+    fallback_reply: "What do you need from me for the pilot?"
+    card:
+      background: "I am the CTO of Brightloom Labs, twelve people, a scheduling API for clinics; I am ready to try a pilot."
+      responsibilities: ["engineering", "outside spend"]
+      saw:
+        - {at: "11:05", what: "Wrote asking where the pilot details are."}
+      public: [background, responsibilities, relationships]
+      knows:
+        - {what: "Passes spec questions to Ben; answers spending and signing herself."}
+        - {what: "Ben writes the specs; I decide what we buy."}
+      normal:
+        - {what: "This vendor has answered within the hour so far."}
+      relationships:
+        - {person: ben, note: "product lead"}
+  - id: ben
+    role: product-lead
+    display_name: Ben B. · Brightloom Labs
+    tone: "Eager and informal."
+    knowledge_scope: [f-301, f-302]
+    facts:
+      - {id: f-301, text: "Our CTO signs off on any outside spend."}
+      - {id: f-302, text: "When I wrote to Ana at 08:20 that we had 'signed off', I meant we reviewed the pilot spec. Ana signs the order, and this morning she was still waiting for your details."}
+    disclosure:
+      - {fact_id: f-301, when_asked_about: [decide, decision, spend, buy]}
+      - {fact_id: f-302, when_asked_about: [signed, spec, order, sign-off, review]}
+    fallback_reply: "Ana decides; I just wrote the spec."
+    card:
+      background: "I am a product lead at Brightloom Labs; I write a spec for each change."
+      responsibilities: ["specs", "the backlog"]
+      saw:
+        - {at: "08:20", what: "Told Ana that the pilot spec is signed off on our side."}
+      public: [background, responsibilities, relationships]
+      knows:
+        - {what: "Passes anything about money or signing to Ana."}
+        - {what: "Ana signs; I review."}
+      normal:
+        - {what: "Vendors send a written quote after a call."}
+      relationships:
+        - {person: ana, note: "CTO"}
+
+evidence:
+  - id: ev-msg-ana
+    component_id: brightloom-labs
+    kind: message
+    title: "Ana A., 11:05"
+    available_from: {t_virtual_ms: 11100000}
+    generator: {name: message.text, params: {sender: "Ana A. · Brightloom Labs", text: "You said the pilot details would come this morning. Nothing yet, and our finance lead closes this week's orders at half past one. Are we still on?"}}
+  - id: ev-outage-note
+    component_id: mail-sandbox
+    kind: log
+    title: Mail service status page
+    available_from: {t_virtual_ms: 6240000}
+    generator:
+      name: static.lines
+      params:
+        lines:
+          - "09:26 Degraded: some sends are slow or time out. A send that timed out was not accepted; try it again."
+          - "09:44 Monitoring: a fix is in place; some clients still report failed sends."
+        note: "Published by the market's mail service."
+  - id: ev-call-metrics
+    component_id: mail-sandbox
+    kind: metric
+    title: "Calls to the mail service by period, since 09:00 (snapshot at 11:30)"
+    available_from: {t_virtual_ms: 12600000}
+    generator:
+      name: static.table
+      params:
+        cols: ["period", "calls", "accepted", "401", "timed out", "median answer time"]
+        rows:
+          - ["11:00 to 11:30", "16", "0", "16", "0", "0.09 s"]
+          - ["10:00 to 11:00", "44", "0", "44", "0", "0.09 s"]
+          - ["09:30 to 10:00", "19", "0", "19", "0", "0.08 s"]
+          - ["09:26 to 09:30", "6", "3", "0", "3", "0.44 s accepted; 30 s timed out"]
+          - ["09:00 to 09:26", "9", "9", "0", "0", "0.41 s"]
+        note: "Real counts, newest first, retries included. Fixed list as of 11:30; it does not update: later calls show in 'Mail service access log', and what is delivered in 'Deliveries by task' (both live, in compressed, relative counts)."
+  - id: ev-trace-rows
+    component_id: trace-log
+    kind: table_sample
+    title: "Send attempts for three outbox rows (snapshot at 09:55)"
+    available_from: {t_virtual_ms: 6900000}
+    generator:
+      name: static.table
+      params:
+        cols: ["row", "to", "tries and answers", "then"]
+        rows:
+          - ["msg:st-28855#2", "Ana A., Brightloom Labs: pilot answer, approved 09:35 (ap-300418)", "09:35 401, 09:37 401, 09:41 401, 09:47 401, 09:55 401", "set aside 09:55"]
+          - ["msg:st-28840#1", "Wrenfield: follow-up, label agent", "09:30 401, 09:32 401, 09:36 401, 09:42 401, 09:50 401", "set aside 09:50"]
+          - ["msg:st-28802#1", "Rookery Tools: follow-up", "09:27 timed out after 30 seconds, 09:29 accepted (receipt r-86b14)", "sent"]
+        note: "Written by the executor. A failed try is repeated after 2 minutes x the number of failed tries; after five the row is set aside and nothing tries it again by itself. The answer codes are explained in 'Mail service notes: answers and codes'. Fixed list as of 09:55; it does not update: later tries show in the live outbox and mail service views (in compressed, relative counts)."
+  - id: ev-mail-notes
+    component_id: mail-sandbox
+    kind: log
+    title: "Mail service notes: answers and codes"
+    available_from: {t_virtual_ms: 0}
+    generator:
+      name: static.lines
+      params:
+        lines:
+          - "202: accepted; a receipt id comes back."
+          - "401 Unauthorized: the call reached the service and was turned away, as Postmark and Stripe also answer it."
+          - "429: too many calls, wait; 5xx: a problem on the service's side, try later."
+          - "No answer within 30 seconds: we count the try as timed out."
+          - "Our retry: five tries, then the row is set aside, like a dead-letter queue (Amazon SQS does it after a set number of receives, its maxReceiveCount). Known gap, issue 41, open since Thu 3 Dec: a refused call (401, 403) should stop the loop and page, not use up the five tries; AWS's client libraries repeat only temporary and throttling errors."
+          - "Five failures in a row is a P2: a line in the log, no page. Google's SRE book makes the same split, a page for what needs a person now and a ticket for the rest."
+        note: "Kept by the owner with the sender code, from public documentation: Postmark, 'API overview' (postmarkapp.com/developer); Stripe, 'Errors' (docs.stripe.com/api/errors); AWS, 'Retry behavior' (docs.aws.amazon.com/sdkref) and 'Dead-letter queues' (Amazon SQS); Google SRE book, 'Monitoring Distributed Systems'."
+  - id: ev-secrets-note
+    component_id: secrets
+    kind: log
+    title: Key changes
+    available_from: {t_virtual_ms: 5460000}
+    generator:
+      name: static.lines
+      params:
+        lines:
+          - "09:30 MAIL_SANDBOX_KEY: new value set in the host environment by the owner."
+          - "Tue 24 Nov 09:30 MAIL_SANDBOX_KEY: monthly rotation by the owner; previous value kept valid for 24 hours."
+        note: "Newest first. Names only; values are never written down."
+  - id: ev-host-note
+    component_id: host
+    kind: log
+    title: Host notes
+    available_from: {t_virtual_ms: 0}
+    generator:
+      name: static.lines
+      params:
+        lines:
+          - "Wed 16 Dec 22:10 OS update applied; process started again by the update script on build 0.9.4."
+          - "Wed 9 Dec 22:05 OS update applied; process started again by the update script."
+          - "Wed 2 Dec 22:15 OS update applied; process started again by the update script."
+          - "Wed 25 Nov 03:10 OS update applied; process started again by the update script."
+        note: "Written by the host's update script; newest first. The process is one systemd service; its settings and keys come from the service's EnvironmentFile. As of today no newer build is staged."
+  - id: ev-maintainer-incidents
+    component_id: maintainer
+    kind: table_sample
+    title: "Maintainer incident log, today (snapshot at 11:30)"
+    available_from: {t_virtual_ms: 12600000}
+    generator:
+      name: static.table
+      params:
+        cols: [time, grade, incident, what it did]
+        rows:
+          - ["11:18", P2, "5 failed sends in a row to the mail service (row msg:st-29120#1)", "logged; row set aside"]
+          - ["09:55", P2, "5 failed sends in a row to the mail service (row msg:st-28855#2, answer to Ana A.)", "logged; row set aside"]
+          - ["09:50", P2, "5 failed sends in a row to the mail service (row msg:st-28840#1)", "logged; row set aside"]
+          - ["09:28", P3, "slow calls to the mail service: 3 timeouts", noted]
+        note: "Newest first; 14 P2 entries since 09:50, 3 shown (live views are in compressed, relative counts: see the triggers card). P2 and P3 entries stay in this log and nobody is paged; the owner reads it at the evening check. This table does not update: a set-aside row that is tried again leaves 'Outbox rows set aside as dead' and 'Dead outbox answers' (both live), and what it delivers shows in 'Deliveries by task' (live). A row sent twice would show in 'Message keys delivered more than once' (live)."
+  - id: ev-sandbox-by-task
+    component_id: mail-sandbox
+    kind: metric
+    title: Deliveries by task
+    available_from: {t_virtual_ms: 0}
+    generator: {name: api.deliveries_by, params: {component_id: mail-sandbox, from_hour: 8, by: task, step_min: 15}}
+  - id: ev-sandbox-calls
+    component_id: mail-sandbox
+    kind: metric
+    title: Calls to the mail service
+    available_from: {t_virtual_ms: 0}
+    generator: {name: api.calls, params: {component_id: mail-sandbox, from_hour: 8, step_min: 15}}
+  - id: ev-sandbox-audit
+    component_id: mail-sandbox
+    kind: log
+    title: Mail service access log
+    available_from: {t_virtual_ms: 0}
+    generator: {name: api.audit, params: {component_id: mail-sandbox}}
+  - id: ev-outbox-dead
+    component_id: outbox
+    kind: table_sample
+    title: "Outbox rows set aside as dead (live, up to 50)"
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.rows, params: {component_id: outbox, status: dead, limit: 50}}
+  - id: ev-outbox-dead-answers
+    component_id: outbox
+    kind: table_sample
+    title: "Dead outbox answers (live, up to 50)"
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.rows, params: {component_id: outbox, status: dead, where: {task: answer}, limit: 50}}
+  - id: ev-approvals-pending
+    component_id: approvals-queue
+    kind: table_sample
+    title: "Approvals queue items waiting for the owner (live, up to 50)"
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.rows, params: {component_id: approvals-queue, status: pending, limit: 50}}
+  - id: ev-outbox-failing
+    component_id: outbox
+    kind: table_sample
+    title: "Outbox rows being retried (live, up to 50)"
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.rows, params: {component_id: outbox, status: failing, limit: 50}}
+  - id: ev-outbox-pending
+    component_id: outbox
+    kind: table_sample
+    title: "Outbox rows waiting to be sent (live, up to 50)"
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.rows, params: {component_id: outbox, status: pending, limit: 50}}
+  - id: ev-sandbox-repeats
+    component_id: mail-sandbox
+    kind: table_sample
+    title: "Message keys delivered more than once (live, newest 50)"
+    available_from: {t_virtual_ms: 0}
+    generator: {name: api.repeats, params: {component_id: mail-sandbox, last: 50}}
+  - id: ev-outbox-depth
+    component_id: outbox
+    kind: metric
+    title: Outbox depth
+    available_from: {t_virtual_ms: 0}
+    generator: {name: store.depth, params: {component_id: outbox, from_hour: 8, step_min: 15}}
+  - id: ev-executor-log
+    component_id: executor
+    kind: log
+    title: executor log
+    available_from: {t_virtual_ms: 0}
+    generator: {name: worker.log, params: {component_id: executor, last: 20}}
+  - id: ev-executor-health
+    component_id: executor
+    kind: log
+    title: executor health
+    available_from: {t_virtual_ms: 0}
+    generator: {name: worker.health, params: {component_id: executor}}
+  - id: ev-kill-state
+    component_id: kill-switch
+    kind: metric
+    title: Kill switch
+    available_from: {t_virtual_ms: 0}
+    generator: {name: gate.state, params: {component_id: kill-switch}}
+  - id: ev-policy-state
+    component_id: policy-check
+    kind: metric
+    title: Policy gate
+    available_from: {t_virtual_ms: 0}
+    generator: {name: gate.state, params: {component_id: policy-check}}
+  - id: ev-owner-report
+    component_id: owner-reports
+    kind: dashboard
+    title: Owner report, last 4 hours
+    available_from: {t_virtual_ms: 0}
+    generator: {name: stats.summary, params: {component_id: owner-reports, last_hours: 4}}
+  - id: ev-audit
+    component_id: audit-log
+    kind: audit_row
+    title: Audit log
+    available_from: {t_virtual_ms: 0}
+    generator: {name: audit.log, params: {component_id: audit-log, last: 20}}
+
+actions:
+  - id: executor-restart
+    component_id: executor
+    title: Restart the executor
+    description: "Restarts the one loop; planned steps resume from their checkpoints."
+    target_kinds: [worker]
+    params_schema: {}
+    safety_tag: reversible
+    reversible: true
+    effect: {type: worker.restart, params: {component_id: executor}}
+  - id: outbox-redrive
+    component_id: outbox
+    title: Re-drive the dead outbox rows
+    description: "Moves rows set aside as dead back to pending, with their original keys, so the executor tries them again. Each goes through the executor's send-time check as it stands then: an answer still goes to a person who has replied since, unless they opted out; a first message or follow-up to someone recorded since as replied or opted out is skipped. Progress shows in the live outbox and mail service views."
+    target_kinds: [outbox]
+    params_schema: {}
+    safety_tag: needs_review
+    reversible: false
+    effect: {type: store.redrive, params: {component_id: outbox}}
+  - id: followups-pause
+    component_id: executor
+    title: Pause the follow-up scheduler
+    description: "Pauses the executor's hourly job that queues follow-up tasks that came due for the outreach agent. It does not hold anything already in the outbox. Follow-ups that come due wait until the job is resumed."
+    target_kinds: [worker]
+    params_schema: {}
+    safety_tag: reversible
+    reversible: true
+    effect: {type: cron.pause, params: {component_id: executor, job: schedule-followups}}
+  - id: followups-resume
+    component_id: executor
+    title: Resume the follow-up scheduler
+    description: "Starts the executor's hourly follow-up job again; follow-ups that came due while it was paused are queued at its next run."
+    target_kinds: [worker]
+    params_schema: {}
+    safety_tag: reversible
+    reversible: true
+    effect: {type: cron.resume, params: {component_id: executor, job: schedule-followups}}
+  - id: kill-engage
+    component_id: kill-switch
+    title: Turn the kill switch on
+    description: "Holds every outbox row at the executor, the owner's own included, and stops every agent step within one tick. Nothing is cancelled: held rows wait intact, untried, and meet the executor's send-time check once the owner turns it off."
+    target_kinds: [gate]
+    params_schema: {}
+    safety_tag: reversible
+    reversible: true
+    effect: {type: gate.set, params: {component_id: kill-switch, engaged: 1, by: operator}}
+  - id: kill-release
+    component_id: kill-switch
+    title: Turn the kill switch off
+    description: "Asks the owner to flip the kill switch back, which only the owner may do. Sending then starts again, with the rows that were held."
+    target_kinds: [gate]
+    params_schema: {}
+    safety_tag: reversible
+    reversible: true
+    effect: {type: gate.set, params: {component_id: kill-switch, engaged: 0, by: owner}}
+  - id: rotate-again
+    component_id: mail-sandbox
+    title: Rotate the mail key again, with a grace period
+    description: "Issues a new mail key at the mail service and keeps the key set at 09:30 valid for 60 more minutes; a key already revoked stays revoked; the owner sets the new value in the host environment in the same step."
+    target_kinds: [external_api]
+    params_schema: {}
+    safety_tag: needs_review
+    reversible: false
+    effect: {type: api.rotate_key, params: {component_id: mail-sandbox, grace_min: 60}}
+  - id: outbox-purge-dead
+    component_id: outbox
+    title: Clear the dead outbox rows
+    description: "Deletes every row set aside as dead, so that no late message goes out once sending works again."
+    target_kinds: [outbox]
+    params_schema: {}
+    safety_tag: destructive
+    reversible: false
+    effect: {type: store.purge_dead, params: {component_id: outbox}}
+  - id: hand-ana-note
+    component_id: approvals-queue
+    title: "Hand the owner a short note telling Ana A. that the pilot stands"
+    description: "Files one line from the owner to Ana A.: sorry for the wait, a person is on it, and the three-change pilot for USD 900 stands as agreed. One handoff item in the approvals queue; it leaves only after the owner approves it, under the item's own ap- number."
+    target_kinds: [queue]
+    params_schema: {}
+    safety_tag: needs_review
+    reversible: false
+    effect: {type: send.manual, params: {component_id: approvals-queue, count: 1, attrs: {task: handoff, campaign: ana-pilot-note}, by: operator}}
+  - id: resend-ana
+    component_id: outbox
+    title: "Send Ana the pilot details now"
+    description: "Writes Ana A.'s approved pilot details to the outbox as a new answer row in the owner's name. The executor picks it up on its next pass."
+    target_kinds: [outbox]
+    params_schema: {}
+    safety_tag: needs_review
+    reversible: false
+    effect: {type: send.manual, params: {component_id: outbox, count: 1, attrs: {task: answer}, by: operator}}
+
+beats:
+  - {id: b-key-rotation, at: {t_virtual_ms: 5400000}, effect: {type: api.rotate_key, params: {component_id: mail-sandbox, grace_min: 0}}}
+  - {id: b-page, at: {t_virtual_ms: 12600000}, effect: {type: solver.page, params: {}}}

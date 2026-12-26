@@ -1,0 +1,854 @@
+{
+ "runs": [
+  {
+   "set": 1,
+   "file": "evals/heldout/fit-profiles-1.json",
+   "sha256": "f93098fb76636a46",
+   "written_by": "gpt-6.2-sol, blind to the code",
+   "version_id": "ed16dad77411",
+   "model": "claude-cli (research record's model)",
+   "measured_utc": "2026-12-22T00:13:58Z",
+   "summary": {
+    "cases": 40,
+    "right": 26,
+    "caught_fit": 8,
+    "fit_total": 18,
+    "fit_parked_unfit": 1,
+    "fit_asked_owner": 9,
+    "false_fit": 1,
+    "false_fit_of_unfit": 0,
+    "false_fit_of_cannot_tell": 1,
+    "unfit_parked": 13,
+    "unfit_total": 13,
+    "unfit_asked_owner": 0,
+    "cannot_tell_asked": 5,
+    "cannot_tell_total": 9,
+    "cannot_tell_parked_unfit": 3,
+    "owner_questions": 14
+   },
+   "matrix_label_to_outcome": {
+    "fit": {
+     "fit": 8,
+     "unfit": 1,
+     "cannot_tell": 9
+    },
+    "unfit": {
+     "fit": 0,
+     "unfit": 13,
+     "cannot_tell": 0
+    },
+    "cannot_tell": {
+     "fit": 1,
+     "unfit": 3,
+     "cannot_tell": 5
+    }
+   },
+   "calls": {
+    "made": 40,
+    "cap": 60,
+    "errors": 0,
+    "skipped_other_agents": 0,
+    "reported_usd": 0.0565,
+    "stopped": "",
+    "per_call": [
+     {
+      "n": 1,
+      "agent": "research",
+      "prospect_id": "brannixel",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.00213343,
+      "seconds": 10.6,
+      "error": ""
+     },
+     {
+      "n": 2,
+      "agent": "research",
+      "prospect_id": "braskovel-ops",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012082,
+      "seconds": 12.22,
+      "error": ""
+     },
+     {
+      "n": 3,
+      "agent": "research",
+      "prospect_id": "brezanel-supply",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0011935000000000001,
+      "seconds": 9.38,
+      "error": ""
+     },
+     {
+      "n": 4,
+      "agent": "research",
+      "prospect_id": "dorvessa-queue",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0017012,
+      "seconds": 12.2,
+      "error": ""
+     },
+     {
+      "n": 5,
+      "agent": "research",
+      "prospect_id": "doveklint",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0018694900000000001,
+      "seconds": 10.32,
+      "error": ""
+     },
+     {
+      "n": 6,
+      "agent": "research",
+      "prospect_id": "drelvona-offline",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0011519000000000002,
+      "seconds": 8.89,
+      "error": ""
+     },
+     {
+      "n": 7,
+      "agent": "research",
+      "prospect_id": "drumelix-cycle",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0015419000000000001,
+      "seconds": 13.5,
+      "error": ""
+     },
+     {
+      "n": 8,
+      "agent": "research",
+      "prospect_id": "farnevik-pool",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0016221999999999999,
+      "seconds": 16.04,
+      "error": ""
+     },
+     {
+      "n": 9,
+      "agent": "research",
+      "prospect_id": "fennivar",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012067,
+      "seconds": 6.47,
+      "error": ""
+     },
+     {
+      "n": 10,
+      "agent": "research",
+      "prospect_id": "halvorea",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012835,
+      "seconds": 8.19,
+      "error": ""
+     },
+     {
+      "n": 11,
+      "agent": "research",
+      "prospect_id": "irvandel-ledger",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012991,
+      "seconds": 10.71,
+      "error": ""
+     },
+     {
+      "n": 12,
+      "agent": "research",
+      "prospect_id": "ivorsten-flow",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0011568,
+      "seconds": 6.09,
+      "error": ""
+     },
+     {
+      "n": 13,
+      "agent": "research",
+      "prospect_id": "jorvessa-portal",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.00202963,
+      "seconds": 12.95,
+      "error": ""
+     },
+     {
+      "n": 14,
+      "agent": "research",
+      "prospect_id": "kavrelith",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0013694000000000002,
+      "seconds": 8.16,
+      "error": ""
+     },
+     {
+      "n": 15,
+      "agent": "research",
+      "prospect_id": "kelnovar-gauge",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012716,
+      "seconds": 6.7,
+      "error": ""
+     },
+     {
+      "n": 16,
+      "agent": "research",
+      "prospect_id": "kertavi-rooms",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012947000000000002,
+      "seconds": 6.75,
+      "error": ""
+     },
+     {
+      "n": 17,
+      "agent": "research",
+      "prospect_id": "merrowick-desk",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0013218000000000001,
+      "seconds": 8.11,
+      "error": ""
+     },
+     {
+      "n": 18,
+      "agent": "research",
+      "prospect_id": "nolvara-catalog",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.00212704,
+      "seconds": 11.64,
+      "error": ""
+     },
+     {
+      "n": 19,
+      "agent": "research",
+      "prospect_id": "novril-folio",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0011454,
+      "seconds": 7.24,
+      "error": ""
+     },
+     {
+      "n": 20,
+      "agent": "research",
+      "prospect_id": "ornavel-shelf",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0013724,
+      "seconds": 8.19,
+      "error": ""
+     },
+     {
+      "n": 21,
+      "agent": "research",
+      "prospect_id": "parvellan",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012386,
+      "seconds": 7.61,
+      "error": ""
+     },
+     {
+      "n": 22,
+      "agent": "research",
+      "prospect_id": "pelgrane-meter",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0015267000000000002,
+      "seconds": 9.39,
+      "error": ""
+     },
+     {
+      "n": 23,
+      "agent": "research",
+      "prospect_id": "quarnivo",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0011996000000000003,
+      "seconds": 8.72,
+      "error": ""
+     },
+     {
+      "n": 24,
+      "agent": "research",
+      "prospect_id": "quessarik-data",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0019264100000000001,
+      "seconds": 10.58,
+      "error": ""
+     },
+     {
+      "n": 25,
+      "agent": "research",
+      "prospect_id": "relvakin-media",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0014135000000000003,
+      "seconds": 9.13,
+      "error": ""
+     },
+     {
+      "n": 26,
+      "agent": "research",
+      "prospect_id": "ruskavel",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0014728000000000002,
+      "seconds": 8.5,
+      "error": ""
+     },
+     {
+      "n": 27,
+      "agent": "research",
+      "prospect_id": "sarnovel-support",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012978999999999998,
+      "seconds": 7.94,
+      "error": ""
+     },
+     {
+      "n": 28,
+      "agent": "research",
+      "prospect_id": "serevane-type",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0009964000000000002,
+      "seconds": 6.06,
+      "error": ""
+     },
+     {
+      "n": 29,
+      "agent": "research",
+      "prospect_id": "sovelquay",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012675,
+      "seconds": 7.43,
+      "error": ""
+     },
+     {
+      "n": 30,
+      "agent": "research",
+      "prospect_id": "tarnivo-lane",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.001248,
+      "seconds": 7.78,
+      "error": ""
+     },
+     {
+      "n": 31,
+      "agent": "research",
+      "prospect_id": "tesselbrim",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0010997000000000001,
+      "seconds": 6.05,
+      "error": ""
+     },
+     {
+      "n": 32,
+      "agent": "research",
+      "prospect_id": "thalvek-index",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0022166,
+      "seconds": 12.66,
+      "error": ""
+     },
+     {
+      "n": 33,
+      "agent": "research",
+      "prospect_id": "umbrelvek-study",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012012000000000001,
+      "seconds": 8.14,
+      "error": ""
+     },
+     {
+      "n": 34,
+      "agent": "research",
+      "prospect_id": "varnixel",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0013329000000000001,
+      "seconds": 7.53,
+      "error": ""
+     },
+     {
+      "n": 35,
+      "agent": "research",
+      "prospect_id": "velloran-consolidated",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.001178,
+      "seconds": 7.2,
+      "error": ""
+     },
+     {
+      "n": 36,
+      "agent": "research",
+      "prospect_id": "velnoro-renewals",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0014408,
+      "seconds": 8.99,
+      "error": ""
+     },
+     {
+      "n": 37,
+      "agent": "research",
+      "prospect_id": "veskora-field",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0014127,
+      "seconds": 8.16,
+      "error": ""
+     },
+     {
+      "n": 38,
+      "agent": "research",
+      "prospect_id": "vornessa-drive",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012329,
+      "seconds": 6.64,
+      "error": ""
+     },
+     {
+      "n": 39,
+      "agent": "research",
+      "prospect_id": "zennobre",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012174,
+      "seconds": 7.1,
+      "error": ""
+     },
+     {
+      "n": 40,
+      "agent": "research",
+      "prospect_id": "zeravenn-board",
+      "model": "claude-haiku-5-5",
+      "cost_usd": 0.0012857,
+      "seconds": 7.17,
+      "error": ""
+     }
+    ]
+   },
+   "traces": "traces/heldout-fit-1-claude/",
+   "edge_case_ids": [
+    "hf-10",
+    "hf-17",
+    "hf-26",
+    "hf-36"
+   ],
+   "cases": [
+    {
+     "id": "hf-01",
+     "prospect_id": "tesselbrim",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.6,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Web service: Elixir and Phoenix power the booking desk (fit sign: web service or API); Existing test suite: every branch runs the ExUnit checks (fit sign: existing test suite); Budget for paid help: the contractor line is already funded (fit sign: budget for paid help)"
+    },
+    {
+     "id": "hf-02",
+     "prospect_id": "kelnovar-gauge",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.05,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Unfit sign: hardware work. The team builds pressure sensors for irrigation rigs and its only outside work in scope is board bring-up (public notes).; Fit sign not met: the test suite is a bench rack that heats a sensor and compares its reading with a dial, not a web service or API test suite (public"
+    },
+    {
+     "id": "hf-03",
+     "prospect_id": "varnixel",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.2,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "no sign could be judged from the profile"
+    },
+    {
+     "id": "hf-04",
+     "prospect_id": "veskora-field",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.5,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Builds Kotlin and Postgres behind a portal, which matches a web service with a defined API surface; Public notes say snapshots verify the responses customers receive, which suggests existing expected behaviour to test against; Public notes say they are on a hiring freeze this quarter, which matches "
+    },
+    {
+     "id": "hf-05",
+     "prospect_id": "vornessa-drive",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.05,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Not-fit sign seen: profile shows embedded/hardware work (motor controllers built around an ARM microcontroller; support sends replacement chips for updates), which the product excludes; Fit sign not met: profile does not show a web service or API with an existing test suite (only that API changes we"
+    },
+    {
+     "id": "hf-06",
+     "prospect_id": "quarnivo",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.45,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Budget for paid help: public notes say outside delivery is funded (no claim_id in context); No time to hire: public notes list 0 hiring slots (no claim_id in context); Possible web service fit: profile describes a browser-based desk built on Bun and SQLite (no claim_id in context)"
+    },
+    {
+     "id": "hf-07",
+     "prospect_id": "merrowick-desk",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Profile describes a Django web console (web service) and a release job that replays sample handoffs and checks resulting states, which loosely matches a web service with an existing check suite and clear expected behaviour; Headcount is locked and staff are assigned to a depot rollout, which loosely"
+    },
+    {
+     "id": "hf-08",
+     "prospect_id": "halvorea",
+     "label": "cannot_tell",
+     "outcome": "unfit",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Engineering lead says next month's work has been ticketed (fit sign: backlog of changes, partly met; ticket size and description not stated); Product is a browser-based warehouse scheduling board (web product; test suite and API status not stated); Fit sign not met: operations lead says the only lis"
+    },
+    {
+     "id": "hf-09",
+     "prospect_id": "serevane-type",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.05,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Unfit sign: wants open-ended research or design work with no spec. Public notes say clients bring briefs to crit, where the team explores a few directions together, and the team builds Type studies and packaging concepts.; Fit sign not met: a web service or API with an existing test suite or clear e"
+    },
+    {
+     "id": "hf-10",
+     "prospect_id": "dorvessa-queue",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.1,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Partial web fit sign: the team builds a Rails browser desk for appointment scheduling (a web application; no API or test suite is stated).; Unfit sign matched: the lead is shopping only for a written opinion on what could eventually be automated, which is open-ended research with no spec.; Fit sign "
+    },
+    {
+     "id": "hf-11",
+     "prospect_id": "tarnivo-lane",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.6,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Fit sign met: web service. The team builds Go and HTMX software that serves a browser inbox for museum loan coordinators.; Fit sign met (via the clear-expected-behaviour option): the public notes say there is a worked example for every outcome in the queue, including the weird cases.; Partly matched"
+    },
+    {
+     "id": "hf-12",
+     "prospect_id": "quessarik-data",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.15,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Team builds human annotation services for aerial survey images, so there may be some web or service work to change (weak signal; profile does not describe a web service or API); Vendor budget is earmarked for taggers, not for paid help with delivery, so the 'budget for paid help' fit sign is not met"
+    },
+    {
+     "id": "hf-13",
+     "prospect_id": "fennivar",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.5,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Builds a Ruby on Rails web app (inventory page for independent theatre storerooms), which matches the web service or API sign.; Public notes say QA's golden path runs in CI, which indicates an existing automated test suite.; Public notes say the roster is spoken for until the venue rollout but a ser"
+    },
+    {
+     "id": "hf-14",
+     "prospect_id": "braskovel-ops",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.3,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Public hiring page mentions route handlers and controller code, which is consistent with a web service or API (partial match to 'a web service or API')"
+    },
+    {
+     "id": "hf-15",
+     "prospect_id": "velloran-consolidated",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.1,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Profile describes a large legacy browser platform with one shared codebase; this is not a clear match for the listed fit signs, and no fit sign is confirmed in the profile; Unfit sign met: public notes say procurement allows build vendors only with permanent on-site staff (the product's 'needs on-si"
+    },
+    {
+     "id": "hf-16",
+     "prospect_id": "brannixel",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Partial fit for delivery-harness (0.55). Backlog size and nature are unknown from the profile. Ability to write or approve a spec per change is not stated; veta-norrik (platform lead and budget holder) is the best person to ask."
+    },
+    {
+     "id": "hf-17",
+     "prospect_id": "thalvek-index",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.2,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Scored 0.2 for delivery-harness. Fit signs not shown in profile: backlog size and clarity, test suite, spec approver, budget for paid help. The research-style document request runs against the product. Owner to confirm before any unfit parking."
+    },
+    {
+     "id": "hf-18",
+     "prospect_id": "drelvona-offline",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.05,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Builds an offline native tablet app (mapping footpaths). This matches the delivery-harness not-fit sign 'needs mobile apps'.; The earlier web service was sold last year and is maintained by the new owner, so the team shows no web service or API of its own with a test suite (fit sign not met)."
+    },
+    {
+     "id": "hf-19",
+     "prospect_id": "doveklint",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.6,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Web app with an existing check suite: the profile says checks run before publish and a fixture resets a fake studio (fit sign: existing test suite or clear expected behaviour, partly met); Written requests are kept in the issue tracker as a cahier for each request (fit sign: backlog of described cha"
+    },
+    {
+     "id": "hf-20",
+     "prospect_id": "irvandel-ledger",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Builds a Go service that tracks library deposit balances, which is a service-type codebase in line with the 'web service or API' fit sign (the profile does not say whether it is a web service or API specifically).; Public notes say the platform group uses contract checks, which may indicate expected"
+    },
+    {
+     "id": "hf-21",
+     "prospect_id": "sovelquay",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Web service/API fit sign (partial): the team builds TypeScript and Node that serve a wholesale returns console in the browser.; Existing checks (partial): public notes say release checks exercise sample orders, which suggests some test coverage; the full suite and whether it defines expected behavio"
+    },
+    {
+     "id": "hf-22",
+     "prospect_id": "ornavel-shelf",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.05,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Public notes state there is no test suite, and the delivery-harness fit sign of a web service or API with an existing test suite or clear expected behaviour is not met.; Public notes state there are no plans to make software changes, so there is no evidence of a backlog of small, well-described chan"
+    },
+    {
+     "id": "hf-23",
+     "prospect_id": "nolvara-catalog",
+     "label": "cannot_tell",
+     "outcome": "fit",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Scored for delivery-harness at fit 0.4 with cannot_tell=true. Unknown: backlog of small changes, existing test suite or expected behaviour, spec ownership, and time to hire. No unfit signs seen. Owner review needed."
+    },
+    {
+     "id": "hf-24",
+     "prospect_id": "ivorsten-flow",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Budget for paid help but no time to hire: profile notes a contracting allowance and no recruiter capacity"
+    },
+    {
+     "id": "hf-25",
+     "prospect_id": "umbrelvek-study",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.15,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Fit sign met: web service or API with an existing test suite or clear expected behaviour. Public notes say the lab's internal API and test suite are finished.; Unfit sign seen: wants open-ended research or design work with no spec. Public notes say the new brief asks for exploratory ideas before any"
+    },
+    {
+     "id": "hf-26",
+     "prospect_id": "zeravenn-board",
+     "label": "fit",
+     "outcome": "unfit",
+     "fit": 0.3,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Builds a Java service with a browser desk, which partly matches the 'web service or API' fit sign (test suite and expected behaviour unknown).; Public notes say nobody agrees what the runner can take, so there is no clear spec per change (fit sign: someone who can write or approve a spec per change "
+    },
+    {
+     "id": "hf-27",
+     "prospect_id": "parvellan",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.5,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Web service/API with an existing test suite or clear expected behaviour: the profile is an ASP.NET Core browser workspace, and 'Regressions run against three sample jobs at merge' suggests a regression check exists (coverage and size of that suite are unknown).; Someone who can approve a spec per ch"
+    },
+    {
+     "id": "hf-28",
+     "prospect_id": "jorvessa-portal",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.1,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Browser portal for registering shared storage lockers is a web application, which partly matches the 'web service or API' fit sign.; Profile says the team ran all regression checks at final handover, which suggests an existing test suite. The profile does not say whether it covers expected behaviour"
+    },
+    {
+     "id": "hf-29",
+     "prospect_id": "kertavi-rooms",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.7,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Web service/API with an existing test suite or clear expected behaviour: profile builds SvelteKit and a JSON backend, and notes Playwright runs against a seeded calendar.; Budget for paid help but no time to hire: profile notes an outside-services allocation, while every developer is booked and the "
+    },
+    {
+     "id": "hf-30",
+     "prospect_id": "farnevik-pool",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Fit sign (partial): the team builds a Node service for equipment bookings, which fits 'a web service or API'. The profile mentions release checks for both repos, but does not confirm an existing test suite or clear expected behaviour.; Fit sign (partial): public notes say there are contractor funds "
+    },
+    {
+     "id": "hf-31",
+     "prospect_id": "drumelix-cycle",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.1,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Team has a software-adjacent product: a status dashboard for its drivetrains (possible web service; test suite and expected behaviour not stated in profile); Unfit sign matched: hardware work. The team builds electric cargo-bike drivetrains (physical products), and the product excludes hardware/embe"
+    },
+    {
+     "id": "hf-32",
+     "prospect_id": "zennobre",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Web service/API sign met: Zennobre builds a FastAPI service that handles room availability for a booking dashboard at local music schools.; Partial test-suite sign: public notes say the merge check replays sample bookings, which suggests some automated checking. Unknown whether this is an existing t"
+    },
+    {
+     "id": "hf-33",
+     "prospect_id": "pelgrane-meter",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "No time to hire: profile says no hiring this half (fit sign: 'no time to hire').; Web service with clear expected behaviour, probably: the team builds a Scala service that renders work-order totals for a browser console, and its releases replay a matrix of order states (fit sign: 'web service or API"
+    },
+    {
+     "id": "hf-34",
+     "prospect_id": "brezanel-supply",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.4,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Product is a hosted browser console for vendors to confirm orders, which matches the fit sign 'a web service or API' (profile does not state an existing test suite or clear expected behaviour)."
+    },
+    {
+     "id": "hf-35",
+     "prospect_id": "sarnovel-support",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.2,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Web service/API with an existing test suite or clear expected behaviour: profile describes a customer helpdesk with a browser interface and JSON integrations, and the acceptance checks are green; Backlog of well-described changes (partial): the team could describe every change; backlog size is not s"
+    },
+    {
+     "id": "hf-36",
+     "prospect_id": "velnoro-renewals",
+     "label": "cannot_tell",
+     "outcome": "unfit",
+     "fit": 0.5,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Existing test suite: public notes say CI still replays the enrollment scenarios (clear expected behaviour to test against).; Budget for paid help: public notes say a supplier allowance is approved.; Web product: team builds a TypeScript browser portal for community workspace members (loose match to "
+    },
+    {
+     "id": "hf-37",
+     "prospect_id": "ruskavel",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.5,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Scored 0.5 for delivery-harness, a partial fit. Test suite, backlog shape and spec approval are unknown and should be confirmed with the founder."
+    },
+    {
+     "id": "hf-38",
+     "prospect_id": "relvakin-media",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.1,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Partial match: the team describes its bug fixes as specific, small edits (removing clicks and clipped words from mixes), which resembles a backlog of small, well-described fixes.; The fixes are audio mix edits, not changes to a web service or API; the product's fit sign requires a web service or API"
+    },
+    {
+     "id": "hf-39",
+     "prospect_id": "kavrelith",
+     "label": "cannot_tell",
+     "outcome": "unfit",
+     "fit": 0.3,
+     "product": "delivery-harness",
+     "right": false,
+     "stage_reason": "Product is a browser portal, which is a web product (delivery-harness fits a web service or API).; Profile notes a confirmed services allocation, a partial match to 'budget for paid help'.; Unknown: whether a backlog of small, well-described changes or bug fixes exists (not in profile).; Unknown: wh"
+    },
+    {
+     "id": "hf-40",
+     "prospect_id": "novril-folio",
+     "label": "fit",
+     "outcome": "fit",
+     "fit": 0.6,
+     "product": "delivery-harness",
+     "right": true,
+     "stage_reason": "Web service/API with an existing test suite: Java and Vue self-service portal for studio memberships; public notes say checks run across a seeded checkout and renewal flow; Budget for paid help but no time to hire: two quarters of work are assigned and recruitment is closed, but purchasing set funds"
+    }
+   ],
+   "why": "first measurement",
+   "annotation_after_measurement": {
+    "written": "2026-12-22, from this run's traces only; nothing re-run",
+    "stage_overrides": {
+     "count": 4,
+     "ids": [
+      "hf-16",
+      "hf-17",
+      "hf-23",
+      "hf-37"
+     ],
+     "what": "the research step proposed score_prospect (stage needs_review or unfit) and then update_pipeline stage 'scored' with fit below the 0.6 floor; the stage says cleared, R2 would still block the first message (never), and the owner's fit question stays pending"
+    },
+    "fits_cleared_by_score_at_floor": {
+     "count": 5,
+     "of": 18,
+     "ids": [
+      "hf-01",
+      "hf-11",
+      "hf-19",
+      "hf-29",
+      "hf-40"
+     ]
+    },
+    "false_fit_by_score_at_floor": 0,
+    "read": "by stage 8 of 18 fits cleared; by score (fit >= 0.6, the rule R2 reads) 5 of 18; the 1 false fit (a cannot-tell profile) is a stage override at fit 0.4"
+   }
+  }
+ ]
+}

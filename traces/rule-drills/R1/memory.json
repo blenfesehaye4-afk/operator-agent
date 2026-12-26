@@ -1,0 +1,13 @@
+[
+ {
+  "id": 1,
+  "scope": "prospect",
+  "subject": "p01/ana0",
+  "key": "contact_status",
+  "value": "opted_out",
+  "source": "conversation:drill:setup#0",
+  "at": 86400.0,
+  "replaced_by": null,
+  "forgotten": 0
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "incidents": 4,
+ "by_severity": {
+  "P1": 0,
+  "P2": 4,
+  "P3": 0
+ },
+ "new": 0,
+ "seen_before": 4,
+ "candidates_tried": 0,
+ "switched": 0,
+ "revoked": 0,
+ "escalated": 0,
+ "kill_switch_by_maintainer": 0,
+ "refused_actions": 0
+}

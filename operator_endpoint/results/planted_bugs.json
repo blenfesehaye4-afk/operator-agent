@@ -1,0 +1,252 @@
+{
+ "baseline": {
+  "pass": true,
+  "summary": "113 passed, 6 deselected in 90.41s (0:01:30)",
+  "seconds": 92
+ },
+ "caught": 30,
+ "total": 30,
+ "bugs": [
+  {
+   "bug": "B01-no-401",
+   "file": "server.py",
+   "what": "unsigned or badly signed calls are accepted",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_transport.py::test_unsigned_call_is_401_and_stores_nothing",
+   "seconds": 80
+  },
+  {
+   "bug": "B02-no-replay-window",
+   "file": "signing.py",
+   "what": "a signature of any age is accepted",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_signing.py::test_stale_and_future_timestamps_fail",
+   "seconds": 72
+  },
+  {
+   "bug": "B03-webhook-id-acted-on-again",
+   "file": "db.py",
+   "what": "a re-sent webhook-id is handled again instead of answered from the first answer",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_transport.py::test_resent_webhook_id_gets_first_answer_under_new_rpc_id",
+   "seconds": 76
+  },
+  {
+   "bug": "B04-old-jsonrpc-id-on-replay",
+   "file": "server.py",
+   "what": "the stored first answer is sent with the OLD JSON-RPC id (Week 2 LM-5)",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_transport.py::test_resent_webhook_id_gets_first_answer_under_new_rpc_id",
+   "seconds": 74
+  },
+  {
+   "bug": "B05-no-event-id-dedupe",
+   "file": "db.py",
+   "what": "the same event id under a new webhook-id is stored and handled again",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h5_the_stored_answer_wins_even_after_the_state_changed",
+   "seconds": 41
+  },
+  {
+   "bug": "B06-ack-without-store",
+   "file": "server.py",
+   "what": "the event is acknowledged without being stored first",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_outage_backs_off_doubling_then_dead_and_owner_told",
+   "seconds": 4
+  },
+  {
+   "bug": "B07-no-f18-lookup",
+   "file": "adapters.py",
+   "what": "a call with an unknown outcome is re-sent blind (no lookup, no hold)",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_unknown_outcome_is_looked_up_before_any_resend",
+   "seconds": 8
+  },
+  {
+   "bug": "B08-lookup-answer-ignored",
+   "file": "adapters.py",
+   "what": "the lookup runs but a found call is sent again anyway",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_unknown_outcome_is_looked_up_before_any_resend",
+   "seconds": 7
+  },
+  {
+   "bug": "B09-no-attempt-cap",
+   "file": "adapters.py",
+   "what": "an outage is retried for ever (no 12-attempt cap, no owner hand-off)",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_outage_backs_off_doubling_then_dead_and_owner_told",
+   "seconds": 4
+  },
+  {
+   "bug": "B10-flat-backoff",
+   "file": "adapters.py",
+   "what": "the backoff does not double or cap",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_backoff_numbers_are_f19",
+   "seconds": 3
+  },
+  {
+   "bug": "B11-refusal-retried",
+   "file": "adapters.py",
+   "what": "a refusal (validation/auth) is retried like an outage",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_refusal_is_not_retried_and_owner_is_told",
+   "seconds": 5
+  },
+  {
+   "bug": "B12-guard-optout-off",
+   "file": "adapters.py",
+   "what": "the last check before a call no longer refuses an opted-out person",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_guard_never_contacts_an_opted_out_person",
+   "seconds": 9
+  },
+  {
+   "bug": "B13-guard-price-off",
+   "file": "adapters.py",
+   "what": "the last check no longer refuses a price the owner has not set now",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_guard_refuses_an_old_price_after_the_owner_change",
+   "seconds": 12
+  },
+  {
+   "bug": "B14-guard-kill-off",
+   "file": "adapters.py",
+   "what": "the last check no longer holds calls while the kill switch is on",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h2_the_last_check_before_a_call_holds_it_while_killed",
+   "seconds": 68
+  },
+  {
+   "bug": "B15-kill-ignored-in-inbox",
+   "file": "server.py",
+   "what": "stored events are handled while the kill switch is on",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_transport.py::test_kill_switch_holds_events_and_makes_no_calls",
+   "seconds": 115
+  },
+  {
+   "bug": "B16-mail-claims-a-lookup",
+   "file": "adapters.py",
+   "what": "the mail adapter offers lookup even when the contract has none",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_mail_adapter_has_lookup_only_when_the_contract_offers_one",
+   "seconds": 15
+  },
+  {
+   "bug": "B17-owner-change-applied-late",
+   "file": "bridge.py",
+   "what": "a price change is written but the policy keeps the old registry until opagent's next tick (masked in the full flow, which ticks after every event)",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_bridge.py::test_price_change_is_live_before_any_tick",
+   "seconds": 44
+  },
+  {
+   "bug": "B18-handoff-not-filed",
+   "file": "bridge.py",
+   "what": "the endpoint's own hand-offs never reach the owner's queue",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_adapters.py::test_outage_backs_off_doubling_then_dead_and_owner_told",
+   "seconds": 9
+  },
+  {
+   "bug": "B19-H1-no-run-binding",
+   "file": "server.py",
+   "what": "a new run's calls are answered from the old run's stored state (no bind, no refuse, no archive)",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_bridge.py::test_a_new_run_in_an_old_data_dir_with_work_is_refused",
+   "seconds": 41
+  },
+  {
+   "bug": "B20-H2-kill-not-at-ingress",
+   "file": "server.py",
+   "what": "a stored kill switch only takes effect when the worker reaches it, not at the acknowledgement",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h2_a_stored_kill_blocks_the_next_call_before_the_worker_reaches_it",
+   "seconds": 50
+  },
+  {
+   "bug": "B21-H2-no-gate-before-world-calls",
+   "file": "world_client.py",
+   "what": "a call already queued goes out after the kill switch or run end is stored",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h2_a_stored_kill_blocks_the_next_call_before_the_worker_reaches_it",
+   "seconds": 46
+  },
+  {
+   "bug": "B22-H3-kill-value-coerced",
+   "file": "contract.py",
+   "what": "a kill switch value like \"false\" is read as true (bool() of a string)",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h3_the_kill_value_must_be_a_real_boolean",
+   "seconds": 56
+  },
+  {
+   "bug": "B23-H4-gateway-error-read-as-not-done",
+   "file": "world_client.py",
+   "what": "an HTTP 500/502/504 after the request is read as not done, so a write is re-sent blind",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h4_mail_done_then_error_is_looked_up_not_sent_again[done_502]",
+   "seconds": 58
+  },
+  {
+   "bug": "B24-H4-early-not-found-trusted",
+   "file": "adapters.py",
+   "what": "a lookup that says not found right after an unknown send is trusted and the call is sent again",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h4_waiting_out_the_settle_window_does_not_use_up_the_attempt_budget",
+   "seconds": 63
+  },
+  {
+   "bug": "B25-H5-ack-not-canonical",
+   "file": "server.py",
+   "what": "a re-sent tool call gets a freshly built answer instead of the stored first answer",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h5_the_stored_answer_wins_even_after_the_state_changed",
+   "seconds": 66
+  },
+  {
+   "bug": "B26-H7-bad-price-published",
+   "file": "bridge.py",
+   "what": "a price that is not a positive number is published instead of held for the owner",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h7_a_price_that_is_not_a_number_holds_prices_and_tells_the_owner",
+   "seconds": 71
+  },
+  {
+   "bug": "B27-H7-replay-publishes-twice",
+   "file": "bridge.py",
+   "what": "a price change replayed after a crash publishes a second registry version",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_high.py::test_h7_replay_after_a_crash_mid_change_publishes_once_and_keeps_the_old_price",
+   "seconds": 75
+  },
+  {
+   "bug": "B28-M1-answer-not-checked",
+   "file": "adapters.py",
+   "what": "a world answer that says rejected / accepted false / nothing is marked done",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_medium.py::test_m1_an_empty_answer_does_not_mark_a_ledger_call_done",
+   "seconds": 76
+  },
+  {
+   "bug": "B29-M2-lookup-failures-not-counted",
+   "file": "adapters.py",
+   "what": "failed lookups do not count toward the cap, so a lookup outage is retried for ever",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_medium.py::test_m2_a_lookup_that_keeps_failing_ends_dead_and_owner_told",
+   "seconds": 77
+  },
+  {
+   "bug": "B30-M4-older-stage-sent-late",
+   "file": "adapters.py",
+   "what": "an older pipeline stage retried after a newer one moves the record backwards",
+   "caught": true,
+   "first_failing_test": "operator_endpoint\\tests\\test_review_medium.py::test_m4_an_older_stage_retried_after_a_newer_one_is_superseded",
+   "seconds": 81
+  }
+ ],
+ "at": "2026-12-22T09:49:31+00:00"
+}

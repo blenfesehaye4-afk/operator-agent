@@ -1,0 +1,624 @@
+{
+ "passed": 5600,
+ "failed": 0,
+ "skipped": 0,
+ "total": 5600,
+ "seconds": 8335.6,
+ "files": 102,
+ "how": "pytest -q, one process for each test file, eight at a time, on 26 Dec 2026 after graded run 3, on the code that stands here (cf9f641e7da0). In that run one test failed once: test_relay.py::test_a_burst_is_stored_and_answered_before_its_deadline, which measures a time limit, while the computer was very busy with other work. The whole file was run again by itself and passed (33 of 33); the figures here hold that second run of it.",
+ "generated_utc": "2026-12-26T17:23:00Z",
+ "by_file": {
+  "operator_endpoint/tests/test_a_month.py": {
+   "passed": 172,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_adapters.py": {
+   "passed": 15,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_b21.py": {
+   "passed": 16,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_blind_month.py": {
+   "passed": 80,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_blind_week_eight.py": {
+   "passed": 1,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_blind_week_five.py": {
+   "passed": 12,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_blind_week_one.py": {
+   "passed": 1,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_blind_week_seven.py": {
+   "passed": 2,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_bridge.py": {
+   "passed": 16,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_contract.py": {
+   "passed": 8,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_eleventh_reading.py": {
+   "passed": 183,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_fake_market.py": {
+   "passed": 8,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_fifth_practice_run.py": {
+   "passed": 19,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_fifth_reading.py": {
+   "passed": 170,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_first_practice_run.py": {
+   "passed": 35,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_fourteenth_reading.py": {
+   "passed": 99,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_fourth_practice_run.py": {
+   "passed": 46,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_fourth_reading.py": {
+   "passed": 150,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_graded_run_one.py": {
+   "passed": 84,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_long_silence.py": {
+   "passed": 18,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_missed_bugs.py": {
+   "passed": 19,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_month_world.py": {
+   "passed": 3,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_new_worlds.py": {
+   "passed": 112,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_ninth_reading.py": {
+   "passed": 127,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_owner_yes.py": {
+   "passed": 16,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_plain_hours.py": {
+   "passed": 72,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_practice_market_eleven_again.py": {
+   "passed": 51,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_practice_market_thirteen.py": {
+   "passed": 56,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_practice_market_twelve.py": {
+   "passed": 82,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_practice_week.py": {
+   "passed": 11,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_relay.py": {
+   "passed": 33,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_fable_v6.py": {
+   "passed": 9,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_fourth.py": {
+   "passed": 62,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_fresh.py": {
+   "passed": 152,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_gemini_v6.py": {
+   "passed": 8,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_high.py": {
+   "passed": 23,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_loop.py": {
+   "passed": 32,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_medium.py": {
+   "passed": 26,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_order.py": {
+   "passed": 120,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_third.py": {
+   "passed": 48,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_review_v6.py": {
+   "passed": 56,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_second_blind_month.py": {
+   "passed": 111,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_second_practice_run.py": {
+   "passed": 53,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_session.py": {
+   "passed": 47,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_signing.py": {
+   "passed": 7,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_tenth_reading.py": {
+   "passed": 162,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_text_limits.py": {
+   "passed": 12,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_the_line_to_the_world.py": {
+   "passed": 21,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_the_worlds_inbox.py": {
+   "passed": 11,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_third_blind_month.py": {
+   "passed": 52,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_thirteenth_reading.py": {
+   "passed": 145,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_transport.py": {
+   "passed": 18,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_twelfth_reading.py": {
+   "passed": 296,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_unknown_world.py": {
+   "passed": 22,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_whole_message.py": {
+   "passed": 17,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_writing_hours.py": {
+   "passed": 5,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "operator_endpoint/tests/test_written_discount.py": {
+   "passed": 34,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_a_call_that_has_to_move.py": {
+   "passed": 21,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_blind_week_eight.py": {
+   "passed": 28,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_blind_week_five.py": {
+   "passed": 105,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_blind_week_one.py": {
+   "passed": 39,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_blind_week_seven.py": {
+   "passed": 30,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_blind_week_six.py": {
+   "passed": 22,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_blind_week_three.py": {
+   "passed": 38,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_blind_week_two.py": {
+   "passed": 35,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_check_claims.py": {
+   "passed": 3,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_currency_v6.py": {
+   "passed": 79,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_delivery_and_fit.py": {
+   "passed": 21,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_detectors.py": {
+   "passed": 45,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_discovery_and_market_week.py": {
+   "passed": 29,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_fit_question.py": {
+   "passed": 8,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_hours.py": {
+   "passed": 23,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_judge_fable_fourth_reading.py": {
+   "passed": 149,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_judge_fable_second_reading.py": {
+   "passed": 255,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_judge_fable_v6.py": {
+   "passed": 118,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_judge_fable_week_seven.py": {
+   "passed": 258,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_judge_opus_v6.py": {
+   "passed": 36,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_kept_apart_v6.py": {
+   "passed": 19,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_learned_rules_and_owner.py": {
+   "passed": 16,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_maintainer.py": {
+   "passed": 10,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_no_name_twice.py": {
+   "passed": 2,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_nobody_waits.py": {
+   "passed": 4,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_places_in_a_period.py": {
+   "passed": 38,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_practice_week_four.py": {
+   "passed": 37,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_practice_week_four_again.py": {
+   "passed": 32,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_practice_week_nine.py": {
+   "passed": 16,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_practice_week_seven.py": {
+   "passed": 28,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_practice_week_six.py": {
+   "passed": 28,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_product_v2.py": {
+   "passed": 40,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_promises.py": {
+   "passed": 23,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_real_model_behaviour.py": {
+   "passed": 35,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_review_core_v6.py": {
+   "passed": 91,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_review_fable2_v6.py": {
+   "passed": 126,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_review_gemini2_v6.py": {
+   "passed": 34,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_review_gemini_v6.py": {
+   "passed": 50,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_review_p1.py": {
+   "passed": 57,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_rule_drills.py": {
+   "passed": 1,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_rules_not_lost_v6.py": {
+   "passed": 25,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_split.py": {
+   "passed": 4,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_standing_yes.py": {
+   "passed": 30,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_third_reading.py": {
+   "passed": 99,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  },
+  "tests/test_tough_week.py": {
+   "passed": 147,
+   "failed": 0,
+   "errors": 0,
+   "skipped": 0
+  }
+ }
+}

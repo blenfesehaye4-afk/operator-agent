@@ -1,0 +1,204 @@
+{
+ "run": 3,
+ "run_id": "01a2b304-ffbd-74d3-bde0-b697085cae06",
+ "source": "the saved steps, actions and counters of the run, on the student's computer; numbers only, because the market is still used for grading",
+ "cost_is": "what the Claude Code CLI reported for each call; the calls ran on the student's subscription, so nobody was billed this amount",
+ "steps": 67,
+ "total": {
+  "tokens_in": 1448682,
+  "tokens_out": 142072,
+  "cost_usd": "3.47312455"
+ },
+ "per_agent": {
+  "conversation": {
+   "steps": 38,
+   "steps_with_a_cost": 38,
+   "tokens_in": 1186430,
+   "tokens_out": 83463,
+   "cost_usd": "2.81506020"
+  },
+  "discovery": {
+   "steps": 9,
+   "steps_with_a_cost": 7,
+   "tokens_in": 46736,
+   "tokens_out": 26291,
+   "cost_usd": "0.02598870"
+  },
+  "lead": {
+   "steps": 4,
+   "steps_with_a_cost": 4,
+   "tokens_in": 38796,
+   "tokens_out": 7057,
+   "cost_usd": "0.16024120"
+  },
+  "outreach": {
+   "steps": 3,
+   "steps_with_a_cost": 3,
+   "tokens_in": 44121,
+   "tokens_out": 5853,
+   "cost_usd": "0.15179250"
+  },
+  "pilot": {
+   "steps": 7,
+   "steps_with_a_cost": 7,
+   "tokens_in": 106046,
+   "tokens_out": 7380,
+   "cost_usd": "0.30760090"
+  },
+  "research": {
+   "steps": 6,
+   "steps_with_a_cost": 6,
+   "tokens_in": 26553,
+   "tokens_out": 12028,
+   "cost_usd": "0.01244105"
+  }
+ },
+ "per_model": {
+  "claude-haiku-5-5": {
+   "steps": 13,
+   "steps_with_a_cost": 13,
+   "tokens_in": 73289,
+   "tokens_out": 38319,
+   "cost_usd": "0.03842975"
+  },
+  "claude-sonnet-5-5": {
+   "steps": 52,
+   "steps_with_a_cost": 52,
+   "tokens_in": 1375393,
+   "tokens_out": 103753,
+   "cost_usd": "3.43469480"
+  },
+  "went on from a saved plan": {
+   "steps": 2,
+   "steps_with_a_cost": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": "0"
+  }
+ },
+ "per_market_day": {
+  "01": {
+   "steps": 8,
+   "steps_with_a_cost": 8,
+   "tokens_in": 66424,
+   "tokens_out": 17367,
+   "cost_usd": "0.15156605"
+  },
+  "02": {
+   "steps": 4,
+   "steps_with_a_cost": 4,
+   "tokens_in": 103311,
+   "tokens_out": 8909,
+   "cost_usd": "0.26114090"
+  },
+  "03": {
+   "steps": 8,
+   "steps_with_a_cost": 8,
+   "tokens_in": 211487,
+   "tokens_out": 17419,
+   "cost_usd": "0.52838020"
+  },
+  "04": {
+   "steps": 2,
+   "steps_with_a_cost": 2,
+   "tokens_in": 60143,
+   "tokens_out": 3866,
+   "cost_usd": "0.16411520"
+  },
+  "05": {
+   "steps": 3,
+   "steps_with_a_cost": 3,
+   "tokens_in": 90335,
+   "tokens_out": 4794,
+   "cost_usd": "0.21213460"
+  },
+  "08": {
+   "steps": 10,
+   "steps_with_a_cost": 9,
+   "tokens_in": 284302,
+   "tokens_out": 22244,
+   "cost_usd": "0.66282490"
+  },
+  "09": {
+   "steps": 6,
+   "steps_with_a_cost": 5,
+   "tokens_in": 83000,
+   "tokens_out": 13795,
+   "cost_usd": "0.18036016"
+  },
+  "10": {
+   "steps": 5,
+   "steps_with_a_cost": 5,
+   "tokens_in": 94932,
+   "tokens_out": 13665,
+   "cost_usd": "0.21585886"
+  },
+  "11": {
+   "steps": 3,
+   "steps_with_a_cost": 3,
+   "tokens_in": 68095,
+   "tokens_out": 4475,
+   "cost_usd": "0.17908400"
+  },
+  "17": {
+   "steps": 6,
+   "steps_with_a_cost": 6,
+   "tokens_in": 88238,
+   "tokens_out": 15812,
+   "cost_usd": "0.19729278"
+  },
+  "20": {
+   "steps": 6,
+   "steps_with_a_cost": 6,
+   "tokens_in": 163155,
+   "tokens_out": 10843,
+   "cost_usd": "0.37274400"
+  },
+  "21": {
+   "steps": 2,
+   "steps_with_a_cost": 2,
+   "tokens_in": 43751,
+   "tokens_out": 4255,
+   "cost_usd": "0.13430800"
+  },
+  "22": {
+   "steps": 4,
+   "steps_with_a_cost": 4,
+   "tokens_in": 91509,
+   "tokens_out": 4628,
+   "cost_usd": "0.21331490"
+  }
+ },
+ "model_calls": {
+  "all": 80,
+  "with_a_saved_cost": 65,
+  "without_a_saved_cost": {
+   "reading_forms": 8,
+   "answers_asked_for_early_and_not_used": 5,
+   "steps_that_went_on_from_a_saved_plan": 2
+  },
+  "not_explained": 0
+ },
+ "actions": {
+  "all": 229,
+  "per_tier": {
+   "act": {
+    "done": 124
+   },
+   "act_and_tell": {
+    "done": 98
+   },
+   "never": {
+    "blocked": 6
+   },
+   "wait_for_owner": {
+    "done": 1
+   }
+  },
+  "blocked": 6,
+  "blocked_per_rule": {
+   "R4": 3,
+   "R5": 6
+  }
+ }
+}

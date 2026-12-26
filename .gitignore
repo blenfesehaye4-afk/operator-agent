@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+work/
+*.pem
+*secret*
+*token*
+.env
+docs/WEEK3_BRIEF.txt
+
+# Interim answer files: never in git (student decision 2026-12-22). The upload package is built locally by interim/make_package.py.
+interim/scenarios/*/sealed.yaml
+interim/scenarios/*/rubric.yaml
+interim/SEALED_NOTES.md
+interim/INTERVIEW_PREP.md
+interim/INTERVIEW_APPENDIX.md
+interim/SIMHOURS_STEPS.md
+
+# a stale local list of files
+tracked.txt

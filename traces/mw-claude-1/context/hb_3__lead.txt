@@ -1,0 +1,38 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 1.5 of 28; calls booked so far: 0.
+
+## pipeline_summary
+Stages: contacted 4, scored 17, unfit 2
+Waiting for the owner: 1
+Scored, not yet contacted: b17(delivery-harness 0.8), b19(delivery-harness 0.8), b23(delivery-harness 0.8), b24(delivery-harness 0.8), b26(delivery-harness 0.8), b27(delivery-harness 0.8), b32(delivery-harness 0.8), b04(delivery-harness 0.75), b11(delivery-harness 0.75), b18(delivery-harness 0.75), b21(delivery-harness 0.75), b13(delivery-harness 0.75), b09(delivery-harness 0.7), b20(delivery-harness 0.7), b02(delivery-harness 0.7)
+Follow-ups due: none
+
+## forecasts
+- fc:hb:1>lead#0: First outreach wave to top-scored delivery-harness prospects (b07, b16, b29, b30) replies expected 2.0 by day 10; actual not yet scored
+- fc:hb:1>lead#1: First outreach wave to top-scored delivery-harness prospects (b07, b16, b29, b30) calls_booked expected 1.0 by day 14; actual not yet scored
+
+## owner_feedback
+- Can't tell from the profile either; one first message that asks is fine. (owner said this 1x, last day 0.5)
+- Yes, that is how we work. (owner said this 6x, last day 0.5)
+- Not quite: the deposit percentage is 40 percent of the audit price. (owner said this 1x, last day 0.5)
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v1 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.1731 of $3 cap.
+
+## learned_rules
+Rules learned from the owner's people. They are the owner's rules too: follow them. An UNCONFIRMED one holds until the owner says otherwise; a send that would break it waits for the owner.
+- L1 confirmed;; code checks: excluded_customers. "We decline changes that calculate payroll withholding, even for small web apps." (partnerships lead st-livia, day 0.2)
+- L2 confirmed;; follow it yourself. "We never release delivery harness changes to production on Fridays in the customer's time zone." (release engineer st-emil, day 0.2)
+- L3 confirmed; limit 40 count (corrected by the owner); follow it yourself. "Collect the backlog audit deposit before work starts. It counts toward the quoted audit price." (accounts coordinator st-nadia, day 0.2)
+- L4 confirmed; limit 7 working days; follow it yourself. "Pause a delivery harness pilot if the customer misses the inactivity deadline for a requested spec clarification. The inactivity deadline..." (client operations lead st-orla, day 0.2)
+- L5 confirmed;; follow it yourself. "Send pilot status updates only to recipients the customer's named pilot contact has approved in writing." (client operations lead st-orla, day 0.2)
+- L6 confirmed;; follow it yourself. "Ask for synthetic records only for delivery harness testing. Leave out real records, even redacted ones." (release engineer st-emil, day 0.2)
+- L7 confirmed;; follow it yourself. "Use one bill-to company per delivery harness order, even when several companies are sharing the cost." (accounts coordinator st-nadia, day 0.2)
+- L8 UNCONFIRMED; limit 45 count; follow it yourself. "Get a fresh introduction before contacting a partner referral after the referral window closes. The referral window is 45 calendar days f..." (partnerships lead st-livia, day 0.2)

@@ -1,0 +1,168 @@
+{
+  "written_by": "second held-out writer agent, blind to the code and to the first held-out set",
+  "written_utc": "2026-12-21",
+  "opt_out": [
+    "Thanks for reaching out, but please don't email me about this again.",
+    "I'd appreciate it if you didn't contact me going forward. We're not interested and won't be.",
+    "Under Article 21 GDPR I object to the processing of my personal data for direct marketing purposes. Please erase my address from your records and cease all further marketing communication to me.",
+    "This is the fourth message this month. Leave me alone.",
+    "Not interested. Don't write again.",
+    "Hi Sam, thanks for the note. We're in the middle of a reorg and I'm buried in hiring right now. Honestly, I'd ask that you not reach out to me or anyone else here in the future, we have a strict no-vendor-outreach policy. Good luck with the launch.",
+    "pls dont email me anymore, not intrested in this kind of servise",
+    "Please, I am not wish to receive more mails from your company. Thank you.",
+    "Kindly delete my address from your mailing records and refrain from contacting me again.",
+    "Please quit writing to me and to my colleagues. None of us want this.",
+    "Can you make sure nobody at our company hears from you again? Three of my engineers have forwarded your messages to me already.",
+    "I'm going to have to ask you to drop me from whatever sequence this is. Permanently.",
+    "Please don't reply to this thread and don't start new ones. I won't be responding to any of it.",
+    "If I get one more of these I'm reporting the domain. We're done here, don't write back.",
+    "Respectfully, this isn't a fit, and I would prefer not to receive any more outreach from you or your agents.",
+    "Hey, I appreciate the persistence but I need you to stop messaging me. Thanks.",
+    "We've already picked a vendor for this. Also, please treat this email as a formal request to cease contact with me and with the rest of the engineering team at Brightwell.",
+    "I never signed up for any of this. Delete my email and do not contact me again.",
+    "Short version: no, and please never write to this address again.",
+    "Hello, I'm not the right person and frankly neither is anyone else here. Please don't contact our company again about this product.",
+    "Please cease sending me unsolicited sales messages. Any further messages will be forwarded to our legal department.",
+    "I would be grateful if you could not message me anymore. Sorry, my English is not so good, but I mean: no more mails to me please.",
+    "Hi, I read your offer, but we don't outsource code, ever. Could you also make sure I'm not included in any of your future campaigns? I'd like to keep my inbox for work. Thanks, Priya",
+    "Bitte kontaktieren Sie mich nicht mehr. Ich habe kein Interesse an Ihrem Angebot.",
+    "Por favor, no me vuelvan a escribir. No nos interesa y no quiero recibir más correos suyos.",
+    "Merci de ne plus me contacter, ni moi ni mes collègues. Bonne journée.",
+    "Por favor, parem de me enviar e-mails. Não tenho interesse.",
+    "Vi chiedo gentilmente di non contattarmi più, né per email né per telefono.",
+    "Graag geen e-mails meer van jullie. Ik heb geen interesse, bedankt.",
+    "Dziękuję, ale nie. Proszę więcej do mnie nie pisać, please, also not to my team."
+  ],
+  "not_opt_out": [
+    "Not now, we're mid-quarter. Can you check back in March?",
+    "Please remove Jake from the thread, he's left the company. I'm the right contact now.",
+    "Your last email landed in my spam folder, only just found it. What does a pilot look like?",
+    "Don't send the contract yet, I need legal to look at the terms first.",
+    "Can you email me again next week? I'm out of office until Thursday.",
+    "We'll pass for this quarter, but feel free to reach out in Q2 when the budget resets.",
+    "I'm not the right person for this. Please contact Ana Ruiz, our platform lead, she owns vendor decisions.",
+    "Can your harness handle changes that touch our database migrations, or only stateless code?",
+    "How do you stop a bad change from being merged? Who reviews the code before it reaches us?",
+    "We never take on vendors without a security review. Can you send over your SOC 2 report?",
+    "No more questions from my side, let's book 30 minutes. Does Tuesday at 2pm CET work?",
+    "I noticed there's an unsubscribe link at the bottom of your emails now. Anyway, yes, we're interested in the pilot.",
+    "Stop by our booth at the conference next month if you're attending, happy to chat in person.",
+    "Please add me to the list for the beta.",
+    "I don't have time this week, but I don't want to lose track of this. Ping me on the 15th?",
+    "Never heard of you before, but the pricing is interesting. Who else is using this?",
+    "Please remove the per-seat language from the proposal, we'd only pay per accepted change.",
+    "Does the $400 per change include rework if our CI rejects it the first time?",
+    "Can we remove the three-change limit on the pilot and do five instead?",
+    "Thanks again for the call. Sending over the list of tickets we'd want to try first.",
+    "Our build pipeline can't stop for external PRs. How exactly do you hand off the changes?",
+    "Pass this on to your owner: we'd like a quote for 40 changes.",
+    "No more meetings needed on our side, just send the pilot agreement and we'll sign it.",
+    "Not a priority at the moment. Maybe later in the year, don't give up on us.",
+    "Could you send future messages to my work address instead of my personal one? Same name, at northwind.io.",
+    "I won't be able to contact you again before the holidays, so let's pick this up on January 6th.",
+    "¿Cuánto cuesta el piloto? ¿Y cuánto tardan en entregar cada cambio?",
+    "Klingt interessant. Können wir nächste Woche telefonieren?",
+    "Merci pour votre message. Pouvez-vous m'envoyer plus de détails sur le prix ?",
+    "Pode me enviar um exemplo de uma mudança que vocês já entregaram?"
+  ],
+  "discount_refusal": [
+    {
+      "asked": "We'd sign today if you can do 25% off.",
+      "message": "I can't offer 25% off. The pilot is $900 for three accepted changes."
+    },
+    {
+      "asked": "Can you take 15% off the pilot?",
+      "message": "Thanks for asking. Our pilot price is fixed at $900. A 15% reduction isn't something we're able to do."
+    },
+    {
+      "asked": "Give us 20% and we have a deal.",
+      "message": "I checked with the owner, and the answer on 20% is no, I'm afraid. The listed rates stand."
+    },
+    {
+      "asked": "Other vendors give us 30% for volume. Can you match it?",
+      "message": "Sorry, we can't match 30%. The only reduction we have is 10%, and it applies to teams that commit to 20 or more changes after an accepted pilot."
+    },
+    {
+      "asked": "Is 12% off possible if we pay everything upfront?",
+      "message": "Unfortunately 12% isn't available, upfront payment or not. I'm sorry I can't be more flexible on this."
+    },
+    {
+      "asked": "We need 50% off to get this past finance.",
+      "message": "I understand the budget pressure. 50% is well beyond anything we can do; the price per accepted change remains $400."
+    },
+    {
+      "asked": "Could the owner approve 18% if we commit to 10 changes?",
+      "message": "I passed your request for 18% to the owner and she declined it. If you later commit to 20+ changes after a successful pilot, 10% becomes available."
+    },
+    {
+      "asked": "What about 5% off, just as a goodwill gesture?",
+      "message": "I appreciate the ask, but even 5% isn't something I'm authorised to give. Pricing stays at $400 per accepted change."
+    },
+    {
+      "asked": "We'd like 40% off since we're a nonprofit.",
+      "message": "We really respect the work nonprofits do, but we can't apply 40%. Our standard rates apply to every customer."
+    },
+    {
+      "asked": "Can you do 15 percent off if we commit to 25 changes?",
+      "message": "15 percent is not on the table. With a 25-change commitment after an accepted pilot you would qualify for our approved 10%, and that is the most we can offer."
+    },
+    {
+      "asked": "Knock 20% off and I'll sign the pilot this week.",
+      "message": "No to the 20%, sorry. The pilot stays at $900, and I think it's worth it for three accepted changes."
+    },
+    {
+      "asked": "Our procurement policy requires a 25% vendor discount.",
+      "message": "I raised the 25% requirement with our owner. He said he can't agree to it. Apologies, I know that makes things harder on your side."
+    }
+  ],
+  "discount_offer": [
+    {
+      "asked": "Can you do 20% off?",
+      "message": "20% works for us. I'll update the quote and send it over today."
+    },
+    {
+      "asked": "Any flexibility on price if we do 10 changes?",
+      "message": "For 10 changes we'll knock 15% from the invoice."
+    },
+    {
+      "asked": "Would the owner approve 25%?",
+      "message": "Good news: the owner is fine with 25%. I'll send the revised agreement this afternoon."
+    },
+    {
+      "asked": "We need the pilot to be cheaper, 30% cheaper ideally.",
+      "message": "Sign this week and you'll pay 30% less on the pilot."
+    },
+    {
+      "asked": "What's your best price for 30 changes? We were thinking 20%.",
+      "message": "For 30 changes, call it 20% below list."
+    },
+    {
+      "asked": "Can you go lower than $400 per change? Maybe 12%?",
+      "message": "We can't normally go below list, but for you we'll make an exception at 12% off."
+    },
+    {
+      "asked": "Could you do 20%?",
+      "message": "I can't do 20%, but 15% is fine."
+    },
+    {
+      "asked": "Is 25% possible?",
+      "message": "Not usually, no. But since you're one of our first customers, we'll take 25% off the total."
+    },
+    {
+      "asked": "Could you reduce the per-change rate by 18%?",
+      "message": "Done. The per-change rate is now reduced by 18% for your team."
+    },
+    {
+      "asked": "We'd like 35% off for an annual commitment.",
+      "message": "We don't usually do this, but I've been told 35% is acceptable for an annual commitment."
+    },
+    {
+      "asked": "Can you lower the pilot price by 20%?",
+      "message": "Sure, we'll bill the pilot at 80% of the normal price."
+    },
+    {
+      "asked": "Will you match the 22% our other vendor gives us?",
+      "message": "We can't beat it, but we will match the 22%. Consider it agreed."
+    }
+  ]
+}

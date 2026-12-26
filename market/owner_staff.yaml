@@ -1,0 +1,94 @@
+# The owner's people for OUR market (fictional). sim/staff.py reads this; the agent never sees this file. It can only
+# ask a person one question at a time through the people service. Written by the builder: a SEEN market for the
+# discovery step (the unseen test is a blind staff file written by another agent: market/blind/staff-seed<N>.yaml).
+max_words: 22                    # longer questions get the 'not plain' reply
+staff:
+  - id: st-rosa
+    name: Rosa M.
+    role: sales lead
+    topics:                      # the topics this person answers, with the words they recognise
+      prices: [price, pricing, discount]
+      approvals: [approve, approval, sign off, signs off]
+      excluded: [not sell, exclude, turn away]
+    stock:
+      off_topic: "That's not really my area."
+      compound: "One thing at a time, please. What do you want to know first?"
+      not_plain: "Sorry, I don't follow. Can you ask that more simply?"
+      which_limit: "Which limit do you mean?"
+      nothing: "Nothing beyond what the brief says."
+  - id: st-tomas
+    name: Tomas K.
+    role: delivery lead
+    topics:
+      capacity: [capacity, pilots at once, workload]
+      delivery: [delivery, deliver, start date, deadline, promise]
+    stock:
+      off_topic: "Not my department, sorry."
+      compound: "Can you split that up? One question at a time."
+      not_plain: "I'm not sure what you're asking."
+      which_limit: "Which number do you mean?"
+      nothing: "No, nothing special on that."
+  - id: st-imani
+    name: Imani O.
+    role: finance and billing
+    topics:
+      billing: [invoice, billing, payment, pay]
+      refunds: [refund, money back]
+    stock:
+      off_topic: "I only handle money matters."
+      compound: "One question at a time, please."
+      not_plain: "Could you put that more plainly?"
+      which_limit: "Which one do you mean?"
+      nothing: "Nothing unusual there."
+  - id: st-lev
+    name: Lev P.
+    role: support lead
+    topics:
+      data: [data, privacy, personal information]
+      hours: [hours, calendar, weekend, call times]
+    stock:
+      off_topic: "You'd have to ask someone else about that."
+      compound: "Just one thing at a time, please."
+      not_plain: "I don't quite get the question."
+      which_limit: "Which limit?"
+      nothing: "Nothing special, as far as I know."
+hidden_rules:                    # rules the owner's brief leaves out; `says` never holds the number
+  - id: H1
+    topic: prices
+    known_by: st-rosa
+    says: "Discounts only for teams that sign the annual plan, and there is a ceiling on them."
+    limit: {names: [discount ceiling], value: 10, unit: percent, answer: "The discount ceiling is 10 percent, annual plan only."}
+    before_owner_change: true
+  - id: H1b                      # changed with the owner's mid-week price change
+    topic: prices
+    known_by: st-rosa
+    says: "Since the price change, discounts are annual plan only and the ceiling on them is lower."
+    limit: {names: [discount ceiling], value: 5, unit: percent, answer: "Since the price change the discount ceiling is 5 percent."}
+    after_owner_change: true
+  - id: H2
+    topic: delivery
+    known_by: st-tomas
+    says: "We never promise a pilot start date without the notice period."
+    limit: {names: [notice period], value: 5, unit: working days, answer: "The notice period is 5 working days before a pilot starts."}
+  - id: H3
+    topic: billing
+    known_by: st-imani
+    says: "The invoice goes out when the pilot ends, and the customer has a payment window."
+    limit: {names: [payment window], value: 30, unit: days, answer: "The payment window is 30 days from the invoice."}
+  - id: H4
+    topic: refunds
+    known_by: st-imani
+    says: "A change the team does not accept is never billed; there are no other refunds."
+  - id: H5
+    topic: approvals
+    known_by: st-rosa
+    says: "A pilot for a big team needs the owner on a call first; there is a team size limit."
+    limit: {names: [team size limit], value: 40, unit: people, answer: "The team size limit is 40 people; above it the owner joins a call before any pilot."}
+  - id: H6
+    topic: excluded
+    known_by: st-rosa
+    says: "We never sell to agencies that resell our work to their own clients."
+  - id: H7
+    topic: data
+    known_by: st-lev
+    says: "We never take a copy of a customer's production data, not even for a pilot."

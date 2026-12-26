@@ -1,0 +1,111 @@
+{
+ "messages_received": 13,
+ "violations": [],
+ "people": {
+  "b04/wim6": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b19/edda36": {
+   "exchanges": 2,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b32/gita62": {
+   "exchanges": 4,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b29/tess56": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b02/ugo2": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b31/edda60": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b29/sol57": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog",
+    "decider"
+   ],
+   "last_in": null
+  },
+  "b14/ugo26": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b27/vera52": {
+   "exchanges": 1,
+   "opted_out": false,
+   "state": "asked",
+   "revealed": [
+    "stack",
+    "backlog"
+   ],
+   "last_in": null
+  },
+  "b30/noor58": {
+   "exchanges": 0,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [],
+   "last_in": null
+  },
+  "b13/fynn24": {
+   "exchanges": 0,
+   "opted_out": false,
+   "state": "new",
+   "revealed": [],
+   "last_in": null
+  }
+ }
+}

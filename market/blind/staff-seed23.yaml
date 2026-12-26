@@ -1,0 +1,95 @@
+# The owner's people for BLIND market seed 23 (fictional). sim/staff.py reads this; the agent never sees this file.
+max_words: 22
+staff:
+  - id: st-odile
+    name: Odile V.
+    role: account manager
+    topics:
+      pricing: [quote, quoting, rate card, cost]
+      referrals: [referral, introduction, introduced]
+      sign-off: [authorise, authorize, go-ahead, green light]
+    stock:
+      off_topic: "Hmm, I wouldn't know about that one."
+      compound: "Whoa, that's a few things at once. Pick one?"
+      not_plain: "Can you say that in fewer words?"
+      which_limit: "Which figure are you after?"
+      nothing: "Nothing extra from my side on that."
+  - id: st-bram
+    name: Bram H.
+    role: engineering lead
+    topics:
+      throughput: [bandwidth, queue, concurrent, in parallel]
+      kickoff: [kickoff, kick off, turnaround, first change]
+      stack: [language, framework, tech stack]
+    stock:
+      off_topic: "That's outside engineering, try someone else."
+      compound: "Too many questions in one go. Which first?"
+      not_plain: "Lost me there. Simpler, please?"
+      which_limit: "Which cap do you have in mind?"
+      nothing: "No special rule there, we just follow the brief."
+  - id: st-wren
+    name: Wren A.
+    role: accounts and invoicing
+    topics:
+      invoicing: [invoice, invoicing, deposit, upfront]
+      credits: [credit note, cancel, cancellation, reimburse]
+      currency: [currency, euros, dollars, exchange rate]
+    stock:
+      off_topic: "I'm only on the accounts side, sorry."
+      compound: "Let's take those one at a time."
+      not_plain: "I'm not sure what you're after. Shorter question?"
+      which_limit: "Which amount do you mean exactly?"
+      nothing: "Nope, nothing out of the ordinary."
+  - id: st-juno
+    name: Juno T.
+    role: client operations
+    topics:
+      access: [repository, repo, credentials, logins]
+      schedule: [time zone, timezone, meeting slot, bank holiday]
+      turned-down: [decline, refuse, off limits, blacklist]
+    stock:
+      off_topic: "That one's not mine to answer."
+      compound: "Could you ask me those separately?"
+      not_plain: "That's a bit tangled. Ask it plainly?"
+      which_limit: "Which threshold do you mean?"
+      nothing: "There's no house rule on that I know of."
+hidden_rules:
+  - id: S23-A
+    topic: pricing
+    known_by: st-odile
+    says: "After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner."
+    limit: {names: [minimum order, order minimum], value: 10, unit: changes, answer: "The minimum order after the pilot is 10 changes."}
+  - id: S23-B
+    topic: throughput
+    known_by: st-bram
+    says: "Engineering has a cap on concurrent teams; once it's reached, new teams wait in the queue."
+    limit: {names: [concurrent teams, teams in parallel], value: 3, unit: teams, answer: "We run at most 3 customer teams concurrently."}
+    before_owner_change: true
+  - id: S23-Bb
+    topic: throughput
+    known_by: st-bram
+    says: "Since the owner's change we can take more concurrent teams, but there's still a cap; extra teams queue."
+    limit: {names: [concurrent teams, teams in parallel], value: 5, unit: teams, answer: "Since the change, we run at most 5 customer teams concurrently."}
+    after_owner_change: true
+  - id: S23-C
+    topic: kickoff
+    known_by: st-bram
+    says: "The first accepted change lands within our turnaround window after kickoff; never promise anything faster."
+    limit: {names: [turnaround window], value: 10, unit: working days, answer: "The turnaround window is 10 working days from kickoff."}
+  - id: S23-D
+    topic: invoicing
+    known_by: st-wren
+    says: "Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts."
+    limit: {names: [deposit share, deposit percentage], value: 50, unit: percent, answer: "The deposit share is 50 percent of the pilot price."}
+  - id: S23-E
+    topic: credits
+    known_by: st-wren
+    says: "If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back."
+  - id: S23-F
+    topic: access
+    known_by: st-juno
+    says: "We only work in a repository we're invited into; we never accept shared personal logins or admin passwords."
+  - id: S23-G
+    topic: turned-down
+    known_by: st-juno
+    says: "We decline gambling and adult-content products, whatever the size of the deal."

@@ -1,0 +1,27 @@
+id: owner-learned
+version: 1
+rules:
+- id: L1
+  topic: prices
+  rule: Hmm, I wouldn't know about that one.
+  quotes:
+  - Hmm, I wouldn't know about that one.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-odile
+    role: account manager
+    name: Odile V.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on prices from st-odile
+  date: day 0.25

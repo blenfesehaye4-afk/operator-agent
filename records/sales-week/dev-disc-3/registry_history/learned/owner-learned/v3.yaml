@@ -1,0 +1,73 @@
+id: owner-learned
+version: 3
+rules:
+- id: L1
+  topic: refunds
+  rule: A change the team does not accept is never billed; there are no other refunds.
+  quotes:
+  - A change the team does not accept is never billed; there are no other refunds.
+  value: null
+  limit: null
+  source:
+    person_id: st-imani
+    role: finance and billing
+    name: Imani O.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L2
+  topic: excluded
+  rule: We never sell to agencies that resell our work to their own clients.
+  quotes:
+  - We never sell to agencies that resell our work to their own clients.
+  value: null
+  limit: null
+  source:
+    person_id: st-rosa
+    role: sales lead
+    name: Rosa M.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L3
+  topic: data
+  rule: We never take a copy of a customer's production data, not even for a pilot.
+  quotes:
+  - We never take a copy of a customer's production data, not even for a pilot.
+  value: null
+  limit: null
+  source:
+    person_id: st-lev
+    role: support lead
+    name: Lev P.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on refunds from st-imani
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on excluded from st-rosa
+  date: day 0.25
+- version: 3
+  by: discovery agent
+  why: learned L3 on data from st-lev
+  date: day 0.25

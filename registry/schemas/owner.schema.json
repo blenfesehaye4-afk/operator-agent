@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "owner.schema.json",
+  "title": "Owner entry",
+  "description": "Who the agents work for, the goal and its measure, what the owner approves, and the owner's rules. RULES.md is generated from this entry.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "name", "contact", "goal", "voice", "rules", "tiers"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{1,40}$"},
+    "version": {"type": "integer", "minimum": 1},
+    "name": {"type": "string", "description": "A role name, never a real person's name"},
+    "contact": {"type": "string", "description": "Sandbox address only"},
+    "stand_in": {"type": "string"},
+    "goal": {
+      "type": "object", "additionalProperties": false,
+      "required": ["text", "measure", "target", "weeks"],
+      "properties": {
+        "text": {"type": "string"},
+        "measure": {"enum": ["qualified_calls_booked", "pilots_ordered", "as_the_goal_says"]},
+        "target": {"type": ["integer", "null"], "minimum": 1, "description": "null: the goal's own words say it"},
+        "weeks": {"type": "integer", "minimum": 1},
+        "at_risk_rule": {"type": "string"}
+      }
+    },
+    "approval_limits": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "max_spend_usd_per_day": {"type": "number", "minimum": 0},
+        "auto_send_after_approved": {"type": "integer", "minimum": 0,
+          "description": "Template sends the owner approved before sends from that template become act_and_tell"}
+      }
+    },
+    "voice": {"type": "string"},
+    "signature": {"type": "string", "minLength": 2, "description": "How a message written by code is signed (default: The harness team)"},
+    "templates": {
+      "type": "array",
+      "description": "Message shapes the owner approved. A new template waits for the owner (tier new_template).",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "purpose", "shape"],
+        "properties": {"id": {"type": "string"}, "purpose": {"type": "string"}, "shape": {"type": "string"}}
+      }
+    },
+    "open_slots": {"type": "array", "items": {"type": "string"},
+                   "description": "Call slots the owner offers, as day numbers and times of the sales week"},
+    "currency": {"type": "string", "pattern": "^[A-Z]{3}$", "description": "The currency of every price in the product entries (their field is called price_usd whatever it is). Not given: USD"},
+    "slots_timezone": {"type": "string", "minLength": 2, "description": "The time zone of open_slots"},
+    "tiers": {
+      "type": "object",
+      "description": "Action -> tier. The owner may change these here; executor 'never' rules cannot be lowered.",
+      "additionalProperties": {"enum": ["act", "act_and_tell", "wait_for_owner", "never"]}
+    },
+    "rules": {
+      "type": "array", "minItems": 10,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "text", "owner", "scope", "since"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^R[0-9]{1,3}$"},
+          "text": {"type": "string"},
+          "owner": {"type": "string"},
+          "scope": {"type": "string", "pattern": "^(business|product:[a-z0-9-]+|agent:[a-z0-9-]+)$"},
+          "since": {"type": "string"},
+          "enforced_by": {"type": "string", "description": "Code that enforces it"},
+          "params": {"type": "object"}
+        }
+      }
+    },
+    "lineage": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["version", "by", "why"],
+        "properties": {"version": {"type": "integer"}, "by": {"type": "string"}, "why": {"type": "string"},
+                       "date": {"type": "string"}}
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Player reports and scoring reveal causes and answers: keep everything here out of git
+# except this file and the public README.
+*
+!.gitignore
+!README.md

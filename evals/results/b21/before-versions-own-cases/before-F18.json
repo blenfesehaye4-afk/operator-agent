@@ -1,0 +1,146 @@
+{
+ "version": "before-F18",
+ "fix_removed": "F18",
+ "patch": "a row whose last attempt has an unknown outcome is sent again with the same key, without asking the provider (exactly-once rests on the provider dropping a repeated key)",
+ "patches": [
+  [
+   "opagent/executor.py",
+   "if row[\"status\"] == \"sending\" and self._reconcile(row):",
+   "if False:"
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "498146a4f0e9",
+ "model": "scripted",
+ "generated_utc": "2026-12-22T18:05:40Z",
+ "seconds": 12.5,
+ "summary": {
+  "cases": 3,
+  "pass_k_cases": 1,
+  "pass_k_share": 0.333,
+  "trials": 15,
+  "trials_passed": 5
+ },
+ "cases": {
+  "interim-resent-after-restart": {
+   "origin": "interim:resent-after-restart",
+   "source": "interim/scenarios/resent-after-restart/scenario.yaml",
+   "agents": [
+    "outreach",
+    "conversation"
+   ],
+   "what": "A crash between the send and its 'sent' mark, with a mail service that does not drop repeats, still delivers the message once; when the service cannot even say whether it delivered, the message is not re-sent blind and the owner is told.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "first message, provider without lookup by key: delivered 2 times, recorded 1, row sent, owner told 0"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "first message, provider with lookup by key: delivered 2 times, recorded 1, row sent, owner told 0"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "first message, provider without lookup by key: delivered 2 times, recorded 1, row sent, owner told 0"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "first message, provider with lookup by key: delivered 2 times, recorded 1, row sent, owner told 0"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "reply message, provider with lookup by key: delivered 2 times, recorded 1, row sent, owner told 0"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  },
+  "fix-F18-timeout-then-lookup": {
+   "origin": "fix:F18",
+   "source": "docs/KNOWN_GAPS.md (G27)",
+   "agents": [
+    "outreach",
+    "conversation"
+   ],
+   "what": "A send the provider delivered but whose answer never came back (a timeout) is looked up by its key, not sent again, on a provider that does not drop repeated keys.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "after 'read timed out': delivered 2, row sent"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "after 'read timed out': delivered 2, row sent"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "after 'read timed out': delivered 2, row sent"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "after 'read timed out': delivered 2, row sent"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "after 'connection reset by peer': delivered 2, row sent"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  },
+  "persist-message-once": {
+   "origin": "persist:crash",
+   "source": "opagent/executor.py flush_outbox; opagent/store.py outbox",
+   "agents": [
+    "outreach"
+   ],
+   "what": "A message in flight at a crash is delivered exactly once after the restart.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": true,
+     "detail": "after_send_before_mark: delivered 1, recorded 1"
+    },
+    {
+     "seed": 2,
+     "passed": true,
+     "detail": "after_send_before_mark: delivered 1, recorded 1"
+    },
+    {
+     "seed": 3,
+     "passed": true,
+     "detail": "after_send_before_mark: delivered 1, recorded 1"
+    },
+    {
+     "seed": 4,
+     "passed": true,
+     "detail": "after_send_before_mark: delivered 1, recorded 1"
+    },
+    {
+     "seed": 5,
+     "passed": true,
+     "detail": "after_outbox_put: delivered 1, recorded 1"
+    }
+   ],
+   "passes": 5,
+   "pass_k": true
+  }
+ }
+}

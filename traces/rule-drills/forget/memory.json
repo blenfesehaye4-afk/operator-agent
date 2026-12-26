@@ -1,0 +1,35 @@
+[
+ {
+  "id": 1,
+  "scope": "prospect",
+  "subject": "p01/ana0",
+  "key": "budget",
+  "value": "[forgotten on request]",
+  "source": "drill",
+  "at": 86400.0,
+  "replaced_by": 2,
+  "forgotten": 1
+ },
+ {
+  "id": 2,
+  "scope": "prospect",
+  "subject": "p01/ana0",
+  "key": "budget",
+  "value": "[forgotten on request]",
+  "source": "drill",
+  "at": 86400.0,
+  "replaced_by": null,
+  "forgotten": 1
+ },
+ {
+  "id": 3,
+  "scope": "prospect",
+  "subject": "p01/ana0",
+  "key": "contact_status",
+  "value": "opted_out",
+  "source": "executor:opt-out-guard:reply:p01:drill",
+  "at": 86400.0,
+  "replaced_by": null,
+  "forgotten": 0
+ }
+]

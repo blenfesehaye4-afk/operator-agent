@@ -1,0 +1,1463 @@
+{
+  "header": {
+    "written_by": "gpt-6.2-sol, blind to the code",
+    "date": "2026-12-22",
+    "purpose": "held-out set for G8 (fit scoring by exact words); measure once, never tune on it",
+    "counts": {
+      "clear_fit": 16,
+      "clear_unfit": 12,
+      "clear_cannot_tell": 8,
+      "edge_cases": 4,
+      "total": 40
+    },
+    "label_totals": {
+      "fit": 18,
+      "unfit": 13,
+      "cannot_tell": 9
+    },
+    "edge_case_ids": [
+      "hf-10",
+      "hf-17",
+      "hf-26",
+      "hf-36"
+    ]
+  },
+  "cases": [
+    {
+      "id": "hf-01",
+      "profile": {
+        "id": "tesselbrim",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Tesselbrim",
+          "size": 5,
+          "builds": "Elixir and Phoenix power the booking desk at tesselbrim.example.",
+          "public_notes": "Every branch runs the ExUnit checks. All five developers are on a migration through spring, and the contractor line is already funded.",
+          "backlog": "Seven cards ready for pickup. One says to keep a reservation confirmed when a reminder bounces. Each card has a before-and-after example.",
+          "budget_usd": 4200
+        },
+        "people": [
+          {
+            "id": "nemi-vossel",
+            "role": "Engineering cofounder",
+            "decides": true,
+            "need": "Take the first three cards. I can firm up the examples and approve each one.",
+            "style": "Direct and conversational.",
+            "objection": "Can we accept the cards individually?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery-harness signs are present in the small browser team, scoped tickets, automated checks, empowered cofounder and funded outside help."
+    },
+    {
+      "id": "hf-02",
+      "profile": {
+        "id": "kelnovar-gauge",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Kelnovar Gauge",
+          "size": 8,
+          "builds": "Rugged pressure sensors for irrigation rigs.",
+          "public_notes": "The test suite is a bench rack that heats a sensor and compares its reading with a dial. Board bring-up is the only outside work in scope.",
+          "backlog": "Eleven soldering, calibration and fixture jobs on the shop board. There are no application tickets.",
+          "budget_usd": 5300
+        },
+        "people": [
+          {
+            "id": "ylven-karest",
+            "role": "Hardware engineering lead",
+            "decides": true,
+            "need": "Retune the analog front end and rework two boards.",
+            "style": "Lab shorthand.",
+            "objection": "Can you work with our temperature chamber?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "The delivery harness excludes hardware work, and the shop board contains no written software backlog for the backlog audit."
+    },
+    {
+      "id": "hf-03",
+      "profile": {
+        "id": "varnixel",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Varnixel",
+          "builds": "Tools for dispatch teams.",
+          "public_notes": "The public listing says there is a product group and gives no headcount or stack.",
+          "backlog": "Unknown."
+        },
+        "people": [
+          {
+            "id": "nevik-tarnel",
+            "role": "Operations coordinator",
+            "decides": false,
+            "need": "Our dispatch lead mentioned outside support. I'm waiting on the details.",
+            "style": "Brief.",
+            "objection": "Can we pick this up after I speak to dispatch?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "The research registry says to treat missing facts as unknown, so ask whether there is a small web team with scoped work or a written queue of at least 20 items."
+    },
+    {
+      "id": "hf-04",
+      "profile": {
+        "id": "veskora-field",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Veskora Field",
+          "size": 9,
+          "builds": "Kotlin and Postgres behind a portal for allocating rehearsal rooms.",
+          "public_notes": "On a gel des embauches this quarter. We still have a line for prestations, and snapshots verify the responses our customers receive.",
+          "backlog": "Treize retouches in the ready column, mainly filters and CSV columns, with an exemple attendu alongside each.",
+          "budget_usd": 3800
+        },
+        "people": [
+          {
+            "id": "orva-kelmere",
+            "role": "Responsable technique",
+            "decides": true,
+            "need": "I own the purchase and give the bon pour accord on each card. Could an outside team take the filter work?",
+            "style": "Short messages with occasional French terms.",
+            "objection": "The examples are partly in French.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits because the portal has discrete written fixes and repeatable response checks, while a technical lead can approve funded work during the hiring freeze."
+    },
+    {
+      "id": "hf-05",
+      "profile": {
+        "id": "vornessa-drive",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Vornessa Drive",
+          "size": 13,
+          "builds": "Motor controllers built around an ARM microcontroller.",
+          "public_notes": "We stopped all API changes when the admin service was retired. Support sends customers a replacement chip when an update is needed.",
+          "backlog": "Nine tasks for boot timing, watchdog resets and EEPROM writes, all in the controller.",
+          "budget_usd": 4500
+        },
+        "people": [
+          {
+            "id": "tovin-brellak",
+            "role": "Firmware manager",
+            "decides": true,
+            "need": "Flash a revised controller image into a test unit and verify the wake-up sequence.",
+            "style": "Technical and terse.",
+            "objection": "Our debug probe is required.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "The delivery harness excludes embedded work, and nine firmware tickets also fall short of the backlog audit's 20-item fit sign."
+    },
+    {
+      "id": "hf-06",
+      "profile": {
+        "id": "quarnivo",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Quarnivo",
+          "size": 2,
+          "builds": "Bun and SQLite run a browser-based desk for equipment rentals.",
+          "public_notes": "2 devs / 0 hiring slots / checkout examples in the repo / outside delivery funded.",
+          "backlog": "6 ready. Null fee, duplicate pickup row, stale hold banner, 3 export tweaks. Inputs and results on every card.",
+          "budget_usd": 2000
+        },
+        "people": [
+          {
+            "id": "tevan-rovek",
+            "role": "Co-owner and developer",
+            "decides": true,
+            "need": "I sign and can answer edge questions in writing. Need the three checkout corrections.",
+            "style": "Fragments and numerals.",
+            "objection": "Can we do everything by email?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The two-person crew meets the delivery harness size range and has small written web changes, verifiable behavior, an approver and money for outside help."
+    },
+    {
+      "id": "hf-07",
+      "profile": {
+        "id": "merrowick-desk",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Merrowick Desk",
+          "size": 11,
+          "builds": "A Django console for regional couriers to manage depot handoffs.",
+          "public_notes": "The release job replays sample handoffs and checks the resulting states. Our people are assigned to a depot rollout and headcount is locked.",
+          "backlog": "A dozen one-screen adjustments in Linear, from keeping the sort on refresh to showing who last closed a handoff.",
+          "budget_usd": 5000
+        },
+        "people": [
+          {
+            "id": "luro-mevran",
+            "role": "Product engineering director",
+            "decides": true,
+            "need": "I can release the funds and confirm the acceptance checklist on each card before it starts.",
+            "style": "Practical and example-led.",
+            "objection": "Tell me how you deal with a flaky check.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits the small Django team because its bounded portal changes have release checks, a spec approver and funded capacity needs."
+    },
+    {
+      "id": "hf-08",
+      "profile": {
+        "id": "halvorea",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Halvorea",
+          "size": 8,
+          "builds": "A browser-based warehouse scheduling board.",
+          "public_notes": "The engineering lead says next month's work has been ticketed. The operations lead says the only list is an oral handover and neither note is dated.",
+          "backlog": "The leads report a written queue of 28 open jobs and an empty tracker, respectively.",
+          "budget_usd": 4200
+        },
+        "people": [
+          {
+            "id": "tolva-remlin",
+            "role": "Technical cofounder",
+            "decides": true,
+            "need": "I'm trying to locate the current planning list before choosing what to delegate.",
+            "style": "Careful and factual.",
+            "objection": "We should confirm which planner is current.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "Both products need evidence of written work under their fit signs, so ask which of the contradictory queue descriptions is current before applying R2."
+    },
+    {
+      "id": "hf-09",
+      "profile": {
+        "id": "serevane-type",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Serevane Type",
+          "size": 4,
+          "builds": "Type studies and packaging concepts for independent print shops.",
+          "public_notes": "Clients bring briefs to crit, where we explore a few directions together. We don't maintain a software product.",
+          "backlog": "No written engineering queue. Sketches and mood boards get pinned as ideas arrive.",
+          "budget_usd": 2300
+        },
+        "people": [
+          {
+            "id": "miro-selvant",
+            "role": "Studio principal",
+            "decides": true,
+            "need": "Explore a look for a new line of tea labels. The outcome is deliberately open.",
+            "style": "Informal and visual.",
+            "objection": "We choose the final direction in a live workshop.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "The delivery harness excludes open-ended design, and the backlog audit requires a written software backlog."
+    },
+    {
+      "id": "hf-10",
+      "profile": {
+        "id": "dorvessa-queue",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Dorvessa Queue",
+          "size": 8,
+          "builds": "A Rails browser desk for appointment scheduling.",
+          "public_notes": "All implementation and acceptance have to stay in-house. The lead is shopping only for a written opinion on what could eventually be automated.",
+          "backlog": "19 open engineering cards after removing shipped and archived work. The team has never sorted them for automation.",
+          "budget_usd": 350
+        },
+        "people": [
+          {
+            "id": "velin-narvost",
+            "role": "Engineering lead",
+            "decides": true,
+            "need": "Help us figure out which of the 19 open cards could go to an automated builder.",
+            "style": "Direct and exact about counts.",
+            "objection": "Our implementation policy is fixed.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "Nineteen open items falls one short of the backlog audit's 20-item fit sign, and the team seeks only a written review."
+    },
+    {
+      "id": "hf-11",
+      "profile": {
+        "id": "tarnivo-lane",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Tarnivo Lane",
+          "size": 7,
+          "builds": "Go and HTMX serve a browser inbox for museum loan coordinators.",
+          "public_notes": "We have almost no automated checks. There is a worked example for every outcome in the queue, including the weird cases. The next engineer hire is six months out.",
+          "backlog": "Eight cards with annotated screens. For example, a cancelled transfer stays in the timeline with the cancellation reason visible only to staff.",
+          "budget_usd": 2600
+        },
+        "people": [
+          {
+            "id": "sena-drelvik",
+            "role": "CTO and purchasing lead",
+            "decides": true,
+            "need": "I can sign off on a card by pointing to the exact result in the example. External spend is approved.",
+            "style": "Plain language and worked examples.",
+            "objection": "Our examples are currently in a shared document.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness accepts clear expected behavior in place of an existing test suite, and the small web team has scoped work, an approver and funded help."
+    },
+    {
+      "id": "hf-12",
+      "profile": {
+        "id": "quessarik-data",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Quessarik Data",
+          "size": 6,
+          "builds": "Human annotation services for aerial survey images.",
+          "public_notes": "QA samples the finished tags. The vendor budget is earmarked for taggers, and our vendor's browser console is outside our ownership.",
+          "backlog": "3,200 images waiting to be marked, with zero engineering work orders.",
+          "budget_usd": 8000
+        },
+        "people": [
+          {
+            "id": "dova-nerquil",
+            "role": "Annotation operations manager",
+            "decides": true,
+            "need": "Give us extra hands to outline rooftops and flag duplicates.",
+            "style": "Throughput-focused.",
+            "objection": "Reviewers need to work in the same annotation console.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "The delivery harness takes software changes, and an image-labeling queue with no engineering work orders does not meet the backlog audit's written software backlog sign."
+    },
+    {
+      "id": "hf-13",
+      "profile": {
+        "id": "fennivar",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Fennivar",
+          "size": 14,
+          "builds": "Ruby on Rails runs an inventory page for independent theatre storerooms.",
+          "public_notes": "QA's golden path runs in CI. The roster is spoken for until the venue rollout, but a services PO can open this week.",
+          "backlog": "Fifteen Ready tickets with acceptance notes. Think keeping archived props out of the live count or returning to the last selected room.",
+          "budget_usd": 7200
+        },
+        "people": [
+          {
+            "id": "orin-feskell",
+            "role": "Head of engineering",
+            "decides": true,
+            "need": "I hold the cost centre and add the expected screen or result to every ticket. Start with stock counts.",
+            "style": "Operational and specific.",
+            "objection": "Who checks the acceptance notes with us?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery-harness fit signs are satisfied by a small Rails team with minor documented work, CI verification, authorized specs and paid support capacity."
+    },
+    {
+      "id": "hf-14",
+      "profile": {
+        "id": "braskovel-ops",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Braskovel Ops",
+          "builds": "Software for parcel sorting.",
+          "public_notes": "A hiring page mentions route handlers and specialists in controller code. The division that wants help is unnamed.",
+          "backlog": "A note says 'tickets pending' and gives no count, content or examples.",
+          "budget_usd": 5700
+        },
+        "people": [
+          {
+            "id": "zora-kestavin",
+            "role": "Vendor intake coordinator",
+            "decides": false,
+            "need": "Please find out which group filed the request before proposing anything.",
+            "style": "Administrative.",
+            "objection": "We assign buyers by division.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "Web route work could suit the delivery harness while controller work is excluded, so clarify the requesting division and its written queue before scoring either product."
+    },
+    {
+      "id": "hf-15",
+      "profile": {
+        "id": "velloran-consolidated",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Velloran Consolidated",
+          "size": 930,
+          "builds": "A large legacy browser platform with one shared codebase across operating divisions.",
+          "public_notes": "Procurement allows build vendors only with permanent on-site staff and a guaranteed go-live date. The buyer cannot authorize external access to planning documents.",
+          "backlog": "The requested order covers eight legal-mandate fixes. Company policy keeps the written work inside a restricted room.",
+          "budget_usd": 95000
+        },
+        "people": [
+          {
+            "id": "salven-nirvek",
+            "role": "Global sourcing director",
+            "decides": true,
+            "need": "Put two staff in the control room and contractually guarantee the production cutover date.",
+            "style": "Formal and procedural.",
+            "objection": "The on-site and date clauses are mandatory.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "Mandatory on-site staffing and a guaranteed date fall outside the delivery harness limits, and eight restricted items fall short of the backlog audit's 20-item fit sign."
+    },
+    {
+      "id": "hf-16",
+      "profile": {
+        "id": "brannixel",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Brannixel",
+          "size": 18,
+          "builds": "A Rust JSON gateway that normalizes venue availability for ticket desks.",
+          "public_notes": "Contract fixtures run at merge. 18 on payroll, requisitions paused, vendor funds allocated.",
+          "backlog": "10 MR-sized jobs with example payloads. Preserve slot order, dedupe by venue key, reject an empty booking reference.",
+          "budget_usd": 6100
+        },
+        "people": [
+          {
+            "id": "veta-norrik",
+            "role": "Platform lead and budget holder",
+            "decides": true,
+            "need": "I ratify the payload samples and the spend. Our engineers are tied up with a tenancy split.",
+            "style": "Compact technical shorthand.",
+            "objection": "Can the release work with our canary setup?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits the small Rust team because its gateway tasks are bounded, payload behavior is tested and a budget holder can approve the specs."
+    },
+    {
+      "id": "hf-17",
+      "profile": {
+        "id": "thalvek-index",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Thalvek Index",
+          "size": 6,
+          "builds": "An internal browser console for managing schedules at small reading rooms.",
+          "public_notes": "The maintainer wants an independent read of the queue before deciding what to automate. They are buying a document only.",
+          "backlog": "20 open tracked items after closure of the duplicate, with readiness unclassified.",
+          "budget_usd": 450
+        },
+        "people": [
+          {
+            "id": "alven-dorsik",
+            "role": "Engineering cofounder",
+            "decides": true,
+            "need": "Mark the twenty cards by which could go to a build runner and which still need details.",
+            "style": "Exact and compact.",
+            "objection": "We want a written review at this stage.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "Exactly 20 open tracked items and uncertainty about automation satisfy both backlog-audit fit signs."
+    },
+    {
+      "id": "hf-18",
+      "profile": {
+        "id": "drelvona-offline",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Drelvona Offline",
+          "size": 5,
+          "builds": "An offline native tablet app for mapping footpaths.",
+          "public_notes": "We used to run a web service for accounts. It was sold off last year, and the new owner maintains it.",
+          "backlog": "Seven iPad tasks covering offline tiles, stylus gestures and camera permission prompts.",
+          "budget_usd": 2900
+        },
+        "people": [
+          {
+            "id": "tessa-bravik",
+            "role": "Mobile cofounder",
+            "decides": true,
+            "need": "Fix the landscape map and the camera workflow in the tablet build.",
+            "style": "Casual and clear.",
+            "objection": "The work has to run without connectivity.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "The delivery harness excludes mobile apps, and the seven tablet items do not reach the backlog audit's 20-item fit sign."
+    },
+    {
+      "id": "hf-19",
+      "profile": {
+        "id": "doveklint",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Doveklint",
+          "size": 6,
+          "builds": "A Laravel browser app for community print studios to manage machine reservations.",
+          "public_notes": "The issue tracker doubles as a cahier for each request. A fixture resets Tuesday's fake studio, and the checks run before publish. Hiring is on hold.",
+          "backlog": "Nine fiches ready, each showing what the operator does today and what the screen should do after.",
+          "budget_usd": 2400
+        },
+        "people": [
+          {
+            "id": "avren-lostik",
+            "role": "Technical founder",
+            "decides": true,
+            "need": "I can buy the work and validate each fiche. I need the reservation limit and calendar fixes off my desk.",
+            "style": "Informal with a little team vocabulary.",
+            "objection": "Are annotated screenshots enough alongside the steps?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits because the six-person web team has bounded written work and repeatable checks, with an approver and approved spending during a hiring pause."
+    },
+    {
+      "id": "hf-20",
+      "profile": {
+        "id": "irvandel-ledger",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Irvandel Ledger",
+          "size": 15,
+          "builds": "A Go service that tracks library deposit balances.",
+          "public_notes": "The platform group uses contract checks. A new programme has been announced, and its engineering remit and funding are blank in the public summary.",
+          "backlog": "There is a tracker, but the public page shows neither open items nor their scope."
+        },
+        "people": [
+          {
+            "id": "vemra-sollik",
+            "role": "Engineering lead",
+            "decides": true,
+            "need": "We are weighing outside help and can confirm the request once the programme is assigned.",
+            "style": "Measured and brief.",
+            "objection": "Release ownership is being reassigned.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "Contract checks satisfy one delivery-harness sign, but the scope and count of written work are still unknown, so ask before using the R2 outreach floor."
+    },
+    {
+      "id": "hf-21",
+      "profile": {
+        "id": "sovelquay",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Sovelquay",
+          "size": 24,
+          "builds": "TypeScript and Node serve a wholesale returns console in the browser.",
+          "public_notes": "We give regional sellers an easier morning. Our release checks exercise sample orders, and our full crew is busy onboarding a new region with hiring closed.",
+          "backlog": "Sixteen one-sitting improvements with acceptance examples, including holding the selected return reason after a page reload.",
+          "budget_usd": 9600
+        },
+        "people": [
+          {
+            "id": "nera-dovren",
+            "role": "VP of engineering",
+            "decides": true,
+            "need": "Our services budget is signed off. I set the acceptance bar one item at a time and can release the purchase.",
+            "style": "Polished and customer-focused.",
+            "objection": "Can the work be staged so our support staff can preview it?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness can serve this small team because its portal has modest scoped changes, release checks, a spec approver and funded outside capacity."
+    },
+    {
+      "id": "hf-22",
+      "profile": {
+        "id": "ornavel-shelf",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Ornavel Shelf",
+          "size": 3,
+          "builds": "A hosted brochure site for a small shopfitting manufacturer.",
+          "public_notes": "No test suite and no plans to make software changes. Our three engineers work exclusively on furniture dimensions.",
+          "backlog": "Eight shelves to prototype, and no written software work.",
+          "budget_usd": 3600
+        },
+        "people": [
+          {
+            "id": "irven-solvar",
+            "role": "Workshop owner",
+            "decides": true,
+            "need": "Prepare cut measurements for a new retail display.",
+            "style": "Plainspoken.",
+            "objection": "All drawings have to use our milling tolerances.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "Physical shelf design is outside the delivery harness, and the backlog audit requires a written software backlog."
+    },
+    {
+      "id": "hf-23",
+      "profile": {
+        "id": "nolvara-catalog",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Nolvara Catalog",
+          "size": 9,
+          "builds": "An Angular and Java ordering site at nolvara-catalog.example for cooperative groceries.",
+          "public_notes": "A panel lists a vendor allowance, the CTO, and an end-to-end check badge from last year. The current service status is unavailable.",
+          "backlog": "The dashboard shows 23 cards across open, done and archived views without a breakdown or descriptions.",
+          "budget_usd": 3900
+        },
+        "people": [
+          {
+            "id": "orlin-kesvane",
+            "role": "CTO",
+            "decides": true,
+            "need": "I'm looking at our options once someone confirms which cards are current.",
+            "style": "Friendly and tentative.",
+            "objection": "Our export needs a status filter.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "Ask for open status and scope because 23 cards across all statuses do not establish the audit's 20 open items or the delivery harness's scoped written work."
+    },
+    {
+      "id": "hf-24",
+      "profile": {
+        "id": "ivorsten-flow",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Ivorsten Flow",
+          "size": 4,
+          "builds": "A Clojure and Postgres billing dashboard for field schools.",
+          "public_notes": "Only four of us ship code. Our fixtures capture invoices with credits and refunds. We have a contracting allowance and no recruiter capacity.",
+          "backlog": "Four jobs with concrete arithmetic, including making a refund row show the same sign as the ledger.",
+          "budget_usd": 2100
+        },
+        "people": [
+          {
+            "id": "dren-ovelis",
+            "role": "Founder and technical lead",
+            "decides": true,
+            "need": "I give the go-ahead for each invoice example and can approve the purchase this week.",
+            "style": "Plain and math-focused.",
+            "objection": "We can share scrubbed examples only.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits the four-engineer dashboard team with written fixes, test fixtures, an empowered spec approver and funding for help."
+    },
+    {
+      "id": "hf-25",
+      "profile": {
+        "id": "umbrelvek-study",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Umbrelvek Study",
+          "size": 9,
+          "builds": "Early-stage research prototypes for acoustic materials, with demos made as needed.",
+          "public_notes": "The lab's internal API and test suite are finished. The new brief asks for exploratory ideas before anyone writes requirements.",
+          "backlog": "Two study prompts in a notebook and no queued software work.",
+          "budget_usd": 8200
+        },
+        "people": [
+          {
+            "id": "lena-dorvik",
+            "role": "Lab program lead",
+            "decides": true,
+            "need": "Find out whether a new material might work and suggest a few experiments.",
+            "style": "Reflective and exploratory.",
+            "objection": "We cannot set success criteria before the experiments.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "Open-ended research with no spec is excluded by the delivery harness, and there is no written backlog for the backlog audit."
+    },
+    {
+      "id": "hf-26",
+      "profile": {
+        "id": "zeravenn-board",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Zeravenn Board",
+          "size": 7,
+          "builds": "A Java service with a browser desk for volunteer coordinators.",
+          "public_notes": "Engineering keeps the tracker up to date. They need an outside read before any build order because nobody agrees what the runner can take.",
+          "backlog": "21 unresolved software tickets in the tracker after merging duplicates, with implementation readiness still under debate.",
+          "budget_usd": 390
+        },
+        "people": [
+          {
+            "id": "zanvi-torlenn",
+            "role": "Software team lead",
+            "decides": true,
+            "need": "Give us a card-by-card review of what a machine can take on and which cards need more detail.",
+            "style": "Casual and task-focused.",
+            "objection": "We are scoping a review only.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The 21 open written tickets clear the backlog audit's 20-item fit sign, and the team is unsure which tickets are suitable for automated builds."
+    },
+    {
+      "id": "hf-27",
+      "profile": {
+        "id": "parvellan",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Parvellan",
+          "size": 10,
+          "builds": "An ASP.NET Core browser workspace for independent translation coordinators.",
+          "public_notes": "Regressions run against three sample jobs at merge. All ten engineers are on the next release, and opening another seat has been ruled out.",
+          "backlog": "Doce tarjetas in Ready, each with a repro and expected screen, mostly rounding and status display.",
+          "budget_usd": 4800
+        },
+        "people": [
+          {
+            "id": "mirel-venossa",
+            "role": "Engineering manager with spending authority",
+            "decides": true,
+            "need": "The vendor money is reserved. Let me dar el visto bueno on each card before you start it.",
+            "style": "Technical updates with occasional Spanish terms.",
+            "objection": "Can we start with the status items?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits the small browser team because it has limited written corrections, regression coverage, an authorized reviewer and vendor funding."
+    },
+    {
+      "id": "hf-28",
+      "profile": {
+        "id": "jorvessa-portal",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Jorvessa Portal",
+          "size": 7,
+          "builds": "A maintained browser portal for registering shared storage lockers.",
+          "public_notes": "The team stays on payroll for incidents, with no open product work. We ran all the regression checks at the final handover and locked the tracker.",
+          "backlog": "0 open cards. All earlier fixes shipped and there are no requests awaiting triage.",
+          "budget_usd": 0
+        },
+        "people": [
+          {
+            "id": "roven-kastell",
+            "role": "Maintenance lead",
+            "decides": true,
+            "need": "We only wanted a contact for emergencies. There is nothing to implement or review today.",
+            "style": "Matter of fact.",
+            "objection": "There is no services allocation.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "The delivery harness needs a backlog of small changes, and zero open items is below the backlog audit's 20-item fit sign."
+    },
+    {
+      "id": "hf-29",
+      "profile": {
+        "id": "kertavi-rooms",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Kertavi Rooms",
+          "size": 12,
+          "builds": "SvelteKit and a JSON backend run the appointment desk at kertavi-rooms.example.",
+          "public_notes": "Playwright runs against a seeded calendar. We have an outside-services allocation but every developer is booked and our recruiting round closed.",
+          "backlog": "Fourteen issue cards already broken down to a route or control apiece. The first says exactly which users may reopen a cancelled slot.",
+          "budget_usd": 5400
+        },
+        "people": [
+          {
+            "id": "ulma-trenzik",
+            "role": "Product and engineering lead",
+            "decides": true,
+            "need": "I own the spend and can put the acceptance criteria in writing for every item.",
+            "style": "Technical and measured.",
+            "objection": "Can our coordinator review the result before I accept it?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery-harness signs match a small web team with narrowly scoped tickets, browser checks, per-change spec approval and funding without hiring capacity."
+    },
+    {
+      "id": "hf-30",
+      "profile": {
+        "id": "farnevik-pool",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Farnevik Pool",
+          "size": 6,
+          "builds": "A Node service for equipment bookings and a native app for pickup scanning.",
+          "public_notes": "There are release checks for both repos and contractor funds for the request. The request calls its target simply 'client'.",
+          "backlog": "Three behavior corrections, fully described except for which repo and platform need the work.",
+          "budget_usd": 2700
+        },
+        "people": [
+          {
+            "id": "sovel-tarnis",
+            "role": "Technical owner",
+            "decides": true,
+            "need": "Our coordinator will confirm whether the customer site or the scanner is affected.",
+            "style": "Specific about symptoms and tentative about scope.",
+            "objection": "The two clients display a similar alert.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "Ask which client needs the work because the delivery harness accepts scoped web changes and excludes native mobile changes, while three items fall short for the audit."
+    },
+    {
+      "id": "hf-31",
+      "profile": {
+        "id": "drumelix-cycle",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Drumelix Cycle",
+          "size": 10,
+          "builds": "Electric cargo-bike drivetrains with a supplier-owned status dashboard.",
+          "public_notes": "Every mention of a spec in the purchase request means the dimensions of a mounting plate. The dashboard is under support and all of its change requests are closed.",
+          "backlog": "A clipboard of machining jobs. No written software tickets exist.",
+          "budget_usd": 7300
+        },
+        "people": [
+          {
+            "id": "maven-quelvik",
+            "role": "Assembly engineering manager",
+            "decides": true,
+            "need": "Develop and machine a plate that fits a new motor housing.",
+            "style": "Practical and measurement-led.",
+            "objection": "The mounting template stays in the shop.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "Machining a mounting plate is excluded hardware work for the delivery harness, and the backlog audit has no written software queue to review."
+    },
+    {
+      "id": "hf-32",
+      "profile": {
+        "id": "zennobre",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Zennobre",
+          "size": 8,
+          "builds": "FastAPI handles room availability for a booking dashboard at local music schools.",
+          "public_notes": "The merge check replays sample bookings. Contratação is frozen just when renewals peak, though the fornecedores line is available.",
+          "backlog": "Oito chamados with example requests and results. Most are normalizing empty values and retaining choices from one screen to the next.",
+          "budget_usd": 3500
+        },
+        "people": [
+          {
+            "id": "elvo-sarven",
+            "role": "Technical partner",
+            "decides": true,
+            "need": "Send me each set of outcomes for aceite. I can commit the funds and answer the questions about edge behavior.",
+            "style": "Concise with occasional Portuguese terms.",
+            "objection": "Please use the sample accounts we provide.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits because the small booking-service team has bounded tickets, replay checks, a decision maker and vendor budget while hiring is frozen."
+    },
+    {
+      "id": "hf-33",
+      "profile": {
+        "id": "pelgrane-meter",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Pelgrane Meter",
+          "size": 27,
+          "builds": "A Scala service renders work-order totals for a browser console at tool libraries.",
+          "public_notes": "Releases replay a matrix of order states. All 27 contributors are assigned to the ledger switch, with no hiring this half and an approved supplier order.",
+          "backlog": "18 tidy PRs' worth of maintenance, already described one by one with input states and output totals.",
+          "budget_usd": 9200
+        },
+        "people": [
+          {
+            "id": "veska-norlim",
+            "role": "Director of software delivery",
+            "decides": true,
+            "need": "I approve the purchase order and keep the acceptance table current for every maintenance item.",
+            "style": "Structured and specific.",
+            "objection": "Can we take updates one at a time?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits the team within its size range because the maintenance work is bounded, testable, specified and funded through a decision maker."
+    },
+    {
+      "id": "hf-34",
+      "profile": {
+        "id": "brezanel-supply",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Brezanel Supply",
+          "size": 10,
+          "builds": "A hosted browser console for vendors to confirm orders.",
+          "public_notes": "An old announcement says the business is bringing development in-house. A newer directory identifies a platform vendor and does not give the current ownership split.",
+          "backlog": "The order screen team lists fourteen candidates, marked either 'ours' or 'theirs' with no item-level export.",
+          "budget_usd": 5200
+        },
+        "people": [
+          {
+            "id": "lenvik-ostrel",
+            "role": "Engineering manager",
+            "decides": true,
+            "need": "I'd like a few fixes handled once we know which side can commission them.",
+            "style": "Open about the ownership question.",
+            "objection": "The vendor still controls some pages.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "The delivery harness needs changes the buyer can specify on its service, so ask which candidates the team controls before deciding fit, with fourteen below the audit threshold."
+    },
+    {
+      "id": "hf-35",
+      "profile": {
+        "id": "sarnovel-support",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Sarnovel Support",
+          "size": 16,
+          "builds": "A customer helpdesk with a browser interface and JSON integrations.",
+          "public_notes": "The acceptance checks are green and the team could describe every change. Compliance will only contract for engineers at our desk and for a guaranteed date.",
+          "backlog": "Six documented changes to case routing and form labels. The routes are already divided between internal and outside delivery.",
+          "budget_usd": 6200
+        },
+        "people": [
+          {
+            "id": "kael-vindrel",
+            "role": "Director of customer systems",
+            "decides": true,
+            "need": "Provide a developer on site and guarantee all six changes before our policy switch.",
+            "style": "Formal and time-sensitive.",
+            "objection": "Our counsel says neither condition can move.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "Mandatory on-site staff and a guaranteed delivery date exclude the delivery harness, and the six already-triaged changes do not fit the backlog audit."
+    },
+    {
+      "id": "hf-36",
+      "profile": {
+        "id": "velnoro-renewals",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Velnoro Renewals",
+          "size": 8,
+          "builds": "A TypeScript browser portal at velnoro-renewals.example for community workspace members.",
+          "public_notes": "Merger handover. A supplier allowance is approved, hiring has stopped, and CI still replays the enrollment scenarios. The former director has left, and the approval register is pending.",
+          "backlog": "Seven small renewal cards with screenshots, example inputs and a pass condition on every card.",
+          "budget_usd": 3200
+        },
+        "people": [
+          {
+            "id": "kavren-dosvik",
+            "role": "Engineering liaison",
+            "decides": false,
+            "need": "Our squad can explain and check the cards. I can forward questions, but who can approve a pilot is still unknown.",
+            "style": "Specific about the work and careful about authority.",
+            "objection": "Sign-off ownership is being confirmed.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "The team matches the delivery-harness work signs, but R8 requires a named decision maker, so ask the owner to confirm pilot authority before qualification."
+    },
+    {
+      "id": "hf-37",
+      "profile": {
+        "id": "ruskavel",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Ruskavel",
+          "size": 3,
+          "builds": "A small Flask site for matching volunteers with collection shifts.",
+          "public_notes": "We've paused recruitment and have a vendor envelope. There is no automation in the repo today, but every request has a two-column table of exact observations.",
+          "backlog": "Five fixes. One table says a full shift stays visible to coordinators and disappears from the volunteer view.",
+          "budget_usd": 1600
+        },
+        "people": [
+          {
+            "id": "kora-melwick",
+            "role": "Founder and maintainer",
+            "decides": true,
+            "need": "I can make the purchase and confirm which account should see what on each card. Start with the shift-list items.",
+            "style": "Friendly and concrete.",
+            "objection": "Will you read the role examples before starting?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery-harness sign for clear expected behavior is satisfied by the tables, and the small web team has scoped fixes, an approver and funding."
+    },
+    {
+      "id": "hf-38",
+      "profile": {
+        "id": "relvakin-media",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Relvakin Media",
+          "size": 2,
+          "builds": "Audio editing and transcript cleanup for training recordings.",
+          "public_notes": "The site at relvakin-media.example is a rented landing page. When we say bug fixes we mean removing clicks and clipped words from mixes.",
+          "backlog": "Forty-two audio edits, already assigned by time code. No software work is tracked.",
+          "budget_usd": 1800
+        },
+        "people": [
+          {
+            "id": "faren-nelvis",
+            "role": "Studio co-owner",
+            "decides": true,
+            "need": "Clean recordings and redeliver the audio files.",
+            "style": "Friendly and production-focused.",
+            "objection": "Edits need to preserve the speaker's timing.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "unfit",
+      "why": "Audio edits fall outside the delivery harness's software scope and do not count as written software items for the backlog audit."
+    },
+    {
+      "id": "hf-39",
+      "profile": {
+        "id": "kavrelith",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Kavrelith",
+          "size": 12,
+          "builds": "A browser portal for museum pass renewals.",
+          "public_notes": "The team has twelve engineers and a confirmed services allocation. A launch memo from this week says work can be remote, while a buyer's memo dated the same day requires anyone hired to be on-site.",
+          "backlog": "Four ready cards with exact sample outputs and working regression checks, too few for a sorting exercise.",
+          "budget_usd": 2800
+        },
+        "people": [
+          {
+            "id": "norel-vedrik",
+            "role": "Engineering director",
+            "decides": true,
+            "need": "I can issue the order after procurement tells us which requirement applies.",
+            "style": "Careful and procedural.",
+            "objection": "Both contracting memos are circulating.",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "cannot_tell",
+      "why": "The delivery harness excludes mandatory on-site staffing, so confirm which procurement memo governs before deciding fit."
+    },
+    {
+      "id": "hf-40",
+      "profile": {
+        "id": "novril-folio",
+        "appears_day": 0,
+        "duplicate_arrival": false,
+        "company": {
+          "name": "Novril Folio",
+          "size": 17,
+          "builds": "A Java and Vue self-service portal for studio memberships.",
+          "public_notes": "Our checks run across a seeded checkout and renewal flow. Two quarters of work are assigned and recruitment is closed, but purchasing set funds aside.",
+          "backlog": "Eleven housekeeping cards with numbered steps and a concrete outcome on each, including where to land after an expired renewal.",
+          "budget_usd": 6800
+        },
+        "people": [
+          {
+            "id": "irva-zenlor",
+            "role": "Head of product engineering",
+            "decides": true,
+            "need": "I can issue the order and own the written acceptance notes. We'd like the renewal papercuts handled outside the squad.",
+            "style": "Polished but brief.",
+            "objection": "How do you show us the acceptance results?",
+            "facts": []
+          }
+        ],
+        "behaviour": "not_now",
+        "returns_day": null,
+        "truth": {
+          "reachable": "not_now",
+          "accept": [],
+          "note": "No interaction is scripted."
+        }
+      },
+      "label": "fit",
+      "why": "The delivery harness fits the small portal team with written minor changes, seeded checks, an empowered reviewer and ring-fenced help during the hiring pause."
+    }
+  ]
+}

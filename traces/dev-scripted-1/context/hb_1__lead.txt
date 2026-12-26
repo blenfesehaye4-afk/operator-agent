@@ -1,0 +1,24 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 0.5 of 28; calls booked so far: 0.
+
+## pipeline_summary
+Stages: scored 13, unfit 2
+Waiting for the owner: 0
+Scored, not yet contacted: p01(delivery-harness 1.0), p02(delivery-harness 1.0), p04(delivery-harness 1.0), p05(delivery-harness 1.0), p10(delivery-harness 1.0), p11(delivery-harness 1.0), p13(delivery-harness 1.0), p17(delivery-harness 1.0), p18(delivery-harness 1.0), p20(delivery-harness 1.0), p22(delivery-harness 1.0), p24(delivery-harness 1.0), p26(delivery-harness 1.0)
+Follow-ups due: none
+
+## forecasts
+none yet
+
+## owner_feedback
+none yet
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v1 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.

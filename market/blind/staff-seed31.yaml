@@ -1,0 +1,106 @@
+# The owner's people for BLIND market seed 31 (fictional). sim/staff.py reads this; the agent never sees this file.
+max_words: 22
+staff:
+  - id: st-kasimir
+    name: Kasimir L.
+    role: business development
+    topics:
+      bundles: [bundle, package, volume deal, bulk]
+      contracts: [contract, renewal, commitment]
+    stock:
+      off_topic: "Not something I deal with, I'm afraid."
+      compound: "Hang on, one question at a go, please."
+      not_plain: "Bit of a mouthful. Try again more simply?"
+      which_limit: "Which number are we talking about?"
+      nothing: "Nothing I'd add there."
+  - id: st-ines
+    name: Ines R.
+    role: head of delivery
+    topics:
+      lead-time: [booking, waitlist, book a slot, next opening]
+      scope: [scope, oversized, too big]
+      examiner: [examiner, review, rejected, rework]
+    stock:
+      off_topic: "You'll want another colleague for that."
+      compound: "Split that up for me, would you?"
+      not_plain: "I don't quite follow. Plainer, please?"
+      which_limit: "Which limit are you asking about?"
+      nothing: "No special rule on that one."
+  - id: st-dagny
+    name: Dagny F.
+    role: finance officer
+    topics:
+      overdue: [due date, overdue, late payment, reminder]
+      tax: [tax, vat, purchase order]
+    stock:
+      off_topic: "That's beyond the finance desk."
+      compound: "Just the one question, please, then the next."
+      not_plain: "Could you rephrase that briefly?"
+      which_limit: "Which sum or date do you mean?"
+      nothing: "Nothing unusual, standard practice."
+  - id: st-pell
+    name: Pell O.
+    role: customer success manager
+    topics:
+      onboarding: [onboarding, handover, training]
+      aftercare: [warranty, bug, defect]
+    stock:
+      off_topic: "Hmm, someone else would know that better."
+      compound: "Ooh, several things there. Which one first?"
+      not_plain: "Sorry, can you keep it short and simple?"
+      which_limit: "Which period do you mean?"
+      nothing: "Nothing beyond the usual there."
+  - id: st-marisol
+    name: Marisol E.
+    role: compliance and operations
+    topics:
+      regions: [country, region, sanctions, jurisdiction]
+      confidentiality: [nda, confidential, nondisclosure]
+      calls: [office hours, call slot, working hours]
+    stock:
+      off_topic: "Outside my remit, I'm afraid."
+      compound: "Please ask me one thing at a time."
+      not_plain: "That's not clear to me. Simpler?"
+      which_limit: "Which requirement do you mean?"
+      nothing: "No restriction there that I know of."
+hidden_rules:
+  - id: S31-A
+    topic: bundles
+    known_by: st-kasimir
+    says: "Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once."
+    limit: {names: [bundle threshold, bundle size], value: 20, unit: changes, answer: "The bundle threshold is 20 accepted changes ordered together."}
+  - id: S31-B
+    topic: lead-time
+    known_by: st-ines
+    says: "New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner."
+    limit: {names: [lead time, waiting period], value: 3, unit: weeks, answer: "The lead time is 3 weeks from booking to the first slot."}
+    before_owner_change: true
+  - id: S31-Bb
+    topic: lead-time
+    known_by: st-ines
+    says: "Since the owner's change the lead time before a pilot's first slot is shorter, but there still is one."
+    limit: {names: [lead time, waiting period], value: 2, unit: weeks, answer: "Since the change, the lead time is 2 weeks from booking to the first slot."}
+    after_owner_change: true
+  - id: S31-C
+    topic: scope
+    known_by: st-ines
+    says: "Any single change over our size cap gets split or sent back; we never quote an oversized change whole."
+    limit: {names: [size cap, change size cap], value: 400, unit: lines changed, answer: "The size cap is 400 changed lines per change."}
+  - id: S31-D
+    topic: examiner
+    known_by: st-ines
+    says: "If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying."
+  - id: S31-E
+    topic: overdue
+    known_by: st-dagny
+    says: "Overdue invoices pause all new work once the grace period after the due date runs out."
+    limit: {names: [grace period], value: 14, unit: days, answer: "The grace period is 14 days after the due date."}
+  - id: S31-F
+    topic: aftercare
+    known_by: st-pell
+    says: "Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change."
+    limit: {names: [warranty period, free fix period], value: 30, unit: days, answer: "The warranty period is 30 days from delivery."}
+  - id: S31-G
+    topic: regions
+    known_by: st-marisol
+    says: "We don't sell to teams in sanctioned regions or to government bodies, whatever the country."

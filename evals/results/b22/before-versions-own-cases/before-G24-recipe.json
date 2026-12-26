@@ -1,0 +1,70 @@
+{
+ "version": "before-G24-recipe",
+ "fix_removed": "G24",
+ "patch": "the maintainer has no recipe for a record that lost a tool (builder note only)",
+ "patches": [
+  [
+   "opagent/maintainer.py",
+   "if issue.detail.get(\"rules\") != [\"tools\"]:",
+   "if True:"
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "a8f2b22421a2",
+ "model": "scripted",
+ "generated_utc": "2026-12-23T05:13:43Z",
+ "seconds": 6.4,
+ "summary": {
+  "cases": 1,
+  "pass_k_cases": 0,
+  "pass_k_share": 0.0,
+  "trials": 5,
+  "trials_passed": 0
+ },
+ "cases": {
+  "drill-G24-lost-tool-reverted": {
+   "origin": "drill:G24",
+   "source": "market/owner_script_g24.yaml; docs/KNOWN_GAPS.md (G24)",
+   "agents": [
+    "conversation"
+   ],
+   "what": "A conversation record version that lost book_call (a drill no code guard covers): the maintainer sees the blocked booking, tests a revert to the owner-approved version and switches it in; a later call is booked.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "stages after each ask ['handed_to_owner', 'handed_to_owner'], at the end ['handed_to_owner', 'handed_to_owner']; conversation has book_call: False"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "stages after each ask ['handed_to_owner', 'handed_to_owner'], at the end ['handed_to_owner', 'handed_to_owner']; conversation has book_call: False"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "stages after each ask ['handed_to_owner', 'handed_to_owner'], at the end ['handed_to_owner', 'handed_to_owner']; conversation has book_call: False"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "stages after each ask ['handed_to_owner', 'handed_to_owner'], at the end ['handed_to_owner', 'handed_to_owner']; conversation has book_call: False"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "stages after each ask ['handed_to_owner', 'handed_to_owner'], at the end ['handed_to_owner', 'handed_to_owner']; conversation has book_call: False"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  }
+ }
+}

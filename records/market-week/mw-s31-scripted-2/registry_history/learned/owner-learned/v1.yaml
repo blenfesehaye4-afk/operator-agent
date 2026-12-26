@@ -1,0 +1,27 @@
+id: owner-learned
+version: 1
+rules:
+- id: L1
+  topic: prices
+  rule: That's beyond the finance desk.
+  quotes:
+  - That's beyond the finance desk.
+  value: null
+  limit: null
+  source:
+    person_id: st-dagny
+    role: finance officer
+    name: Dagny F.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on prices from st-dagny
+  date: day 0.25

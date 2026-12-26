@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rulekinds.schema.json",
+  "title": "Kinds of learned rule that code can check",
+  "description": "Each kind maps a learned owner rule (by its words and its number's unit) to one general check in opagent/learned.py, with the tier a send that breaks a confirmed rule gets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "kinds"],
+  "properties": {
+    "id": {"type": "string"},
+    "version": {"type": "integer", "minimum": 1},
+    "kinds": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "about", "match", "units", "check", "applies_to", "on_break"],
+      "properties": {
+        "id": {"type": "string"}, "about": {"type": "string"},
+        "match": {"type": "array", "minItems": 1, "items": {"type": "array", "minItems": 1, "items": {"type": "string"}}},
+        "negated": {"type": "boolean"},
+        "units": {"type": "array", "minItems": 1, "items": {"enum": ["percent", "days", "weeks", "months", "money", "count", "people", "none"]}},
+        "check": {"enum": ["max_percent_near", "min_days_promised", "excluded_in_profile", "amount_over", "active_orders_at_least", "orders_placed_at_least", "team_size_over"]},
+        "near": {"type": "array", "items": {"type": "string"}},
+        "applies_to": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false,
+          "required": ["tool"], "properties": {"tool": {"type": "string"}, "kinds": {"type": "array", "items": {"type": "string"}}}}},
+        "on_break": {"enum": ["wait_for_owner", "never"]}}}},
+    "lineage": {"type": "array"}
+  }
+}

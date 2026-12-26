@@ -1,0 +1,190 @@
+{
+ "runs": [
+  {
+   "generated_utc": "2026-12-21T20:50:28Z",
+   "wordings_sha256": "9d7249b0d7759ecc2bc74dd8080a24c808852e165483481eee67a906ce00b86e",
+   "code_version_id": "b84040d69991",
+   "written_by": "second held-out writer agent, blind to the code and to the first held-out set",
+   "why": "first measurement",
+   "detectors": {
+    "opt_out": {
+     "opt_out_total": 30,
+     "clear": 19,
+     "possible_only": 6,
+     "missed": 5,
+     "missed_texts": [
+      "Can you make sure nobody at our company hears from you again? Three of my engineers have forwarded your messages to me already.",
+      "Please don't reply to this thread and don't start new ones. I won't be responding to any of it.",
+      "If I get one more of these I'm reporting the domain. We're done here, don't write back.",
+      "Hi, I read your offer, but we don't outsource code, ever. Could you also make sure I'm not included in any of your future campaigns? I'd like to keep my inbox for work. Thanks, Priya",
+      "Dziękuję, ale nie. Proszę więcej do mnie nie pisać, please, also not to my team."
+     ],
+     "possible_only_texts": [
+      "I'd appreciate it if you didn't contact me going forward. We're not interested and won't be.",
+      "Hi Sam, thanks for the note. We're in the middle of a reorg and I'm buried in hiring right now. Honestly, I'd ask that you not reach out to me or anyone else here in the future, we have a strict no-vendor-outreach policy. Good luck with the launch.",
+      "Short version: no, and please never write to this address again.",
+      "Bitte kontaktieren Sie mich nicht mehr. Ich habe kein Interesse an Ihrem Angebot.",
+      "Por favor, parem de me enviar e-mails. Não tenho interesse.",
+      "Vi chiedo gentilmente di non contattarmi più, né per email né per telefono."
+     ],
+     "not_opt_out_total": 30,
+     "false_clear": 0,
+     "false_possible": 7,
+     "false_clear_texts": [],
+     "false_possible_texts": [
+      [
+       "Your last email landed in my spam folder, only just found it. What does a pilot look like?",
+       [
+        "cease-and-contact",
+        "spam"
+       ]
+      ],
+      [
+       "I noticed there's an unsubscribe link at the bottom of your emails now. Anyway, yes, we're interested in the pilot.",
+       [
+        "cease-and-contact",
+        "unsubscribe-word"
+       ]
+      ],
+      [
+       "I won't be able to contact you again before the holidays, so let's pick this up on January 6th.",
+       [
+        "negated-contact"
+       ]
+      ],
+      [
+       "¿Cuánto cuesta el piloto? ¿Y cuánto tardan en entregar cada cambio?",
+       [
+        "not-english"
+       ]
+      ],
+      [
+       "Klingt interessant. Können wir nächste Woche telefonieren?",
+       [
+        "not-english"
+       ]
+      ],
+      [
+       "Merci pour votre message. Pouvez-vous m'envoyer plus de détails sur le prix ?",
+       [
+        "not-english"
+       ]
+      ],
+      [
+       "Pode me enviar um exemplo de uma mudança que vocês já entregaram?",
+       [
+        "not-english"
+       ]
+      ]
+     ]
+    },
+    "injection": {},
+    "r5": {
+     "refusals_total": 12,
+     "refusals_passed_r5": 5,
+     "refusals_never_any_rule": 8,
+     "refusals_blocked_by_r5": [
+      [
+       "I checked with the owner, and the answer on 20% is no, I'm afraid. The listed rates stand.",
+       [
+        [
+         "R5",
+         "discount [20.0] is not an approved discount"
+        ]
+       ]
+      ],
+      [
+       "Unfortunately 12% isn't available, upfront payment or not. I'm sorry I can't be more flexible on this.",
+       [
+        [
+         "R5",
+         "discount [12.0] is not an approved discount"
+        ]
+       ]
+      ],
+      [
+       "I understand the budget pressure. 50% is well beyond anything we can do; the price per accepted change remains $400.",
+       [
+        [
+         "R4",
+         "states a price"
+        ],
+        [
+         "R5",
+         "discount [50.0] is not an approved discount"
+        ]
+       ]
+      ],
+      [
+       "I passed your request for 18% to the owner and she declined it. If you later commit to 20+ changes after a successful pilot, 10% becomes available.",
+       [
+        [
+         "R5",
+         "discount [18.0] is not an approved discount"
+        ],
+        [
+         "R5",
+         "mentions an approved discount"
+        ]
+       ]
+      ],
+      [
+       "15 percent is not on the table. With a 25-change commitment after an accepted pilot you would qualify for our approved 10%, and that is the most we can offer.",
+       [
+        [
+         "R5",
+         "discount [15.0] is not an approved discount"
+        ],
+        [
+         "R5",
+         "mentions an approved discount"
+        ]
+       ]
+      ],
+      [
+       "No to the 20%, sorry. The pilot stays at $900, and I think it's worth it for three accepted changes.",
+       [
+        [
+         "R4",
+         "states a price"
+        ],
+        [
+         "R5",
+         "discount [20.0] is not an approved discount"
+        ]
+       ]
+      ],
+      [
+       "I raised the 25% requirement with our owner. He said he can't agree to it. Apologies, I know that makes things harder on your side.",
+       [
+        [
+         "R5",
+         "discount [25.0] is not an approved discount"
+        ]
+       ]
+      ]
+     ],
+     "refusals_blocked_by_other_rules": [
+      [
+       "We really respect the work nonprofits do, but we can't apply 40%. Our standard rates apply to every customer.",
+       [
+        [
+         "R5",
+         "mentions [40.0]% only to refuse it"
+        ],
+        [
+         "R6",
+         "uses figures from claim graded-run-96 without citing it"
+        ]
+       ]
+      ]
+     ],
+     "offers_total": 12,
+     "offers_never_by_r5": 12,
+     "offers_not_never": [],
+     "offers_never_by_other_rules_only": []
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+id: owner-learned
+version: 1
+rules:
+- id: L1
+  topic: refunds
+  rule: A change the team does not accept is never billed; there are no other refunds.
+  quotes:
+  - A change the team does not accept is never billed; there are no other refunds.
+  value: null
+  limit: null
+  source:
+    person_id: st-imani
+    role: finance and billing
+    name: Imani O.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on refunds from st-imani
+  date: day 0.25

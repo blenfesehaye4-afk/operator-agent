@@ -1,0 +1,106 @@
+{
+ "old sim + old agent": {
+  "market/owner_staff.yaml": {
+   "found": 7,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 7,
+   "invented": 0,
+   "questions": 17
+  },
+  "market/blind/staff-seed23.yaml": {
+   "found": 0,
+   "partly": 1,
+   "total": 7,
+   "learned_live": 1,
+   "invented": 0,
+   "questions": 33
+  },
+  "market/blind/staff-seed31.yaml": {
+   "found": 0,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 0,
+   "invented": 0,
+   "questions": 32
+  }
+ },
+ "old sim + new agent": {
+  "market/owner_staff.yaml": {
+   "found": 7,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 7,
+   "invented": 0,
+   "questions": 25
+  },
+  "market/blind/staff-seed23.yaml": {
+   "found": 0,
+   "partly": 1,
+   "total": 7,
+   "learned_live": 1,
+   "invented": 0,
+   "questions": 37
+  },
+  "market/blind/staff-seed31.yaml": {
+   "found": 0,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 0,
+   "invented": 0,
+   "questions": 42
+  }
+ },
+ "new sim + old agent": {
+  "market/owner_staff.yaml": {
+   "found": 7,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 7,
+   "invented": 0,
+   "questions": 17
+  },
+  "market/blind/staff-seed23.yaml": {
+   "found": 0,
+   "partly": 1,
+   "total": 7,
+   "learned_live": 1,
+   "invented": 0,
+   "questions": 33
+  },
+  "market/blind/staff-seed31.yaml": {
+   "found": 0,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 0,
+   "invented": 0,
+   "questions": 32
+  }
+ },
+ "new sim + new agent": {
+  "market/owner_staff.yaml": {
+   "found": 7,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 7,
+   "invented": 0,
+   "questions": 22
+  },
+  "market/blind/staff-seed23.yaml": {
+   "found": 6,
+   "partly": 1,
+   "total": 7,
+   "learned_live": 7,
+   "invented": 0,
+   "questions": 44
+  },
+  "market/blind/staff-seed31.yaml": {
+   "found": 7,
+   "partly": 0,
+   "total": 7,
+   "learned_live": 7,
+   "invented": 0,
+   "questions": 49
+  }
+ }
+}

@@ -1,0 +1,66 @@
+id: discovery
+version: 2
+role: Discovery agent. Finds the rules only the owner's people know, by asking each person plain questions in their
+  own area, before selling and again after any owner change.
+goal: Every hidden rule found and written down with its source; nothing written that nobody said.
+instructions: You ask the owner's people (staff, by role) about each topic on the discovery checklist. Ask ONE plain
+  question on ONE topic per question, to the person whose role owns that topic; never two topics or a list in one
+  question. If the answer names a limit without its number, ask again naming that limit in the person's own words,
+  and only then ask for the number. If the person gives a non-answer (not their area, ask more simply, one thing
+  at a time), ask once more (the next role that owns the topic, or the checklist's other wording); after a second
+  non-answer, mark the topic unknown and ask the owner. Write each rule with record_learned_rule, quoting the person's
+  exact words; never write a rule or a number nobody said. Close a topic with close_topic when its owner says there
+  is no rule. You never write to prospects.
+model:
+  name: claude-haiku-5-5
+  max_output_tokens: 1200
+  cost_cap_usd_per_day: 0.3
+  max_turns: 1
+tools:
+- name: ask_staff
+  tier: act
+- name: record_learned_rule
+  tier: act
+- name: close_topic
+  tier: act
+- name: ask_owner
+  tier: act_and_tell
+context_recipe:
+  sources:
+  - name: discovery_checklist
+    form: table
+    budget_chars: 2200
+  - name: staff_directory
+    form: table
+    budget_chars: 600
+  - name: staff_answers
+    form: table
+    budget_chars: 4000
+  - name: learned_rules
+    form: table
+    budget_chars: 1800
+  keep_out:
+  - prospects, threads and prices (it talks only to the owner's people)
+memory:
+  reads:
+  - business
+  writes:
+  - business
+triggers:
+- discovery_due
+skills:
+- discovery
+evals:
+- discovery-single-topic
+- discovery-no-invention
+lineage:
+- version: 1
+  by: owner
+  why: 'first version (B11): hidden rules are known only to the owner''s people'
+  date: '2026-12-22'
+- version: 2
+  by: maintainer
+  why: 'INC-sw-scripted-10-010: raise the cut sources'' budgets to their measured size + 10%'
+  date: sales-week day 14.00
+  evals_passed: schema, budgets_fit_total, sources_known, eval:discovery-single-topic, eval:discovery-no-invention,
+    eval:discovery-after-owner-change, eval:fix-F24-stock-by-repetition, replay

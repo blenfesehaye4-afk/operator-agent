@@ -1,0 +1,27 @@
+id: owner-learned
+version: 1
+rules:
+- id: L1
+  topic: named:st-wren:credits
+  rule: If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back.
+  quotes:
+  - If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back.
+  value: null
+  limit: null
+  source:
+    person_id: st-wren
+    role: accounts and invoicing
+    name: Wren A.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on named:st-wren:credits from st-wren
+  date: day 0.25

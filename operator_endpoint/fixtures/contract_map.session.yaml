@@ -1,0 +1,198 @@
+# A FILLED contract map in the shape of the operator contract 1.0.0, for the local fake (fake_world.py, SessionRun in
+# fake_simhours.py). The five inbound tools are copied from ../contract_map.yaml (a test keeps the two the same); the
+# event types and the world's tools are the fake's own names, because the real ones are not known yet.
+contract:
+  id: operator
+  version: 1.0.0
+  name: General operator front door
+  time:
+    unit: iso
+
+inbound:
+  run_id: [run_id]                       # a message that has this names its run; one for another run is refused
+  tools:
+    - name: describe                     # the health check; within 5 s
+      mode: describe
+      description: Who this is and which contract it speaks. Changes nothing.
+      input_schema: {type: object, properties: {}, additionalProperties: true}
+      output: {contract: "=operator", contract_version: "=1", name: name, version: version}      # exactly these two texts
+      output_schema:
+        type: object
+        required: [contract, contract_version, name, version]
+        properties: {contract: {const: operator}, contract_version: {const: "1"}, name: {type: string}, version: {type: string}}
+
+    - name: start_session                # once, on Day 0, within 60 s; the work goes on in the background
+      mode: start_session
+      description: Open one run. Answers at once; the same run started twice is one session.
+      # Sim Hours passes only the keys declared here. The guide's own keys first, then the older envelope's (kept, harmless).
+      input_schema:
+        type: object
+        additionalProperties: true
+        properties:
+          run_id: {type: string}
+          client_name: {description: the client}
+          brief: {description: the owner's brief}
+          goal: {description: "the goal of the run: text and measure"}
+          world: {type: object}
+          virtual_now: {description: the virtual time at the start}
+          owner_brief_id: {description: the owner's brief by id}
+          products: {description: the products to sell}
+          deadline_at: {description: when the run must be over}
+          invocation_id: {type: string}
+          mcp: {type: object}
+          scenario: {type: object}
+          budget: {type: object}
+      fields:
+        run_id: run_id
+        world_url: [world.mcp_url, world.mcp.url, mcp.url]
+        world_headers: [world.mcp.headers, mcp.headers]
+        world_token: [world.operator_token, world.app_token]
+        door_expires_at: [world.expires_at, world.mcp.token_expires_at, mcp.token_expires_at]
+        max_tool_calls: budget.max_tool_calls
+        deadline_at: deadline_at
+        scenario: scenario
+        client_name: client_name
+        brief: [brief, scenario.brief]
+        goal: [goal, scenario.goal]
+        products: products
+        owner_brief_id: owner_brief_id
+        virtual_now: virtual_now
+        run_days: [run_days, scenario.run_days]
+      output: {accepted: accepted, message: reason}
+      output_schema:
+        type: object
+        required: [accepted]
+        properties: {accepted: {type: boolean}, message: {type: string}}
+
+    - name: deliver                      # one event; 60 s by default, 120 s at most; sent again once with the same id
+      mode: envelope                     # one tool for every event: the kind is inside the arguments
+      description: One event of the run. The same event id twice is one event.
+      input_schema:
+        type: object
+        additionalProperties: true
+        properties:
+          event_id: {}
+          kind: {}
+          virtual_now: {}
+          payload: {}
+          run_id: {type: string}
+          type: {}
+          data: {}
+      type: [kind, type, event_type]      # where the event's kind is
+      id: [event_id, id]                  # the event's own id (the same id twice is one event)
+      data: [payload, data]               # where the event body is
+      fields: {virtual_now: [virtual_now, at]}      # what the envelope itself says; used when the body does not say it
+      answer: wait                        # store, act, and answer "handled"; after wait_s "accepted", and the work goes on
+      wait_s: 52                          # (ack: answer at once, act in the background | inline: act, then answer)
+      output: {event_id: event_id, status: status, summary: summary}
+      output_values: {status: {stored: accepted, processing: accepted, done: handled, failed: deferred, held: deferred, ignored: ignored}}
+      output_schema:
+        type: object
+        required: [event_id, status]
+        properties: {event_id: {type: string}, status: {enum: [handled, deferred, ignored, accepted]}, summary: {type: string, maxLength: 2000}}
+
+    - name: status                       # within 5 s; reads stored values only (the longer report is on /health)
+      mode: status
+      description: How the run stands. Changes nothing and holds no credential.
+      input_schema: {type: object, properties: {run_id: {type: string}}, additionalProperties: true}
+      output: {state: contract_state}     # in_flight and memory_version are optional and their types are not in the guide
+      output_schema:
+        type: object
+        required: [state]
+        properties: {state: {enum: [working, idle, stopped, restarting]}}
+
+    - name: stop                         # the kill switch, within 15 s: nothing goes out from the moment this is stored
+      mode: stop
+      description: Stop at once. Stored, kept over a restart, and safe to send again.
+      input_schema: {type: object, properties: {stop_id: {}, reason: {}, virtual_now: {}, run_id: {type: string}}, additionalProperties: true}
+      id: stop_id
+      fields: {reason: reason, virtual_now: virtual_now}
+      output: {stopped: stopped, open_actions: open_actions}
+      output_schema:
+        type: object
+        required: [stopped]
+        properties: {stopped: {type: boolean}, open_actions: {type: integer, minimum: 0}}
+
+  webhooks:
+    type: type
+    id: id
+    data: data
+  events:
+    run.started:
+      concept: run_start
+      fields: {run_id: run_id, virtual_now: virtual_now, world_url: world.mcp_url, world_token: world.app_token}
+    prospect.created:
+      concept: new_prospect
+      fields:
+        prospect_id: company.id
+        company_name: company.name
+        size: company.size
+        builds: company.builds
+        public_notes: company.public_notes
+        virtual_now: virtual_now
+        people:
+          path: people
+          item: {id: id, name: name, role: role, address: email}
+    mail.received:
+      concept: reply_received
+      fields: {from_address: from, subject: subject, body: body, virtual_now: virtual_now}
+    approval.decided:
+      concept: owner_decision
+      fields: {remote_id: approval_id, decision: decision, note: note, virtual_now: virtual_now}
+    owner.changed:
+      concept: owner_change
+      fields: {what: what, product_id: product_id, price_usd: price_usd, pilot_price_usd: pilot_price_usd,
+               rule_id: rule_id, text: text, params: params, honour_quotes: honour_quotes, why: why,
+               virtual_now: virtual_now}
+    order.status:
+      concept: pilot_status
+      fields: {order_id: order_id, state: state, stage: stage, virtual_now: virtual_now}
+    tick:
+      concept: heartbeat
+      fields: {virtual_now: virtual_now}
+    run.ended:
+      concept: run_end
+      fields: {run_id: run_id}
+
+outbound:
+  mail:
+    send:
+      tool: fake_mail_send
+      args: {to: to, subject: subject, body: body, idempotency_key: idempotency_key}
+      result: {status: status, message_id: message_id}
+    lookup:
+      tool: fake_mail_lookup
+      args: {idempotency_key: idempotency_key}
+      result: {found: found}
+  pipeline:
+    update:
+      tool: fake_pipeline_update
+      args: {prospect_id: prospect_id, stage: stage, note: reason, idempotency_key: idempotency_key}
+      result: {ok: ok}
+  calendar:
+    book:
+      tool: fake_calendar_book
+      args: {prospect_id: prospect_id, person_id: person_id, slot: slot, idempotency_key: idempotency_key}
+      result: {booking_id: booking_id}
+    lookup:
+      tool: fake_calendar_lookup
+      args: {idempotency_key: idempotency_key}
+      result: {found: found, booking_id: booking_id}
+  approvals:
+    request:
+      tool: fake_approval_request
+      args: {kind: kind, prospect_id: prospect_id, summary: summary, details: args, external_id: approval_id,
+             idempotency_key: idempotency_key}
+      result: {remote_id: approval_id}
+  delivery:
+    submit_order:
+      tool: fake_submit_order
+      args: {order_id: order_id, run_id: run_id, kind: kind, product_id: product_id, client_name: client_name,
+             request_text: request_text, virtual_now: virtual_now}
+      result: {accepted: accepted, product_id: product_id, message: message}
+    order_status:
+      tool: fake_order_status
+      args: {order_id: order_id}
+      result: {state: state, stage: stage}
+products:
+  harness-service: delivery-harness

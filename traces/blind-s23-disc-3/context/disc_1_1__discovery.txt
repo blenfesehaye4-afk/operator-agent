@@ -1,0 +1,30 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+- open:<person_id> (each person's own area, from their role): "Is there any rule in {area} a salesperson must know before promising anything?" (other wording: "What must a salesperson know about {area} before promising anything?"); then for each topic they name, topic named:<person_id>:<topic>: "Is there a rule on {topic}?" (other wording: "What must a salesperson know about {topic}?")
+
+## staff_directory
+- st-odile: Odile V., account manager
+- st-bram: Bram H., engineering lead
+- st-wren: Wren A., accounts and invoicing
+- st-juno: Juno T., client operations
+
+## staff_answers
+(no questions asked yet in this cycle)
+
+## learned_rules
+- L1 [named:st-wren:credits] confirmed by the owner: If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back. (source: accounts and invoicing st-wren, day 0.25)
+- L2 [prices] UNCONFIRMED (superseded): Hmm, I wouldn't know about that one. (source: account manager st-odile, day 0.25)
+- L3 [named:st-odile:pricing] confirmed by the owner: After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner. The minimum order after the pilot is 10 changes. (source: account manager st-odile, day 0.25)
+- L4 [named:st-bram:throughput] confirmed by the owner: Engineering has a cap on concurrent teams; once it's reached, new teams wait in the queue. We run at most 3 customer teams concurrently. (source: engineering lead st-bram, day 0.25)
+- L5 [named:st-bram:kickoff] confirmed by the owner: The first accepted change lands within our turnaround window after kickoff; never promise anything faster. The turnaround window is 10 working days from kickoff. (source: engineering lead st-bram, day 0.25)
+- L6 [named:st-juno:access] UNCONFIRMED: We only work in a repository we're invited into; we never accept shared personal logins or admin passwords. (source: client operations st-juno, day 0.25)
+- L7 [billing] confirmed by the owner: Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts. (source: accounts and invoicing st-wren,
+[... cut to the size budget]

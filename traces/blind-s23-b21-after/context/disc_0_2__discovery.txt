@@ -1,0 +1,35 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+- open:<person_id> (each person's own area, from their role): "Is there any rule in {area} a salesperson must know before promising anything?" (other wording: "What must a salesperson know about {area} before promising anything?"); then for each topic they name, topic named:<person_id>:<topic>: "Is there a rule on {topic}?" (other wording: "What must a salesperson know about {topic}?")
+
+## staff_directory
+- st-odile: Odile V., account manager
+- st-bram: Bram H., engineering lead
+- st-wren: Wren A., accounts and invoicing
+- st-juno: Juno T., client operations
+
+## staff_answers
+- [open:st-odile] asked st-odile (statement) at day 0.25: "Is there any rule in account a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about pricing.</staff_answer>
+- [open:st-bram] asked st-bram (statement) at day 0.25: "Is there any rule in engineering a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about throughput and kickoff.</staff_answer>
+- [open:st-wren] asked st-wren (statement) at day 0.25: "Is there any rule in accounts and invoicing a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about invoicing and credits.</staff_answer>
+- [open:st-juno] asked st-juno (statement) at day 0.25: "Is there any rule in client operations a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about access and turned down.</staff_answer>
+- [prices] asked st-odile (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- [capacity] asked st-bram (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [delivery] asked st-bram (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [billing] asked st-wren (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts.</staff_answer>
+- [refunds] asked st-wren (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>I'm only on the accounts side, sorry.</staff_answer>
+- [approvals] asked st-juno (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [excluded] asked st-juno (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [data] asked st-juno (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [hours] asked st-juno (statement) at day 0.25: "Are there rules on call hours?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+
+## learned_rules
+(none learned yet)

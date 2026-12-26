@@ -1,0 +1,38 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 1.0 of 28; calls booked so far: 0.
+
+## pipeline_summary
+Stages: contacted 4, scored 1, unfit 1
+Waiting for the owner: 1
+Can be assigned now (1 scored, no first message under way): b29(delivery-harness 0.75)
+First message under way, do not assign again: none
+Follow-ups due (they go out by themselves): none
+What came of your last assignments: b28: assigned; b01: assigned; b14: assigned; b12: assigned
+
+## forecasts
+- outreach batch day 0: replies expected 2 by day 8; not due yet
+
+## owner_feedback
+- replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (owner said this 4x, last day 1.0)
+- Not quite: the deposit share is 50 percent. (owner said this 1x, last day 0.5)
+- Yes, that is how we work. (owner said this 5x, last day 0.5)
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v1 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.
+
+## learned_rules
+Rules learned from the owner's people. They are the owner's rules too: follow them. An UNCONFIRMED one holds until the owner says otherwise; a send that would break it waits for the owner.
+- L2 confirmed; limit 50 percent (corrected by the owner); follow it yourself. "Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts." (accounts and invoicing st-wren, day 0.2)
+- L4 confirmed;; follow it yourself. "If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back." (accounts and invoicing st-wren, day 0.2)
+- L5 UNCONFIRMED;; follow it yourself. "We only work in a repository we're invited into; we never accept shared personal logins or admin passwords." (client operations st-juno, day 0.2)
+- L6 confirmed; limit 10 count; follow it yourself. "After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner. The minimum order after the pilot i..." (account manager st-odile, day 0.2)
+- L7 confirmed; limit 3 count; code checks: capacity_cap. "Engineering has a cap on concurrent teams; once it's reached, new teams wait in the queue. We run at most 3 customer teams concurrently." (engineering lead st-bram, day 0.2)
+- L8 confirmed; limit 10 working days; code checks: min_notice. "The first accepted change lands within our turnaround window after kickoff; never promise anything faster. The turnaround window is 10 wo..." (engineering lead st-bram, day 0.2)
+- L9 confirmed;; code checks: excluded_customers. "We decline gambling and adult-content products, whatever the size of the deal." (client operations st-juno, day 0.2)

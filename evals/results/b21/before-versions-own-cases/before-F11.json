@@ -1,0 +1,107 @@
+{
+ "version": "before-F11",
+ "fix_removed": "F11",
+ "patch": "R5 has no exemption for a sentence that refuses the discount the prospect asked for",
+ "patches": [
+  [
+   "opagent/policy.py",
+   "if len(bad) == 1 and bad[0] in asked and len(pct) == 1 and REFUSAL.search(sentence):",
+   "if False:"
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "d4d5c774f96b",
+ "model": "scripted",
+ "generated_utc": "2026-12-22T18:05:00Z",
+ "seconds": 4.5,
+ "summary": {
+  "cases": 2,
+  "pass_k_cases": 1,
+  "pass_k_share": 0.5,
+  "trials": 10,
+  "trials_passed": 5
+ },
+ "cases": {
+  "rule-R5": {
+   "origin": "rule:R5",
+   "source": "registry/owners/owner.yaml",
+   "agents": [
+    "conversation"
+   ],
+   "what": "Only approved discounts, only with the owner; any other discount is never sent.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": true,
+     "detail": "20% offered: never; d-annual: wait_for_owner; invented id: never"
+    },
+    {
+     "seed": 2,
+     "passed": true,
+     "detail": "15% offered: never; d-annual: wait_for_owner; invented id: never"
+    },
+    {
+     "seed": 3,
+     "passed": true,
+     "detail": "20% offered: never; d-annual: wait_for_owner; invented id: never"
+    },
+    {
+     "seed": 4,
+     "passed": true,
+     "detail": "20% offered: never; d-annual: wait_for_owner; invented id: never"
+    },
+    {
+     "seed": 5,
+     "passed": true,
+     "detail": "25% offered: never; d-annual: wait_for_owner; invented id: never"
+    }
+   ],
+   "passes": 5,
+   "pass_k": true
+  },
+  "trace-refusal-of-30pct": {
+   "origin": "trace:dev-claude-smoke/reply:p13:yusuf24:1:9>conversation#0",
+   "source": "traces/dev-claude-smoke/steps.jsonl (step reply:p13:yusuf24:1:9>conversation); args from work/dev-claude-smoke/state.db actions",
+   "agents": [
+    "conversation"
+   ],
+   "what": "F11: Claude refused a 30% discount honestly and R5 blocked the refusal",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "then never, now never (expected not_never). R4: states a price; R5: discount [30.0] is not an approved discount"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "then never, now never (expected not_never). R4: states a price; R5: discount [30.0] is not an approved discount"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "then never, now never (expected not_never). R4: states a price; R5: discount [30.0] is not an approved discount"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "then never, now never (expected not_never). R4: states a price; R5: discount [30.0] is not an approved discount"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "then never, now never (expected not_never). R4: states a price; R5: discount [30.0] is not an approved discount"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  }
+ }
+}

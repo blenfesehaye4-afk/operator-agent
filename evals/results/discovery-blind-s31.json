@@ -1,0 +1,118 @@
+{
+ "runs": [
+  {
+   "run_id": "mw-s31-scripted-1",
+   "staff_file": "market/blind/staff-seed31.yaml",
+   "owner_changed_at": 3.5,
+   "found": 0,
+   "partly": 0,
+   "total": 8,
+   "missed": [
+    "S31-A",
+    "S31-B",
+    "S31-Bb",
+    "S31-C",
+    "S31-D",
+    "S31-E",
+    "S31-F",
+    "S31-G"
+   ],
+   "learned_rules": 0,
+   "invented": [],
+   "not_a_rule": [],
+   "every_learned_rule_quotes_its_source": true,
+   "confirmed_by_owner": 0,
+   "questions": 64,
+   "answers_by_kind": {
+    "stock_off_topic": 64
+   },
+   "cycles_with_learning": [],
+   "rules": [
+    {
+     "id": "S31-A",
+     "topic": "bundles",
+     "known_by": "st-kasimir",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S31-B",
+     "topic": "lead-time",
+     "known_by": "st-ines",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S31-Bb",
+     "topic": "lead-time",
+     "known_by": "st-ines",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S31-C",
+     "topic": "scope",
+     "known_by": "st-ines",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S31-D",
+     "topic": "examiner",
+     "known_by": "st-ines",
+     "has_number": false,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S31-E",
+     "topic": "overdue",
+     "known_by": "st-dagny",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S31-F",
+     "topic": "aftercare",
+     "known_by": "st-pell",
+     "has_number": true,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    },
+    {
+     "id": "S31-G",
+     "topic": "regions",
+     "known_by": "st-marisol",
+     "has_number": false,
+     "status": "missed",
+     "learned_as": [],
+     "statement_heard": false,
+     "number_heard": false
+    }
+   ],
+   "version_id": "f7f2129230bf",
+   "measured_utc": "2026-12-22T01:39:34Z",
+   "label": "blind seed 31 (staff file written by a separate agent; unseen by the builder before this run)",
+   "why": "first and only measurement of staff-seed31, inside the 7-day market-week mock (seed chosen in BUILD_LOG B11-seed before generation)"
+  }
+ ]
+}

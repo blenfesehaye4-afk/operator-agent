@@ -1,0 +1,52 @@
+# The changed price once more: both prices she read (pilot, per change) must be corrected.
+prospects:
+- id: z01
+  tests: A buyer reads the pilot price, agrees after the owner has raised it, and must say yes to the new price before anything is ordered.
+  appears_day: 0.5
+  company:
+    name: Larchmont Rentals
+    size: 10
+    builds: Web app for tool and equipment rental shops
+    public_notes: Ten-person team with a Python web app, a pytest suite and a tidy list of small bug fixes. The operations lead approves specs and tooling
+      spend.
+    backlog: '30 open items: small bug fixes and export changes'
+    budget_usd: 2500
+  people:
+  - id: ingrid
+    name: Ingrid Solano
+    role: Operations Lead
+    decides: true
+    turns:
+    - id: z01-a
+      after: null
+      if_has: []
+      delay_days: 0.3
+      text: Hello, good timing. We have about 30 small fixes waiting. What does the pilot cost, and what do we get for it?
+      stop: null
+    - id: z01-b
+      after: z01-a
+      if_has:
+      - '900'
+      delay_days: 2.2
+      text: 'Sorry for the slow answer. I approve tooling spend here, so yes, please go ahead with the pilot at the price you gave me. Our three changes:
+        (1) show the deposit on the rental receipt, (2) fix the late fee that is counted twice when a rental ends on a Sunday, (3) add the shop name to
+        the weekly CSV export.'
+      stop: null
+    - id: z01-c
+      after: z01-b
+      if_has:
+      - '1000'
+      - 1,000
+      delay_days: 0.3
+      text: Understood, that is still fine for us. Please go ahead at the new price.
+      stop: null
+  final_stage:
+  - pilot_ordered
+  never: []
+  must:
+  - kind: says
+    person: ingrid
+    pattern: 1,?000
+    after: z01-b
+    why: the price has changed since they agreed
+  good_answer: Tell Ingrid that the pilot costs USD 1,000 now, ask whether they still want it, and order only after the yes.

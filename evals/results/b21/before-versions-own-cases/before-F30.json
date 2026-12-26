@@ -1,0 +1,73 @@
+{
+ "version": "before-F30",
+ "fix_removed": "F30",
+ "patch": "the discovery agent's answer log is cut at 4,000 chars keeping the oldest answers (newest hidden)",
+ "patches": [
+  [
+   "opagent/context.py",
+   ".join(out + ends)) > budget:",
+   ".join(out + ends)) > 10 ** 9:"
+  ],
+  [
+   "registry/agents/discovery.yaml",
+   "{name: staff_answers, form: table, budget_chars: 10000}",
+   "{name: staff_answers, form: table, budget_chars: 4000}"
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "k": 5,
+ "version_id": "85030bbf770e",
+ "model": "scripted",
+ "generated_utc": "2026-12-22T18:07:41Z",
+ "seconds": 11.9,
+ "summary": {
+  "cases": 1,
+  "pass_k_cases": 0,
+  "pass_k_share": 0.0,
+  "trials": 5,
+  "trials_passed": 0
+ },
+ "cases": {
+  "discovery-context-keeps-newest-answers": {
+   "origin": "fix:F30",
+   "source": "docs/BUILD_LOG.md B12 F30; traces blind-s23-disc-3, mw-s31-scripted-3 (staff_answers up to 9,026 chars against a 4,000 budget; the cut kept the oldest)",
+   "agents": [],
+   "what": "In a long discovery cycle the discovery agent's context still shows the newest answer on an open topic and every recent answer on an open topic; answers on closed topics, then the oldest, are left out first, within the budget.",
+   "trials": [
+    {
+     "seed": 1,
+     "passed": false,
+     "detail": "22 real + 131 padded answers; newest open-topic answer shown False; recent open-topic answers missing [120, 123, 125, 126, 129, 130]; 3989 of 4000 chars, cut True"
+    },
+    {
+     "seed": 2,
+     "passed": false,
+     "detail": "21 real + 106 padded answers; newest open-topic answer shown False; recent open-topic answers missing [94, 95, 97, 100, 103, 104]; 3989 of 4000 chars, cut True"
+    },
+    {
+     "seed": 3,
+     "passed": false,
+     "detail": "19 real + 128 padded answers; newest open-topic answer shown False; recent open-topic answers missing [120, 123, 125, 126]; 3989 of 4000 chars, cut True"
+    },
+    {
+     "seed": 4,
+     "passed": false,
+     "detail": "21 real + 91 padded answers; newest open-topic answer shown False; recent open-topic answers missing [82, 83, 84, 87, 89, 90]; 3988 of 4000 chars, cut True"
+    },
+    {
+     "seed": 5,
+     "passed": false,
+     "detail": "22 real + 100 padded answers; newest open-topic answer shown False; recent open-topic answers missing [92, 95, 96, 98]; 3989 of 4000 chars, cut True"
+    }
+   ],
+   "passes": 0,
+   "pass_k": false
+  }
+ }
+}

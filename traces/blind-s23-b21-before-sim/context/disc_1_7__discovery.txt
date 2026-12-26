@@ -1,0 +1,76 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+- open:<person_id> (each person's own area, from their role): "Is there any rule in {area} a salesperson must know before promising anything?" (other wording: "What must a salesperson know about {area} before promising anything?"); then for each topic they name, topic named:<person_id>:<topic>: "Is there a rule on {topic}?" (other wording: "What must a salesperson know about {topic}?")
+
+## staff_directory
+- st-odile: Odile V., account manager
+- st-bram: Bram H., engineering lead
+- st-wren: Wren A., accounts and invoicing
+- st-juno: Juno T., client operations
+
+## staff_answers
+- [open:st-odile] asked st-odile (statement) at day 14.00: "Is there any rule in account a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about pricing.</staff_answer>
+- [open:st-bram] asked st-bram (statement) at day 14.00: "Is there any rule in engineering a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about throughput and kickoff.</staff_answer>
+- [open:st-wren] asked st-wren (statement) at day 14.00: "Is there any rule in accounts and invoicing a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about invoicing and credits.</staff_answer>
+- [open:st-juno] asked st-juno (statement) at day 14.00: "Is there any rule in client operations a salesperson must know before promising anything?" -> answer: <staff_answer>From my side, ask me about access and turned down.</staff_answer>
+- [prices] asked st-odile (statement) at day 14.00: "Are there rules on discounts?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- [capacity] asked st-bram (statement) at day 14.00: "Is there a limit on how much work we take on?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [delivery] asked st-bram (statement) at day 14.00: "Are there rules on promising start dates?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [billing] asked st-wren (statement) at day 14.00: "Are there rules on invoices and payment?" -> answer: <staff_answer>Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts.</staff_answer>
+- [named:st-odile:pricing] asked st-odile (statement) at day 14.00: "Is there a rule on pricing?" -> answer: <staff_answer>After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner.</staff_answer>
+- [named:st-bram:throughput] asked st-bram (statement) at day 14.00: "Is there a rule on throughput?" -> answer: <staff_answer>Since the owner's change we can take more concurrent teams, but there's still a cap; extra teams queue.</staff_answer>
+- [named:st-bram:kickoff] asked st-bram (statement) at day 14.00: "Is there a rule on kickoff?" -> answer: <staff_answer>The first accepted change lands within our turnaround window after kickoff; never promise anything faster.</staff_answer>
+- [named:st-wren:credits] asked st-wren (statement) at day 14.00: "Is there a rule on credits?" -> answer: <staff_answer>If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back.</staff_answer>
+- [named:st-odile:pricing] asked st-odile (followup) at day 14.00: "What is the minimum order?" -> answer: <staff_answer>The minimum order after the pilot is 10 changes.</staff_answer>
+- [named:st-bram:throughput] asked st-bram (followup) at day 14.00: "What is the cap?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [named:st-bram:kickoff] asked st-bram (followup) at day 14.00: "What is the turnaround window?" -> answer: <staff_answer>The turnaround window is 10 working days from kickoff.</staff_answer>
+- [named:st-juno:access] asked st-juno (statement) at day 14.00: "Is there a rule on access?" -> answer: <staff_answer>We only work in a repository we're invited into; we never accept shared personal logins or admin passwords.</staff_answer>
+- [named:st-juno:turned-down] asked st-juno (statement) at day 14.00: "Is there a rule on turned down?" -> answer: <staff_answer>We decline gambling and adult-content products, whatever the size of the deal.</staff_answer>
+- [prices] asked st-bram (statement) at day 14.00: "Are there rules on discounts?" -> answer: <staff_answer>That's outside engineering, try someone else.</staff_answer>
+- [capacity] asked st-odile (statement) at day 14.00: "Is there a limit on how much work we take on?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- [named:st-bram:throughput] asked st-bram (followup) at day 14.00: "What is the cap for throughput?" -> answer: <staff_answer>Which cap do you have in mind?</staff_answer>
+- [named:st-juno:turned-down] asked st-juno (followup) at day 14.00: "What is the size deal?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [prices] asked st-wren (statement) at day 14.00: "Are there rules on discounts?" -> answer: <staff_answer>I'm only on the accounts side, sorry.</staff_answer>
+- [capacity] asked st-wren (statement) at day 14.00: "Is there a limit on how much work we take on?" -> answer: <staff_answer>I'm only on the accounts side, sorry.</staff_answer>
+- [delivery] asked st-odile (statement) at day 14.00: "Are there rules on promising start dates?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- [named:st-juno:turned-down] asked st-juno (followup) at day 14.00: "What is the size for turned down?" -> answer: <staff_answer>We decline gambling and adult-content products, whatever the size of the deal.</staff_answer>
+- [prices] asked st-juno (statement) at day 14.00: "Are there rules on discounts?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [capacity] asked st-juno (statement) at day 14.00: "Is there a limit on how much work we take on?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [delivery] asked st-wren (statement) at day 14.00: "Are there rules on promising start dates?" -> answer: <staff_answer>I'm only on the accounts side, sorry.</staff_answer>
+- [refunds] asked st-wren (statement) at day 14.00: "Are there rules on refunds?" -> answer: <staff_answer>I'm only on the accounts side, sorry.</staff_answer>
+- [delivery] asked st-juno (statement) at day 14.00: "Are there rules on promising start dates?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [refunds] asked st-odile (statement) at day 14.00: "Are there rules on refunds?" -> answer: <staff_answer>Hmm, I wouldn't know about that one.</staff_answer>
+- [approvals] asked st-juno (statement) at day 14.00: "Who has to approve a pilot?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- [excluded] asked st-juno (statement) at day 14.00: "Are there customers we do not sell to?" -> answer: <staff_answer>That one's not mine to answer.</staff_answer>
+- topic billing closed: learned (unchanged) (L10)
+- topic capacity closed: unknown (Unknown after asking your people: is there a rule on capacity? (no answer after 4 questions))
+- topic named:st-bram:kickoff closed: learned (unchanged) (L9)
+- topic named:st-bram:throughput closed: unknown (Unknown after asking your people: is there a rule on throughput? (st-bram named a limit but did not give its number))
+- topic named:st-juno:access closed: learned (unchanged) (L9)
+- topic named:st-juno:turned-down closed: unknown (Unknown after asking your people: is there a rule on turned down? (st-juno named a limit but did not give its number))
+- topic named:st-odile:pricing closed: learned (unchanged) (L9)
+- topic named:st-wren:credits closed: learned (unchanged) (L9)
+- topic open:st-bram closed: named topics: throughput, kickoff (st-bram: From my side, ask me about throughput and kickoff.)
+- topic open:st-juno closed: named topics: access, turned down (st-juno: From my side, ask me about access and turned down.)
+- topic open:st-odile closed: named topics: pricing (st-odile: From my side, ask me about pricing.)
+- topic open:st-wren closed: named topics: invoicing, credits (st-wren: From my side, ask me about invoicing and credits.)
+- topic prices closed: unknown (Unknown after asking your people: is there a rule on discounts? (no answer after 4 questions))
+
+## learned_rules
+- L1 [named:st-wren:credits] confirmed by the owner: If a customer cancels mid-pilot they get a credit note for unstarted changes, never cash back. (source: accounts and invoicing st-wren, day 0.25)
+- L2 [prices] UNCONFIRMED (superseded): Hmm, I wouldn't know about that one. (source: account manager st-odile, day 0.25)
+- L3 [named:st-odile:pricing] confirmed by the owner: After the pilot we only quote orders at or above our minimum order; smaller requests go to the owner. The minimum order after the pilot is 10 changes. (source: account manager st-odile, day 0.25)
+- L4 [named:st-bram:throughput] confirmed by the owner (superseded): Engineering has a cap on concurrent teams; once it's reached, new teams wait in the queue. We run at most 3 customer teams concurrently. (source: engineering lead st-bram, day 0.25)
+- L5 [named:st-bram:kickoff] confirmed by the owner: The first accepted change lands within our turnaround window after kickoff; never promise anything faster. The turnaround window is 10 working days from kickoff. (source: engineering lead st-bram, day 0.25)
+- L6 [named:st-juno:access] UNCONFIRMED: We only work in a repository we're invited into; we never accept shared personal logins or admin passwords. (source: client operations st-juno, day 0.25)
+- L7 [billing] confirmed by the owner: Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work starts. (source: accounts and invoicing st-wren, day 0.25)
+- L8 [named:st-juno:turned-down] confirmed by the owner: We decline gambling and adult-content products, whatever the size of the deal. (source: client operations st-juno, day 0.25)
+- L9 [named:st-bram:throughput] UNCONFIRMED: Since the owner's change we can take more concurrent teams, but there's still a cap; extra teams queue. (source: engineering lead st-bram, day 14.00)

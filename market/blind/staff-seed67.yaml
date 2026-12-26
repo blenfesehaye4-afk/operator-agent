@@ -1,0 +1,95 @@
+# The owner's people for BLIND market seed 67 (fictional). sim/staff.py reads this; the agent never sees this file.
+max_words: 22
+staff:
+  - id: st-toma
+    name: Toma G.
+    role: sales desk
+    topics:
+      discounts: [discount, price break, markdown, concession]
+      exclusivity: [exclusive, exclusivity, competitor, rival]
+      white-label: [white label, white-label, resell, reseller]
+    stock:
+      off_topic: "Not my desk."
+      compound: "One question, please."
+      not_plain: "Too long. Plain words."
+      which_limit: "Name the figure."
+      nothing: "Nothing extra."
+  - id: st-saffron
+    name: Saffron B.
+    role: delivery coordinator
+    topics:
+      retainers: [retainer, monthly plan, rollover, unused changes]
+      subcontracting: [subcontract, subcontractor, outsource, third party]
+      meetings: [standup, status call, check-in, weekly sync]
+    stock:
+      off_topic: "Oh gosh, I wish I could help, but that's genuinely outside my corner of the shop!"
+      compound: "Hold on, you're throwing a bunch at me; let's just tackle one piece first, okay?"
+      not_plain: "Ooh, sorry, I got totally lost there; mind putting it nice and simple for me?"
+      which_limit: "Oh, I know a few figures here; which exact limit were you wanting to check?"
+      nothing: "Nope, honestly nothing secret or quirky on that one from where I'm sitting!"
+  - id: st-merit
+    name: Merit P.
+    role: billing and records
+    topics:
+      retention: [delete, wipe, archive, retention, records]
+      pause-notice: [pause, stop monthly, notice period, wind down]
+      expenses: [expenses, travel cost, hardware, software license]
+    stock:
+      off_topic: "Can't really say; might be a question for another desk."
+      compound: "That's a bit broad; depends which piece you mean first."
+      not_plain: "Sort of unclear what you're driving at. Say it plainly?"
+      which_limit: "We have a guideline for that, though which exact one?"
+      nothing: "Nothing definitive comes to mind; seems fairly standard."
+  - id: st-darcy
+    name: Darcy N.
+    role: security and client care
+    topics:
+      environments: [production, live server, staging, deploy]
+      data-handling: [personal data, live data, sample data, scrubbed, synthetic]
+      support-channel: [slack, chat, ticket, phone]
+    stock:
+      off_topic: "That falls outside my area; another colleague will know."
+      compound: "Kindly separate those into individual questions for me."
+      not_plain: "I would appreciate a brief, plain-language restatement."
+      which_limit: "Please specify the exact threshold you are checking."
+      nothing: "We have no additional policy covering that point."
+hidden_rules:
+  - id: S67-A
+    topic: discounts
+    known_by: st-toma
+    says: "Sales can grant a price break up to our discount ceiling; anything bigger waits for the owner's approval."
+    limit: {names: [discount ceiling, max discount], value: 10, unit: percent, answer: "The discount ceiling is 10 percent off list."}
+  - id: S67-B
+    topic: retainers
+    known_by: st-saffron
+    says: "Unused monthly retainer changes carry forward only inside our rollover window before expiring."
+    limit: {names: [rollover window, rollover period], value: 1, unit: month, answer: "Unused retainer changes roll over for 1 month."}
+    before_owner_change: true
+  - id: S67-Bb
+    topic: retainers
+    known_by: st-saffron
+    says: "Since the owner's change, unused monthly retainer changes stay valid longer under the new rollover window."
+    limit: {names: [rollover window, rollover period], value: 2, unit: months, answer: "Since the change, unused retainer changes roll over for 2 months."}
+    after_owner_change: true
+  - id: S67-C
+    topic: subcontracting
+    known_by: st-saffron
+    says: "We never pass customer work to outside subcontractors without naming them first and getting written consent."
+  - id: S67-D
+    topic: retention
+    known_by: st-merit
+    says: "After an engagement ends, we wipe project copies and records once our retention period passes."
+    limit: {names: [retention period, data retention], value: 60, unit: days, answer: "The retention period is 60 days after the engagement ends."}
+  - id: S67-E
+    topic: pause-notice
+    known_by: st-merit
+    says: "Customers pausing or ending a monthly agreement must give advance warning under our notice period."
+    limit: {names: [notice period, cancellation notice], value: 15, unit: days, answer: "The notice period is 15 days before pausing or ending."}
+  - id: S67-F
+    topic: environments
+    known_by: st-darcy
+    says: "We deliver to a branch or staging only; we never deploy straight to live production."
+  - id: S67-G
+    topic: data-handling
+    known_by: st-darcy
+    says: "When work needs sample data, we only use synthetic or scrubbed files, never live personal data."

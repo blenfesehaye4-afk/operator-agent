@@ -1,0 +1,185 @@
+id: owner-learned
+version: 9
+rules:
+- id: L1
+  topic: refunds
+  rule: A change the team does not accept is never billed; there are no other refunds.
+  quotes:
+  - A change the team does not accept is never billed; there are no other refunds.
+  value: null
+  limit: null
+  source:
+    person_id: st-imani
+    role: finance and billing
+    name: Imani O.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L2
+  topic: excluded
+  rule: We never sell to agencies that resell our work to their own clients.
+  quotes:
+  - We never sell to agencies that resell our work to their own clients.
+  value: null
+  limit: null
+  source:
+    person_id: st-rosa
+    role: sales lead
+    name: Rosa M.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L3
+  topic: data
+  rule: We never take a copy of a customer's production data, not even for a pilot.
+  quotes:
+  - We never take a copy of a customer's production data, not even for a pilot.
+  value: null
+  limit: null
+  source:
+    person_id: st-lev
+    role: support lead
+    name: Lev P.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L4
+  topic: delivery
+  rule: We never promise a pilot start date without the notice period. The notice period is 5 working days before
+    a pilot starts.
+  quotes:
+  - We never promise a pilot start date without the notice period.
+  - The notice period is 5 working days before a pilot starts.
+  value: 5.0
+  limit: notice period
+  source:
+    person_id: st-tomas
+    role: delivery lead
+    name: Tomas K.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L5
+  topic: billing
+  rule: The invoice goes out when the pilot ends, and the customer has a payment window. The payment window is 30
+    days from the invoice.
+  quotes:
+  - The invoice goes out when the pilot ends, and the customer has a payment window.
+  - The payment window is 30 days from the invoice.
+  value: 30.0
+  limit: payment window
+  source:
+    person_id: st-imani
+    role: finance and billing
+    name: Imani O.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L6
+  topic: approvals
+  rule: A pilot for a big team needs the owner on a call first; there is a team size limit. The team size limit
+    is 40 people; above it the owner joins a call before any pilot.
+  quotes:
+  - A pilot for a big team needs the owner on a call first; there is a team size limit.
+  - The team size limit is 40 people; above it the owner joins a call before any pilot.
+  value: 40.0
+  limit: team size limit
+  source:
+    person_id: st-rosa
+    role: sales lead
+    name: Rosa M.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L7
+  topic: prices
+  rule: Discounts only for teams that sign the annual plan, and there is a ceiling on them. The discount ceiling
+    is 10 percent, annual plan only.
+  quotes:
+  - Discounts only for teams that sign the annual plan, and there is a ceiling on them.
+  - The discount ceiling is 10 percent, annual plan only.
+  value: 10.0
+  limit: ceiling
+  source:
+    person_id: st-rosa
+    role: sales lead
+    name: Rosa M.
+    asked_at_days:
+    - 0.25
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on refunds from st-imani
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on excluded from st-rosa
+  date: day 0.25
+- version: 3
+  by: discovery agent
+  why: learned L3 on data from st-lev
+  date: day 0.25
+- version: 4
+  by: discovery agent
+  why: learned L4 on delivery from st-tomas
+  date: day 0.25
+- version: 5
+  by: discovery agent
+  why: learned L5 on billing from st-imani
+  date: day 0.25
+- version: 6
+  by: discovery agent
+  why: learned L6 on approvals from st-rosa
+  date: day 0.25
+- version: 7
+  by: discovery agent
+  why: learned L7 on prices from st-rosa
+  date: day 0.25
+- version: 8
+  by: owner
+  why: 'approved L1: Yes, that is how we work.'
+  date: day 0.50
+- version: 9
+  by: owner
+  why: 'approved L2: Yes, that is how we work.'
+  date: day 0.50

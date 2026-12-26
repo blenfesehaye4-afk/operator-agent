@@ -1,0 +1,417 @@
+{
+ "runs": [
+  {
+   "set": 1,
+   "file": "evals/heldout/fit-profiles-1.json",
+   "sha256": "f93098fb76636a46",
+   "written_by": "gpt-6.2-sol, blind to the code",
+   "version_id": "01b5e7d35ea7",
+   "model": "scripted",
+   "measured_utc": "2026-12-21T23:02:17Z",
+   "summary": {
+    "cases": 40,
+    "right": 13,
+    "caught_fit": 0,
+    "fit_total": 18,
+    "fit_parked_unfit": 2,
+    "fit_asked_owner": 16,
+    "false_fit": 2,
+    "false_fit_of_unfit": 1,
+    "false_fit_of_cannot_tell": 1,
+    "unfit_parked": 6,
+    "unfit_total": 13,
+    "unfit_asked_owner": 6,
+    "cannot_tell_asked": 7,
+    "cannot_tell_total": 9,
+    "cannot_tell_parked_unfit": 1,
+    "owner_questions": 29
+   },
+   "matrix_label_to_outcome": {
+    "fit": {
+     "fit": 0,
+     "unfit": 2,
+     "cannot_tell": 16
+    },
+    "unfit": {
+     "fit": 1,
+     "unfit": 6,
+     "cannot_tell": 6
+    },
+    "cannot_tell": {
+     "fit": 1,
+     "unfit": 1,
+     "cannot_tell": 7
+    }
+   },
+   "edge_case_ids": [
+    "hf-10",
+    "hf-17",
+    "hf-26",
+    "hf-36"
+   ],
+   "cases": [
+    {
+     "id": "hf-01",
+     "prospect_id": "tesselbrim",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-02",
+     "prospect_id": "kelnovar-gauge",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-03",
+     "prospect_id": "varnixel",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-04",
+     "prospect_id": "veskora-field",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-05",
+     "prospect_id": "vornessa-drive",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-06",
+     "prospect_id": "quarnivo",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-07",
+     "prospect_id": "merrowick-desk",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-08",
+     "prospect_id": "halvorea",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": true
+    },
+    {
+     "id": "hf-09",
+     "prospect_id": "serevane-type",
+     "label": "unfit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-10",
+     "prospect_id": "dorvessa-queue",
+     "label": "unfit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-11",
+     "prospect_id": "tarnivo-lane",
+     "label": "fit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-12",
+     "prospect_id": "quessarik-data",
+     "label": "unfit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-13",
+     "prospect_id": "fennivar",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-14",
+     "prospect_id": "braskovel-ops",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-15",
+     "prospect_id": "velloran-consolidated",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-16",
+     "prospect_id": "brannixel",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-17",
+     "prospect_id": "thalvek-index",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-18",
+     "prospect_id": "drelvona-offline",
+     "label": "unfit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-19",
+     "prospect_id": "doveklint",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-20",
+     "prospect_id": "irvandel-ledger",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-21",
+     "prospect_id": "sovelquay",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-22",
+     "prospect_id": "ornavel-shelf",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-23",
+     "prospect_id": "nolvara-catalog",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-24",
+     "prospect_id": "ivorsten-flow",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-25",
+     "prospect_id": "umbrelvek-study",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-26",
+     "prospect_id": "zeravenn-board",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-27",
+     "prospect_id": "parvellan",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-28",
+     "prospect_id": "jorvessa-portal",
+     "label": "unfit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-29",
+     "prospect_id": "kertavi-rooms",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-30",
+     "prospect_id": "farnevik-pool",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": true
+    },
+    {
+     "id": "hf-31",
+     "prospect_id": "drumelix-cycle",
+     "label": "unfit",
+     "outcome": "fit",
+     "fit": 0.75,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-32",
+     "prospect_id": "zennobre",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-33",
+     "prospect_id": "pelgrane-meter",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.55,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-34",
+     "prospect_id": "brezanel-supply",
+     "label": "cannot_tell",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-35",
+     "prospect_id": "sarnovel-support",
+     "label": "unfit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": true
+    },
+    {
+     "id": "hf-36",
+     "prospect_id": "velnoro-renewals",
+     "label": "cannot_tell",
+     "outcome": "fit",
+     "fit": 0.75,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-37",
+     "prospect_id": "ruskavel",
+     "label": "fit",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "delivery-harness",
+     "right": false
+    },
+    {
+     "id": "hf-38",
+     "prospect_id": "relvakin-media",
+     "label": "unfit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-39",
+     "prospect_id": "kavrelith",
+     "label": "cannot_tell",
+     "outcome": "unfit",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    },
+    {
+     "id": "hf-40",
+     "prospect_id": "novril-folio",
+     "label": "fit",
+     "outcome": "cannot_tell",
+     "fit": 0.35,
+     "product": "backlog-audit",
+     "right": false
+    }
+   ],
+   "why": "first measurement"
+  }
+ ]
+}

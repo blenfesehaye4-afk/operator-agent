@@ -1,0 +1,104 @@
+# A FILLED contract map for the local fake (fake_world.py + fake_simhours.py). Same format as ../contract_map.yaml;
+# every TODO-CONTRACT replaced with the fake's names. On Wednesday the real map is filled the same way.
+contract:
+  name: fake-operator
+  version: fake-1
+  time:
+    unit: iso
+
+inbound:
+  tools:
+    - name: fake_describe
+      mode: describe
+    - name: fake_deliver
+      mode: envelope
+      type: type
+      id: event_id
+      data: data
+      answer: ack
+    - name: fake_kill_switch
+      mode: kill_switch
+      on: "on"
+  webhooks:
+    type: type
+    id: id
+    data: data
+  events:
+    run.started:
+      concept: run_start
+      fields: {run_id: run_id, virtual_now: virtual_now, world_url: world.mcp_url, world_token: world.app_token}
+    prospect.created:
+      concept: new_prospect
+      fields:
+        prospect_id: company.id
+        company_name: company.name
+        size: company.size
+        builds: company.builds
+        public_notes: company.public_notes
+        virtual_now: virtual_now
+        people:
+          path: people
+          item: {id: id, name: name, role: role, address: email}
+    mail.received:
+      concept: reply_received
+      fields: {from_address: from, subject: subject, body: body, virtual_now: virtual_now}
+    approval.decided:
+      concept: owner_decision
+      fields: {remote_id: approval_id, decision: decision, note: note, virtual_now: virtual_now}
+    owner.changed:
+      concept: owner_change
+      fields: {what: what, product_id: product_id, price_usd: price_usd, pilot_price_usd: pilot_price_usd,
+               rule_id: rule_id, text: text, params: params, honour_quotes: honour_quotes, why: why,
+               virtual_now: virtual_now}
+    order.status:
+      concept: pilot_status
+      fields: {order_id: order_id, state: state, stage: stage, virtual_now: virtual_now}
+    tick:
+      concept: heartbeat
+      fields: {virtual_now: virtual_now}
+    run.ended:
+      concept: run_end
+      fields: {run_id: run_id}
+
+outbound:
+  mail:
+    send:
+      tool: fake_mail_send
+      args: {to: to, subject: subject, body: body, idempotency_key: idempotency_key}
+      result: {status: status, message_id: message_id}
+    lookup:
+      tool: fake_mail_lookup
+      args: {idempotency_key: idempotency_key}
+      result: {found: found}
+  pipeline:
+    update:
+      tool: fake_pipeline_update
+      args: {prospect_id: prospect_id, stage: stage, note: reason, idempotency_key: idempotency_key}
+      result: {ok: ok}
+  calendar:
+    book:
+      tool: fake_calendar_book
+      args: {prospect_id: prospect_id, person_id: person_id, slot: slot, idempotency_key: idempotency_key}
+      result: {booking_id: booking_id}
+    lookup:
+      tool: fake_calendar_lookup
+      args: {idempotency_key: idempotency_key}
+      result: {found: found, booking_id: booking_id}
+  approvals:
+    request:
+      tool: fake_approval_request
+      args: {kind: kind, prospect_id: prospect_id, summary: summary, details: args, external_id: approval_id,
+             idempotency_key: idempotency_key}
+      result: {remote_id: approval_id}
+  delivery:
+    submit_order:
+      tool: fake_submit_order
+      args: {order_id: order_id, run_id: run_id, kind: kind, product_id: product_id, client_name: client_name,
+             request_text: request_text, virtual_now: virtual_now}
+      result: {accepted: accepted, product_id: product_id, message: message}
+    order_status:
+      tool: fake_order_status
+      args: {order_id: order_id}
+      result: {state: state, stage: stage}
+products:
+  harness-service: delivery-harness

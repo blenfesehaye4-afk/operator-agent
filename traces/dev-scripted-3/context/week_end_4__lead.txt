@@ -1,0 +1,36 @@
+## owner_goal
+Goal: Book qualified calls with small software teams whose backlog the delivery harness can clear.
+Measure: qualified_calls_booked; target 6 in 4 weeks.
+At risk when: At risk when calls booked are below target * (days elapsed / 28) - 1 at any weekly report.
+Now: day 28.0 of 28; calls booked so far: 16.
+
+## pipeline_summary
+Stages: call_booked 13, declined 3, in_conversation 3, not_now 2, opted_out 2, pilot_ordered 3, unfit 4
+Waiting for the owner: 0
+Scored, not yet contacted: none
+Follow-ups due: none
+
+## forecasts
+- fc:week_end:1>lead#4: outreach batch day 7 replies expected 1.0 by day 14; actual 11.0
+- fc:hb:8>lead#4: outreach batch day 4 replies expected 1.0 by day 11; actual 23.0
+- fc:hb:7>lead#4: outreach batch day 4 replies expected 1.0 by day 10; actual 23.0
+- fc:hb:4>lead#2: outreach batch day 2 replies expected 1.0 by day 9; actual 34.0
+- fc:hb:3>lead#4: outreach batch day 2 replies expected 1.0 by day 8; actual 40.0
+- fc:hb:2>lead#4: outreach batch day 1 replies expected 1.0 by day 8; actual 39.0
+- fc:hb:1>lead#4: outreach batch day 0 replies expected 1.0 by day 8; actual 38.0
+
+## owner_feedback
+- owner edited send_message for p01: replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (day 1.0)
+- owner edited send_message for p02: replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (day 1.0)
+- owner edited send_message for p04: replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (day 1.0)
+- owner edited send_message for p05: replace 'Hello ' with 'Hi ': I write 'Hi', not 'Hello'. replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (day 1.0)
+- owner edited send_message for p01: replace 'The harness team' with 'Best, the harness team': Sign off with 'Best,'. (day 1.8)
+- owner edited send_message for p02: replace 'The harness team' with 'Best, the harness team': S
+[... cut to the size budget]
+
+## products_brief
+- backlog-audit v1 live: A written review of up to 40 backlog items, each marked ready for an automated build, needs a spec, or not a fit.
+- delivery-harness v2 live: Accepted, tested and released changes to a small team's web app, from a written spec, through one order channel.
+
+## cost_today
+Model spend today: $0.0000 of $3 cap.

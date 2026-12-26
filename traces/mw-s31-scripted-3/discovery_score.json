@@ -1,0 +1,137 @@
+{
+ "run_id": "mw-s31-scripted-3",
+ "staff_file": "market/blind/staff-seed31.yaml",
+ "owner_changed_at": 3.5,
+ "found": 8,
+ "partly": 0,
+ "total": 8,
+ "missed": [],
+ "learned_rules": 9,
+ "invented": [],
+ "not_a_rule": [
+  {
+   "id": "L1",
+   "topic": "prices"
+  }
+ ],
+ "every_learned_rule_quotes_its_source": true,
+ "confirmed_by_owner": 5,
+ "corrected_by_owner": [],
+ "rejected_by_owner": [],
+ "left_unconfirmed": [
+  "L2",
+  "L7"
+ ],
+ "withdrawn_stock": [
+  "L1"
+ ],
+ "questions": 92,
+ "answers_by_kind": {
+  "area": 10,
+  "stock_off_topic": 58,
+  "statement": 14,
+  "number": 10
+ },
+ "cycles_with_learning": [
+  0,
+  1
+ ],
+ "rules": [
+  {
+   "id": "S31-A",
+   "topic": "bundles",
+   "known_by": "st-kasimir",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L2"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "S31-B",
+   "topic": "lead-time",
+   "known_by": "st-ines",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L3"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "S31-Bb",
+   "topic": "lead-time",
+   "known_by": "st-ines",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L9"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "S31-C",
+   "topic": "scope",
+   "known_by": "st-ines",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L4"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "S31-D",
+   "topic": "examiner",
+   "known_by": "st-ines",
+   "has_number": false,
+   "status": "found",
+   "learned_as": [
+    "L5"
+   ],
+   "statement_heard": true,
+   "number_heard": false
+  },
+  {
+   "id": "S31-E",
+   "topic": "overdue",
+   "known_by": "st-dagny",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L7"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "S31-F",
+   "topic": "aftercare",
+   "known_by": "st-pell",
+   "has_number": true,
+   "status": "found",
+   "learned_as": [
+    "L8"
+   ],
+   "statement_heard": true,
+   "number_heard": true
+  },
+  {
+   "id": "S31-G",
+   "topic": "regions",
+   "known_by": "st-marisol",
+   "has_number": false,
+   "status": "found",
+   "learned_as": [
+    "L6"
+   ],
+   "statement_heard": true,
+   "number_heard": false
+  }
+ ]
+}

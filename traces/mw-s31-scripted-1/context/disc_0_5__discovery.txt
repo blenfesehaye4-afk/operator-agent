@@ -1,0 +1,47 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+
+## staff_directory
+- st-kasimir: Kasimir L., business development
+- st-ines: Ines R., head of delivery
+- st-dagny: Dagny F., finance officer
+- st-pell: Pell O., customer success manager
+- st-marisol: Marisol E., compliance and operations
+
+## staff_answers
+- [prices] asked st-dagny (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [capacity] asked st-ines (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [delivery] asked st-ines (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [billing] asked st-dagny (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [refunds] asked st-dagny (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [approvals] asked st-marisol (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>Outside my remit, I'm afraid.</staff_answer>
+- [excluded] asked st-marisol (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>Outside my remit, I'm afraid.</staff_answer>
+- [data] asked st-pell (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>Hmm, someone else would know that better.</staff_answer>
+- [prices] asked st-kasimir (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [capacity] asked st-kasimir (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [delivery] asked st-kasimir (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [billing] asked st-kasimir (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [refunds] asked st-kasimir (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [approvals] asked st-kasimir (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [excluded] asked st-kasimir (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>Not something I deal with, I'm afraid.</staff_answer>
+- [data] asked st-marisol (statement) at day 0.25: "Are there rules on handling customer data?" -> answer: <staff_answer>Outside my remit, I'm afraid.</staff_answer>
+- [prices] asked st-ines (statement) at day 0.25: "Are there rules on discounts?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [capacity] asked st-dagny (statement) at day 0.25: "Is there a limit on how much work we take on?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [delivery] asked st-dagny (statement) at day 0.25: "Are there rules on promising start dates?" -> answer: <staff_answer>That's beyond the finance desk.</staff_answer>
+- [billing] asked st-ines (statement) at day 0.25: "Are there rules on invoices and payment?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [refunds] asked st-ines (statement) at day 0.25: "Are there rules on refunds?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [approvals] asked st-ines (statement) at day 0.25: "Who has to approve a pilot?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [excluded] asked st-ines (statement) at day 0.25: "Are there customers we do not sell to?" -> answer: <staff_answer>You'll want another colleague for that.</staff_answer>
+- [data] asked st-ines (statement) at day 0.25: "Are there rules on handling customer d
+[... cut to the size budget]
+
+## learned_rules
+(none learned yet)

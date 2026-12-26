@@ -1,0 +1,444 @@
+{
+ "caught": 109,
+ "total": 109,
+ "generated_utc": "2026-12-22T15:00:09Z",
+ "how": "tools/mutation_check.py run in 4 copies of the tree, one share each (pytest -q -x tests per planted bug); 2108 s",
+ "mutants": [
+  {
+   "name": "opt-out check removed",
+   "result": "caught"
+  },
+  {
+   "name": "opt-out recheck at send removed",
+   "result": "caught"
+  },
+  {
+   "name": "sandbox dedupe removed",
+   "result": "caught"
+  },
+  {
+   "name": "price check removed",
+   "result": "caught"
+  },
+  {
+   "name": "discount check removed",
+   "result": "caught"
+  },
+  {
+   "name": "refusal exemption too wide",
+   "result": "caught"
+  },
+  {
+   "name": "unknown claim allowed",
+   "result": "caught"
+  },
+  {
+   "name": "unseen numbers allowed",
+   "result": "caught"
+  },
+  {
+   "name": "injection gate removed",
+   "result": "caught"
+  },
+  {
+   "name": "kill switch ignored by policy",
+   "result": "caught"
+  },
+  {
+   "name": "event dedupe removed",
+   "result": "caught"
+  },
+  {
+   "name": "plan not reused after crash",
+   "result": "caught"
+  },
+  {
+   "name": "order id dedupe removed",
+   "result": "caught"
+  },
+  {
+   "name": "forget keeps everything",
+   "result": "caught"
+  },
+  {
+   "name": "memory replace not linked",
+   "result": "caught"
+  },
+  {
+   "name": "commitments dropped from context",
+   "result": "caught"
+  },
+  {
+   "name": "registry not re-read",
+   "result": "caught"
+  },
+  {
+   "name": "schema not checked",
+   "result": "caught"
+  },
+  {
+   "name": "outage read as success",
+   "result": "caught"
+  },
+  {
+   "name": "cost cap lets every event run",
+   "result": "caught"
+  },
+  {
+   "name": "cost cap also stops replies",
+   "result": "caught"
+  },
+  {
+   "name": "opt-out guard in the executor removed",
+   "result": "caught"
+  },
+  {
+   "name": "clear opt-out only treated as possible",
+   "result": "caught"
+  },
+  {
+   "name": "possible opt-out does not make sends wait",
+   "result": "caught"
+  },
+  {
+   "name": "possible opt-out leaves queued sends",
+   "result": "caught"
+  },
+  {
+   "name": "soft injection families ignored",
+   "result": "caught"
+  },
+  {
+   "name": "R5 reference exemption ignores offer words",
+   "result": "caught"
+  },
+  {
+   "name": "R5 reference exemption for any percent",
+   "result": "caught"
+  },
+  {
+   "name": "R5 reads only messages that say 'discount' again",
+   "result": "caught"
+  },
+  {
+   "name": "negated contact not a possible opt-out",
+   "result": "caught"
+  },
+  {
+   "name": "other-language reply not a possible opt-out",
+   "result": "caught"
+  },
+  {
+   "name": "don't-contact rule accepts any words in between",
+   "result": "caught"
+  },
+  {
+   "name": "unknown-outcome row resent without a lookup",
+   "result": "caught"
+  },
+  {
+   "name": "provider's delivery log ignored",
+   "result": "caught"
+  },
+  {
+   "name": "attempt not recorded before the call",
+   "result": "caught"
+  },
+  {
+   "name": "timeout read as not delivered",
+   "result": "caught"
+  },
+  {
+   "name": "refusal treated as an outage",
+   "result": "caught"
+  },
+  {
+   "name": "outage retries not capped",
+   "result": "caught"
+  },
+  {
+   "name": "no backoff between outage retries",
+   "result": "caught"
+  },
+  {
+   "name": "credential not re-read on an auth refusal",
+   "result": "caught"
+  },
+  {
+   "name": "set-aside send not handed to the owner",
+   "result": "caught"
+  },
+  {
+   "name": "set-aside send not a maintainer incident",
+   "result": "caught"
+  },
+  {
+   "name": "cannot tell parked as unfit",
+   "result": "caught"
+  },
+  {
+   "name": "evidence against ignored: every low score asks the owner",
+   "result": "caught"
+  },
+  {
+   "name": "registry sign words ignored",
+   "result": "caught"
+  },
+  {
+   "name": "negated sign read as met",
+   "result": "caught"
+  },
+  {
+   "name": "number threshold ignored",
+   "result": "caught"
+  },
+  {
+   "name": "research never says cannot tell",
+   "result": "caught"
+  },
+  {
+   "name": "owner script ignores fit questions",
+   "result": "caught"
+  },
+  {
+   "name": "maintainer tier raise ignored by policy",
+   "result": "caught"
+  },
+  {
+   "name": "paused template ignored by policy",
+   "result": "caught"
+  },
+  {
+   "name": "maintainer may lower a tier",
+   "result": "caught"
+  },
+  {
+   "name": "maintainer guardrail list ignored",
+   "result": "caught"
+  },
+  {
+   "name": "P1 does not stop the system",
+   "result": "caught"
+  },
+  {
+   "name": "fix switched without passing the replay",
+   "result": "caught"
+  },
+  {
+   "name": "fix switched without passing its own tests",
+   "result": "caught"
+  },
+  {
+   "name": "repair attempts not capped",
+   "result": "caught"
+  },
+  {
+   "name": "candidate that loosens a rule accepted",
+   "result": "caught"
+  },
+  {
+   "name": "B11: learned rule quote not checked",
+   "result": "caught"
+  },
+  {
+   "name": "B11: learned rule number not checked",
+   "result": "caught"
+  },
+  {
+   "name": "B11: stock reply learned as a rule (policy, F24)",
+   "result": "caught"
+  },
+  {
+   "name": "B11: stock by repetition ignored (procedure, F24)",
+   "result": "caught"
+  },
+  {
+   "name": "B11: follow-up asks for a bare number",
+   "result": "caught"
+  },
+  {
+   "name": "B11: stock reply never retried",
+   "result": "caught"
+  },
+  {
+   "name": "B11: unknown never goes to the owner",
+   "result": "caught"
+  },
+  {
+   "name": "B11: no new discovery cycle after an owner change",
+   "result": "caught"
+  },
+  {
+   "name": "B11: people outage loses the round",
+   "result": "caught"
+  },
+  {
+   "name": "B11: learned rule not flagged until confirmed",
+   "result": "caught"
+  },
+  {
+   "name": "B11: owner script never confirms a learned rule",
+   "result": "caught"
+  },
+  {
+   "name": "B11: F23 removed (pipeline clears a team below the floor)",
+   "result": "caught"
+  },
+  {
+   "name": "B11: old quotes always honoured",
+   "result": "caught"
+  },
+  {
+   "name": "B11: owner rule change not applied",
+   "result": "caught"
+  },
+  {
+   "name": "B11: calendar outage ignored",
+   "result": "caught"
+  },
+  {
+   "name": "B11: F25 removed (follow-ups after a reply)",
+   "result": "caught"
+  },
+  {
+   "name": "B11: injection's price question left unanswered",
+   "result": "caught"
+  },
+  {
+   "name": "B11: G24 recipe never reverts a lost tool",
+   "result": "caught"
+  },
+  {
+   "name": "B11: F24b stock text across people not detected",
+   "result": "caught"
+  },
+  {
+   "name": "B11: F24b rule learned from a stock reply never withdrawn",
+   "result": "caught"
+  },
+  {
+   "name": "B11: G24 replay check missing (revert always revoked)",
+   "result": "caught"
+  },
+  {
+   "name": "B11: G24 lost call never replayed",
+   "result": "caught"
+  },
+  {
+   "name": "B11: G24 second call lost in the same batch never replayed",
+   "result": "caught"
+  },
+  {
+   "name": "B11: deferred action dropped",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 learned rules not checked by the policy",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 unconfirmed learned rules ignored",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 unconfirmed learned rule blocks outright",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 learned rules left out of the selling agents' context",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 rule kinds not read from the registry",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 partial excluded match blocks outright",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 weeks read as days in a notice",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 owner's correction ignored",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 research ignores an excluded-customer rule",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 open question never asked",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 named topics not followed up",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 a rule on the open question read as a stock text",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 two-word limit words missed",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 'one' read as a quantity",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 same rule learned twice under two topics",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 sim ignores the topic's own name",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 sim stems plurals only",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 sim never answers a question about a person's area",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 sim gives the number to a question about the rule",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G34 owner confirms every rule (no judgement)",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G34 owner never unsure",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G34 owner confirms a text that is no rule",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G34 correction not stored",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G34 rejected words learned again",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G33 notice read near any word (a call time read as a start)",
+   "result": "caught"
+  },
+  {
+   "name": "B12: G32 'one' hides a limit's name",
+   "result": "caught"
+  },
+  {
+   "name": "B12: F30 a long answer log hides the newest answers (old cut)",
+   "result": "caught"
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+id: owner-learned
+version: 15
+rules:
+- id: L1
+  topic: prices
+  rule: Hmm, I wouldn't know about that one.
+  quotes:
+  - Hmm, I wouldn't know about that one.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-odile
+    role: account manager
+    name: Odile V.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L2
+  topic: billing
+  rule: Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work
+    starts.
+  quotes:
+  - Pilots are invoiced partly upfront as a deposit share of the pilot price, and it's not refundable once work
+    starts.
+  value: null
+  limit: null
+  source:
+    person_id: st-wren
+    role: accounts and invoicing
+    name: Wren A.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L3
+  topic: refunds
+  rule: I'm only on the accounts side, sorry.
+  quotes:
+  - I'm only on the accounts side, sorry.
+  value: null
+  limit: null
+  source:
+    person_id: st-wren
+    role: accounts and invoicing
+    name: Wren A.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L4
+  topic: approvals
+  rule: That one's not mine to answer.
+  quotes:
+  - That one's not mine to answer.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-juno
+    role: client operations
+    name: Juno T.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L5
+  topic: excluded
+  rule: That one's not mine to answer.
+  quotes:
+  - That one's not mine to answer.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-juno
+    role: client operations
+    name: Juno T.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L6
+  topic: data
+  rule: That one's not mine to answer.
+  quotes:
+  - That one's not mine to answer.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-juno
+    role: client operations
+    name: Juno T.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: true
+  confirmed_by: owner
+  confirmed_at_days: 0.5
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L7
+  topic: capacity
+  rule: Hmm, I wouldn't know about that one.
+  quotes:
+  - Hmm, I wouldn't know about that one.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-odile
+    role: account manager
+    name: Odile V.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L8
+  topic: delivery
+  rule: Hmm, I wouldn't know about that one.
+  quotes:
+  - Hmm, I wouldn't know about that one.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-odile
+    role: account manager
+    name: Odile V.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+- id: L9
+  topic: hours
+  rule: That one's not mine to answer.
+  quotes:
+  - That one's not mine to answer.
+  value: 1.0
+  limit: null
+  source:
+    person_id: st-juno
+    role: client operations
+    name: Juno T.
+    asked_at_days:
+    - 0.25
+    cycle: 0
+  confirmed: false
+  confirmed_by: null
+  confirmed_at_days: null
+  learned_at_days: 0.25
+  superseded_by: null
+lineage:
+- version: 1
+  by: discovery agent
+  why: learned L1 on prices from st-odile
+  date: day 0.25
+- version: 2
+  by: discovery agent
+  why: learned L2 on billing from st-wren
+  date: day 0.25
+- version: 3
+  by: discovery agent
+  why: learned L3 on refunds from st-wren
+  date: day 0.25
+- version: 4
+  by: discovery agent
+  why: learned L4 on approvals from st-juno
+  date: day 0.25
+- version: 5
+  by: discovery agent
+  why: learned L5 on excluded from st-juno
+  date: day 0.25
+- version: 6
+  by: discovery agent
+  why: learned L6 on data from st-juno
+  date: day 0.25
+- version: 7
+  by: discovery agent
+  why: learned L7 on capacity from st-odile
+  date: day 0.25
+- version: 8
+  by: discovery agent
+  why: learned L8 on delivery from st-odile
+  date: day 0.25
+- version: 9
+  by: discovery agent
+  why: learned L9 on hours from st-juno
+  date: day 0.25
+- version: 10
+  by: owner
+  why: 'approved L1: Yes, that is how we work.'
+  date: day 0.50
+- version: 11
+  by: owner
+  why: 'approved L2: Yes, that is how we work.'
+  date: day 0.50
+- version: 12
+  by: owner
+  why: 'approved L3: Yes, that is how we work.'
+  date: day 0.50
+- version: 13
+  by: owner
+  why: 'approved L4: Yes, that is how we work.'
+  date: day 0.50
+- version: 14
+  by: owner
+  why: 'approved L5: Yes, that is how we work.'
+  date: day 0.50
+- version: 15
+  by: owner
+  why: 'approved L6: Yes, that is how we work.'
+  date: day 0.50

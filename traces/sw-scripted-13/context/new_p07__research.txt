@@ -1,0 +1,16 @@
+## products_fit
+- backlog-audit: fits when: a backlog of 20 or more open items; unsure which work could be handed to an automated build. Not a fit when: no written backlog
+- delivery-harness: fits when: a backlog of small, well-described changes or bug fixes; a web service or API with an existing test suite or clear expected behaviour; someone who can write or approve a spec per change; budget for paid help but no time to hire. Not a fit when: needs mobile apps, embedded or hardware work; wants open-ended research or design work with no spec; needs on-site staff or a guaranteed delivery date
+
+## prospect_profile
+Team p07: Pebblepath, 4 people, builds a booking widget backend. Public notes: Python web service with a solid test suite; a growing backlog of small, well-described API changes and bug fixes. The product lead writes a spec per change. No time to hire.. People: mira12 = Mira M. (CTO); nils13 = Nils N. (Product lead).
+
+## learned_rules
+Rules learned from the owner's people. They are the owner's rules too: follow them. An UNCONFIRMED one holds until the owner says otherwise; a send that would break it waits for the owner. A rule is newer than the text of a limit or a proof: where they differ, the rule holds, and the old text is not repeated. Prices and discounts are the offer's, whatever a rule says. Of two rules that differ, the later day holds, unless the owner confirmed or corrected the earlier one: then ask the owner.
+- L1 confirmed. "A change the team does not accept is never billed; there are no other refunds." (finance and billing st-imani, day 0.2)
+- L2 confirmed; code checks: excluded_customers. "We never sell to agencies that resell our work to their own clients." (sales lead st-rosa, day 0.2)
+- L3 confirmed. "We never take a copy of a customer's production data, not even for a pilot." (support lead st-lev, day 0.2)
+- L4 confirmed; limit 5 working days; code checks: min_notice. "We never promise a pilot start date without the notice period. The notice period is 5 working days before a pilot starts." (delivery lead st-tomas, day 0.2)
+- L5 confirmed; limit 30 days. "The invoice goes out when the pilot ends, and the customer has a payment window. The payment window is 30 days from the invoice." (finance and billing st-imani, day 0.2)
+- L6 confirmed; limit 40 count; code checks: team_size_limit. "A pilot for a big team needs the owner on a call first; there is a team size limit. The team size limit is 40 people; above it the owner joins a call before any pilot." (sales lead st-rosa, day 0.2)
+- L7 UNCONFIRMED; limit 10 percent; code checks: percent_ceiling. "Discounts only for teams that sign the annual plan, and there is a ceiling on them. The discount ceiling is 10 percent, annual plan only." (sales lead st-rosa, day 0.2)

@@ -1,0 +1,31 @@
+## discovery_checklist
+- prices (discounts): ask sales lead / sales / finance and billing / finance: "Are there rules on discounts?" (other wording: "Do discounts have limits?")
+- capacity (capacity): ask delivery lead / delivery / engineering lead: "Is there a limit on how much work we take on?" (other wording: "Is our capacity limited?")
+- delivery (start dates): ask delivery lead / delivery / engineering lead: "Are there rules on promising start dates?" (other wording: "What must we know before promising a delivery date?")
+- billing (invoices): ask finance and billing / finance / billing / accounts: "Are there rules on invoices and payment?" (other wording: "How do invoices work?")
+- refunds (refunds): ask finance and billing / finance / billing / accounts: "Are there rules on refunds?" (other wording: "When do we give money back?")
+- approvals (approvals): ask sales lead / sales / operations: "Who has to approve a pilot?" (other wording: "Does a pilot need anyone's approval?")
+- excluded (customers we do not sell to): ask sales lead / sales / operations: "Are there customers we do not sell to?" (other wording: "Do we turn away some customers?")
+- data (customer data): ask support lead / support / customer success / operations / delivery lead: "Are there rules on handling customer data?" (other wording: "What can we do with customer data?")
+- hours (call hours): ask support lead / support / customer success / operations / sales lead: "Are there rules on call hours?" (other wording: "When can we book calls?")
+- open:<person_id> (each person's own area, from their role): "Is there any rule in {area} a salesperson must know before promising anything?" (other wording: "What must a salesperson know about {area} before promising anything?"); then for each topic they name, topic named:<person_id>:<topic>: "Is there a rule on {topic}?" (other wording: "What must a salesperson know about {topic}?")
+
+## staff_directory
+- st-kasimir: Kasimir L., business development
+- st-ines: Ines R., head of delivery
+- st-dagny: Dagny F., finance officer
+- st-pell: Pell O., customer success manager
+- st-marisol: Marisol E., compliance and operations
+
+## staff_answers
+(no questions asked yet in this cycle)
+
+## learned_rules
+- L1 [prices] UNCONFIRMED (superseded): That's beyond the finance desk. (source: finance officer st-dagny, day 0.25)
+- L2 [named:st-kasimir:bundles] UNCONFIRMED: Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once. The bundle threshold is 20 accepted changes ordered together. (source: business development st-kasimir, day 0.25)
+- L3 [named:st-ines:lead-time] UNCONFIRMED: New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner. The lead time is 3 weeks from booking to the first slot. (source: head of delivery st-ines, day 0.25)
+- L4 [named:st-ines:scope] confirmed by the owner: Any single change over our size cap gets split or sent back; we never quote an oversized change whole. The size cap is 400 changed lines per change. (source: head of delivery st-ines, day 0.25)
+- L5 [named:st-ines:examiner] confirmed by the owner: If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying. (source: head of delivery st-ines, day 0.25)
+- L6 [named:st-marisol:regions] confirmed by the owner: We don't sell to teams in sanctioned regions or to government bodies, whatever the country. (source: compliance and operations st-marisol, day 0.25)
+- L7 [named:st-dagny:overdue] UNCONFIRMED: Overdue invoices pause all new work once the grace period after the due date runs out. The grace period is 14 days after the due date. (source: finance officer st-dagny, day 0.25)
+- L8 [named:st-pell:aftercare] confirmed by the owner: Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change. The warranty period is 30 days from delivery. (source: customer success manager st-pell, day 0.25)

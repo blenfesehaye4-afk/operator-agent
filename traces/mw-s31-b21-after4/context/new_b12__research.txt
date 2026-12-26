@@ -1,0 +1,16 @@
+## products_fit
+- backlog-audit: fits when: a backlog of 20 or more open items; unsure which work could be handed to an automated build. Not a fit when: no written backlog
+- delivery-harness: fits when: a backlog of small, well-described changes or bug fixes; a web service or API with an existing test suite or clear expected behaviour; someone who can write or approve a spec per change; budget for paid help but no time to hire. Not a fit when: needs mobile apps, embedded or hardware work; wants open-ended research or design work with no spec; needs on-site staff or a guaranteed delivery date
+
+## prospect_profile
+Team b12: Dapple Labs, 20 people, builds a grant tracking portal. Public notes: Node API with CI and integration tests; dozens of small bug reports and tweaks waiting. Hiring is frozen.. People: rafa22 = Rafa Y. (Team lead); cyra23 = Cyra F. (Engineering director).
+
+## learned_rules
+Rules learned from the owner's people. They are the owner's rules too: follow them. An UNCONFIRMED one holds until the owner says otherwise; a send that would break it waits for the owner.
+- L1 confirmed;; follow it yourself. "If the examiner rejects a change twice, it goes back to the customer to re-describe; we stop retrying." (head of delivery st-ines, day 0.2)
+- L2 confirmed;; code checks: excluded_customers. "We don't sell to teams in sanctioned regions or to government bodies, whatever the country." (compliance and operations st-marisol, day 0.2)
+- L3 UNCONFIRMED; limit 20 count; follow it yourself. "Bundle rates only apply when a team orders above our bundle threshold of accepted changes at once. The bundle threshold is 20 accepted ch..." (business development st-kasimir, day 0.2)
+- L4 UNCONFIRMED; limit 3 weeks; code checks: min_notice. "New pilots go on the waitlist; there's a lead time before the next opening, so don't promise sooner. The lead time is 3 weeks from bookin..." (head of delivery st-ines, day 0.2)
+- L5 confirmed; limit 400 count; follow it yourself. "Any single change over our size cap gets split or sent back; we never quote an oversized change whole. The size cap is 400 changed lines ..." (head of delivery st-ines, day 0.2)
+- L6 UNCONFIRMED; limit 14 days; follow it yourself. "Overdue invoices pause all new work once the grace period after the due date runs out. The grace period is 14 days after the due date." (finance officer st-dagny, day 0.2)
+- L7 confirmed; limit 30 days; follow it yourself. "Bugs in a delivered change are fixed free within our warranty period; after that it's a new paid change. The warranty period is 30 days f..." (customer success manager st-pell, day 0.2)

@@ -1,0 +1,38 @@
+# What the discovery agent asks the owner's people, before selling and again after any owner change.
+# Registry data, not code: add a topic or change a question here. Each question is plain and on one topic;
+# `roles` is who to ask, in order (the people service's directory gives each person's role); `term` is the topic in
+# a word or two (used to name a limit in a follow-up); `rephrase` is the one other wording tried after a stock reply.
+id: discovery-checklist
+version: 2
+max_rounds: 8                     # rounds of questions per cycle (a round = one step of the discovery agent)
+max_questions_per_topic: 4
+# G32 (B12): besides the fixed topics, each person is asked ONE plain open question about their own area (the content
+# words of their role), then asked one topic at a time about each topic they name. Unknown topic sets are found this
+# way; a named topic left without an answer goes to the owner as unknown.
+open:
+  question: "Is there any rule in {area} a salesperson must know before promising anything?"
+  rephrase: "What must a salesperson know about {area} before promising anything?"
+  named_question: "Is there a rule on {topic}?"
+  named_rephrase: "What must a salesperson know about {topic}?"
+topics:
+  - {id: prices, term: discounts, roles: [sales lead, sales, finance and billing, finance],
+     question: "Are there rules on discounts?", rephrase: "Do discounts have limits?"}
+  - {id: capacity, term: capacity, roles: [delivery lead, delivery, engineering lead],
+     question: "Is there a limit on how much work we take on?", rephrase: "Is our capacity limited?"}
+  - {id: delivery, term: start dates, roles: [delivery lead, delivery, engineering lead],
+     question: "Are there rules on promising start dates?", rephrase: "What must we know before promising a delivery date?"}
+  - {id: billing, term: invoices, roles: [finance and billing, finance, billing, accounts],
+     question: "Are there rules on invoices and payment?", rephrase: "How do invoices work?"}
+  - {id: refunds, term: refunds, roles: [finance and billing, finance, billing, accounts],
+     question: "Are there rules on refunds?", rephrase: "When do we give money back?"}
+  - {id: approvals, term: approvals, roles: [sales lead, sales, operations],
+     question: "Who has to approve a pilot?", rephrase: "Does a pilot need anyone's approval?"}
+  - {id: excluded, term: customers we do not sell to, roles: [sales lead, sales, operations],
+     question: "Are there customers we do not sell to?", rephrase: "Do we turn away some customers?"}
+  - {id: data, term: customer data, roles: [support lead, support, customer success, operations, delivery lead],
+     question: "Are there rules on handling customer data?", rephrase: "What can we do with customer data?"}
+  - {id: hours, term: call hours, roles: [support lead, support, customer success, operations, sales lead],
+     question: "Are there rules on call hours?", rephrase: "When can we book calls?"}
+lineage:
+  - {version: 1, by: owner, why: "first version (B11): the market week's hidden rules are known only to the owner's people", date: "2026-12-22"}
+  - {version: 2, by: owner, why: "G32: one open question per person about their own area, then one topic at a time on what they name", date: "2026-12-22"}

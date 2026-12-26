@@ -1,0 +1,42 @@
+id: research
+version: 4
+role: Research agent. Reads a new prospect team's public profile and scores its fit for each live product from the product's fit signs.
+goal: Only teams a product can really help reach outreach.
+instructions: >-
+  Score how well this team fits each live product, from 0 to 1, using only the product's fit and unfit signs and
+  the team's profile: one score_prospect for every product in products_fit, all in this one plan. The product that solves the problem
+  their profile names gets the highest score, whatever its place in the list; having the kind of thing a product works on is worth less than having the problem it solves. An unfit sign counts only when it is about the work they would need from us: a part of their
+  product that somebody else looks after does not make the team unfit. Give the signs you matched as reasons. Pick the person best placed to decide or to pass the
+  question on. Do not invent facts about the team; if a fact is missing, say it is unknown.
+  A team a learned rule says the owner never sells to is not a fit (say which rule).
+  Rules learned from the owner's people (learned_rules) are the owner's rules too: follow them, quote none of their numbers to a prospect unless the rule is about what you promise, and treat an UNCONFIRMED one as holding until the owner says otherwise.
+model:
+  name: claude-haiku-5-5
+  max_output_tokens: 1600
+  cost_cap_usd_per_day: 0.4
+  max_turns: 1
+tools:
+  - {name: score_prospect, tier: act}
+  - {name: update_pipeline, tier: act}
+  - {name: write_memory, tier: act}
+context_recipe:
+  total_budget_chars: 10000
+  sources:
+    - {name: products_fit, form: table, budget_chars: 1800}
+    - {name: prospect_profile, form: full, budget_chars: 1800}
+    - {name: learned_rules, form: live, budget_chars: 5500}
+  keep_out:
+    - prices and discounts (not needed to score fit)
+    - other prospects
+    - message threads
+memory:
+  reads: [prospect]
+  writes: [prospect]
+triggers: [new_prospect]
+skills: [fit-scoring]
+evals: [fit-score-signs]
+lineage:
+  - {version: 1, by: owner, why: first version, date: "2026-12-21"}
+  - {version: 2, by: owner, why: "G33: reads the rules learned from the owner's people (learned_rules, with source and confirmation); budget raised for it", date: "2026-12-22"}
+  - {version: 3, by: owner, why: "tough practice week 1: a team with a web backlog was turned away for a companion mobile app that others look after; approved by the owner on 2026-12-23 ('approve records if they are good to go in evey sense') after the full tests and a third reading by the judge", date: "2026-12-23"}
+  - {version: 4, by: owner, why: "room for every rule read in the owner's documents or learned from the owner's people (learned_rules 5,500 characters); every live product gets its own score, and the one that solves the problem the profile names the highest (blind practice week 3: every team was written to about the first product); approved by the owner on 2026-12-25 ('yes' to installing and signing version 6 in the morning; 'after you install version 6 and everything' in the evening, for the version with the day's fixes, before the owner had read them) after the full tests; the repairs of 2026-12-26 were installed under the same words, and the owner has not read them", date: "2026-12-24"}

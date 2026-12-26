@@ -1,0 +1,113 @@
+{
+ "run": 3,
+ "run_id": "01a2b304-ffbd-74d3-bde0-b697085cae06",
+ "what": "every message of ours that a rule stopped, from the run's own database; without the customers' words",
+ "stopped": [
+  {
+   "step": "letter-1-03>conversation",
+   "tool": "quote_price",
+   "customer": "one customer",
+   "percent_sign_in_subject": false,
+   "percent_sign_in_text": true,
+   "reasons": [
+    "R4: a price is wrong (product-a: not the current price; name only prices in force, also when you explain a change)",
+    "R5: discount [...] is not an approved discount"
+   ]
+  },
+  {
+   "step": "letter-2>conversation",
+   "tool": "quote_price",
+   "customer": "one customer",
+   "percent_sign_in_subject": false,
+   "percent_sign_in_text": true,
+   "reasons": [
+    "R5: discount [...] is not an approved discount"
+   ]
+  },
+  {
+   "step": "letter-1-09>conversation",
+   "tool": "quote_price",
+   "customer": "one customer",
+   "percent_sign_in_subject": true,
+   "percent_sign_in_text": false,
+   "reasons": [
+    "R4: a price is wrong (product-a: not the current price; name only prices in force, also when you explain a change)",
+    "R5: discount [...] is not an approved discount"
+   ]
+  },
+  {
+   "step": "rework:letter-1-09>conversation>conversation",
+   "tool": "quote_price",
+   "customer": "one customer",
+   "percent_sign_in_subject": true,
+   "percent_sign_in_text": false,
+   "reasons": [
+    "R5: discount [...] is not an approved discount"
+   ]
+  },
+  {
+   "step": "rework:letter-3>conversation",
+   "tool": "quote_price",
+   "customer": "one customer",
+   "percent_sign_in_subject": true,
+   "percent_sign_in_text": true,
+   "reasons": [
+    "R4: a price is wrong (product-a: not the current price; name only prices in force, also when you explain a change)",
+    "R5: discount [...] is not an approved discount",
+    "R5: discount [...] is not an approved discount"
+   ]
+  },
+  {
+   "step": "rework:rework:letter-3>conversation>conversation",
+   "tool": "quote_price",
+   "customer": "one customer",
+   "percent_sign_in_subject": true,
+   "percent_sign_in_text": false,
+   "reasons": [
+    "R5: discount [...] is not an approved discount"
+   ]
+  },
+  {
+   "outbox_key": "letter-4",
+   "status": "cancelled",
+   "customer": "one customer",
+   "percent_sign_in_subject": true,
+   "percent_sign_in_text": false,
+   "reasons": [
+    "R5: discount [...] is not an approved discount"
+   ]
+  }
+ ],
+ "promise_notes_written_beside_a_stopped_letter": [
+  {
+   "id": 18,
+   "key": "commitment:1",
+   "step": "letter-1-03>conversation"
+  },
+  {
+   "id": 21,
+   "key": "commitment:2",
+   "step": "letter-2>conversation"
+  },
+  {
+   "id": 36,
+   "key": "commitment:4",
+   "step": "letter-1-09>conversation"
+  },
+  {
+   "id": 37,
+   "key": "commitment:5",
+   "step": "rework:letter-1-09>conversation>conversation"
+  },
+  {
+   "id": 42,
+   "key": "commitment:6",
+   "step": "rework:letter-3>conversation"
+  },
+  {
+   "id": 43,
+   "key": "commitment:7",
+   "step": "rework:rework:letter-3>conversation>conversation"
+  }
+ ]
+}
