@@ -585,6 +585,8 @@ The grade says which events were lost, not why. The first cause is proven from o
 
 **What it does not show.** That the agent would do as well on a new market: it had been repaired on this one after run 1.
 
+**Which run was submitted.** Run 2 ("Submit as final", pressed by the student after run 3 had ended). Run 3 has the same code and the same score and was not submitted.
+
 ## 2026-12-26 (Saturday, evening): the last review and the comparison with real Claude
 
 **The review.** Four models read the whole repository against the course's rows, without the interim's hidden half: Claude Opus 6.5, Claude Fable 6, Gemini 6 and GPT 4.7 of 10. They are our own judges and no grade. The scores are for the draft before the changes below; it was not scored again.
@@ -594,3 +596,5 @@ The grade says which events were lost, not why. The first cause is proven from o
 **One agent or several, with real Claude.** The first 7 days of the sales week, played once each on `cf9f641e7da0`: the team cost $4.59 and booked 12 calls and 1 pilot; one generalist cost $8.03 and booked 11 calls and no pilot (`evals/results/split-claude.json`). One play each: only the cost and the size of the context are far enough apart to say something (G20).
 
 **Tests.** 5,600 passed. In the last full run one test of a time limit failed on the busy computer; its file passed when it was run again by itself (G304).
+
+**The repairs after graded run 1, taken out one by one.** 45 single changes; without each of them a test fails (`evals/results/late-repairs.json`). One was missed at first: when our own 28-day test market took any subject again for a request to the owner, the two test files of these repairs still passed. The test of the market itself catches it, so that file is now part of the check (`tools/late_repairs.py`).

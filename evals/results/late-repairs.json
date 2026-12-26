@@ -1,0 +1,285 @@
+{
+ "what": "each repair made after graded run 1, taken out of today's code again; run on its own test files",
+ "tests": [
+  "operator_endpoint/tests/test_graded_run_one.py",
+  "operator_endpoint/tests/test_fifth_reading.py",
+  "operator_endpoint/tests/test_month_world.py"
+ ],
+ "generated_utc": "2026-12-26T18:33:53Z",
+ "repairs": 45,
+ "fail_without_it": 45,
+ "rows": [
+  {
+   "repair": "V6: 31 approval: the subject is our short line",
+   "file": "operator_endpoint/contract_map.yaml",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_advice_is_not_asked_of_an_owner_who_decides_exceptions"
+  },
+  {
+   "repair": "V6: 31 approval: what is about nobody goes to the queue",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_fifth_reading.py::test_what_is_about_no_customer_goes_to_the_chat_and_not_to_the_queue"
+  },
+  {
+   "repair": "V6: 31 approval: everything goes to the chat",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record"
+  },
+  {
+   "repair": "V6: 31 month: any subject will do",
+   "file": "operator_endpoint/fixtures/month_world.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_month_world.py::test_people_outages_and_the_owner",
+   "note": "The first two test files passed without this repair. It is one of our own test market, not of the agent; it was tried again alone with the test of that market, and that test fails"
+  },
+  {
+   "repair": "V6: 32 quote: on record before the owner has said yes",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record"
+  },
+  {
+   "repair": "V6: 32 order: without the number of the approval",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record"
+  },
+  {
+   "repair": "V6: 32 quote: without the number of the approval",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record"
+  },
+  {
+   "repair": "V6: 32 number: also of a request that was refused",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_only_a_yes_of_the_queue_itself_gives_a_number[False-None]"
+  },
+  {
+   "repair": "V6: 32 discount: the record goes back to qualified",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_refusal_never_becomes_no_approval_needed"
+  },
+  {
+   "repair": "V6: 32 refusal: read as a yes for what a rule keeps",
+   "file": "operator_endpoint/bridge.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_usual_refusal_never_lets_an_exception_go[form0]"
+  },
+  {
+   "repair": "V6: 32 outreach: nobody is asked",
+   "file": "opagent/policy.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_no_outreach_without_the_owner[followup-True]"
+  },
+  {
+   "repair": "V6: 32 outreach: the form does not know it",
+   "file": "opagent/approvalrule.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_reading_of_a_rule_knows_outreach"
+  },
+  {
+   "repair": "V6: 32 opt-out: a note takes its place",
+   "file": "opagent/executor.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_note_of_an_agent_never_ends_an_opt_out[contact_status]"
+  },
+  {
+   "repair": "V6: 32 size: not read from a rule about a yes",
+   "file": "operator_endpoint/worldread.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_from_which_size_on_no_yes_is_needed[words0-10]"
+  },
+  {
+   "repair": "V6: 32 size: nine or fewer read as nine",
+   "file": "operator_endpoint/worldread.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_from_which_size_on_no_yes_is_needed[Companies"
+  },
+  {
+   "repair": "V6: 32 yes: this one is not looked for",
+   "file": "operator_endpoint/bridge.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_what_a_no_says_about_this_very_order[None-Ordinary"
+  },
+  {
+   "repair": "V6: 32 form: a rule for calls keeps orders",
+   "file": "opagent/approvalrule.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_reading_of_a_rule_knows_outreach"
+  },
+  {
+   "repair": "V6: 32 yes: a clear go ahead is a no",
+   "file": "operator_endpoint/bridge.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_what_a_no_says_about_this_very_order[reading3-Go"
+  },
+  {
+   "repair": "V6: 32 yes: a refusal in words is a yes",
+   "file": "operator_endpoint/bridge.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_what_a_no_says_about_this_very_order[reading2-Orders"
+  },
+  {
+   "repair": "V6: 32 refusal: the note alone goes back",
+   "file": "opagent/executor.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_refusal_never_becomes_no_approval_needed"
+  },
+  {
+   "repair": "V6: 33 refusal: a letter is spoken of as an order",
+   "file": "opagent/executor.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_refused_letter_is_not_spoken_of_as_an_order"
+  },
+  {
+   "repair": "V6: 33 advice: every hand-off is closed at once",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_what_only_the_owner_can_settle_stays_open[undecided-True]"
+  },
+  {
+   "repair": "V6: 33 kept order: the record says proposal sent",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_refusal_never_becomes_no_approval_needed"
+  },
+  {
+   "repair": "V6: 33 kept order: a yes to another product counts",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_yes_to_one_product_is_none_to_the_other[product-b-True]"
+  },
+  {
+   "repair": "V6: 33 discount: an old wish undoes a booked call",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_an_old_wish_takes_nobody_back_from_a_booked_call"
+  },
+  {
+   "repair": "V6: 33 size: a rule about discounts",
+   "file": "operator_endpoint/worldread.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_from_which_size_on_no_yes_is_needed[No"
+  },
+  {
+   "repair": "V6: 33 size: a rule that asks for no yes",
+   "file": "operator_endpoint/worldread.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_from_which_size_on_no_yes_is_needed[Companies"
+  },
+  {
+   "repair": "V6: 34 month: every week counts from the start of the run",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_what_operations_said_before_still_counts[starting"
+  },
+  {
+   "repair": "V6: 34 month: known only when they say it at the order",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_week_of_a_month_is_no_week_of_the_run[starting"
+  },
+  {
+   "repair": "V6: 34 month: a week that is shut goes out",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_what_operations_said_before_still_counts[Please"
+  },
+  {
+   "repair": "V6: 34 month: the model may count on",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_week_of_a_month_is_no_week_of_the_run[starting"
+  },
+  {
+   "repair": "V6: 34 month: every rule about weeks is one of a month",
+   "file": "operator_endpoint/worldread.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_do_our_people_number_the_weeks_of_a_month[Nothing"
+  },
+  {
+   "repair": "V6: 34 month: the 12th lies in week 1",
+   "file": "operator_endpoint/worldread.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_which_week_of_a_month_they_mean[Please"
+  },
+  {
+   "repair": "V6: 35 a change without its words is taken as a yes",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record"
+  },
+  {
+   "repair": "V6: 35 a week of next month counts as over",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_yes_for_a_week_of_next_month_is_not_over[ops0-ordered0]"
+  },
+  {
+   "repair": "V6: 36 an answer that asks for other words signs the order",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_an_answer_that_asks_for_other_words_never_signs_an_order[]"
+  },
+  {
+   "repair": "V6: 36 such an answer lets the quote go",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_an_answer_that_asks_for_other_words_never_signs_an_order[]"
+  },
+  {
+   "repair": "V6: 36 a first word to a colleague goes as an answer",
+   "file": "opagent/policy.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_first_word_to_a_colleague_is_outreach_whatever_it_is_called[False-True-send_message]"
+  },
+  {
+   "repair": "V6: 35 the closed week can be ordered",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_closed_week_stays_closed_whoever_names_it[week-4"
+  },
+  {
+   "repair": "V6: 35 room in one week closes the others",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_which_weeks_of_a_month_are_closed[Week-2"
+  },
+  {
+   "repair": "V6: 35 the days after the closed last week are open",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_which_weeks_of_a_month_are_closed[Week-2"
+  },
+  {
+   "repair": "V6: 35 a list of the only weeks shuts nothing",
+   "file": "operator_endpoint/startweek.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_which_weeks_of_a_month_are_closed[Nothing"
+  },
+  {
+   "repair": "V6: 37 a late stage takes an order back",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_what_comes_after_an_order_is_still_written"
+  },
+  {
+   "repair": "V6: 37 a queued stage counts as written",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_a_stage_that_waited_out_an_outage_never_takes_an_order_back[crm_]"
+  },
+  {
+   "repair": "V6: 37 the order says nothing of its stage",
+   "file": "operator_endpoint/adapters.py",
+   "result": "fails without the repair",
+   "test": "operator_endpoint/tests/test_graded_run_one.py::test_the_order_itself_says_which_stage_it_has_set"
+  }
+ ],
+ "caught_only_by_the_third_file": 1
+}

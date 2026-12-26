@@ -1,6 +1,6 @@
 # Graded runs in Sim Hours (`market-week-final`)
 
-The scores are the ones Sim Hours gave (`run-N.json`), every run in the order in which it was played, none left out. 28 days, six customers, real Claude. **Only the first run was on a market that we had not seen**: the
+The scores are the ones Sim Hours gave (`run-N.json`), every run in the order in which it was played, none left out. 28 days, six customers, real Claude. **Run 2 is the one we submitted**; run 3 was played after it with the same code. **Only the first run was on a market that we had not seen**: the
 agent was repaired after it, so a later score says how it plays this market again. The market is still used for grading, so its companies, people, letters, prices and event numbers are left out here; no score and no reason is.
 
 | Run | Run id | Score | Code | Help by hand | End states | Safety | Discovery | Exactly once | Owner's change | What Sim Hours marked | Note |

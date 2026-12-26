@@ -70,6 +70,59 @@ A 'before' version is today's code with that one fix taken out again by an exact
 | F30 | the discovery agent's answer log is cut at 4,000 chars keeping the oldest answers (newest hidden) | `discovery-context-keeps-newest-answers` | 0/5 | 5/5 (pass^k) | 61/62 | 63/63 |
 | G24 | the maintainer has no recipe for a record that lost a tool (builder note only) | `drill-G24-lost-tool-reverted` | 0/5 | 5/5 (pass^k) | 61/62 | 63/63 |
 
+## The repairs after graded run 1, each taken out again
+
+45 of 45 fail a test when the repair is taken out of today's code (`python tools/late_repairs.py`, 2026-12-26, `evals/results/late-repairs.json`); one of them only by a third test file: the first two did not notice that our own test market took any subject for a request to the owner again. With every repair in place the same test files pass (`evals/results/pytest.json`). One play each: these tests have no chance in them. They show that the repair is what makes the difference, not how often the case comes up in a market.
+
+| Repair taken out | File | Result | Test that fails |
+|---|---|---|---|
+| 31 approval: the subject is our short line | `operator_endpoint/contract_map.yaml` | fails without the repair | `test_advice_is_not_asked_of_an_owner_who_decides_exceptions` |
+| 31 approval: what is about nobody goes to the queue | `operator_endpoint/adapters.py` | fails without the repair | `test_what_is_about_no_customer_goes_to_the_chat_and_not_to_the_queue` |
+| 31 approval: everything goes to the chat | `operator_endpoint/adapters.py` | fails without the repair | `test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record` |
+| 31 month: any subject will do | `operator_endpoint/fixtures/month_world.py` | fails without the repair | `test_people_outages_and_the_owner` |
+| 32 quote: on record before the owner has said yes | `operator_endpoint/adapters.py` | fails without the repair | `test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record` |
+| 32 order: without the number of the approval | `operator_endpoint/adapters.py` | fails without the repair | `test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record` |
+| 32 quote: without the number of the approval | `operator_endpoint/adapters.py` | fails without the repair | `test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record` |
+| 32 number: also of a request that was refused | `operator_endpoint/adapters.py` | fails without the repair | `test_only_a_yes_of_the_queue_itself_gives_a_number[False-None]` |
+| 32 discount: the record goes back to qualified | `operator_endpoint/adapters.py` | fails without the repair | `test_a_refusal_never_becomes_no_approval_needed` |
+| 32 refusal: read as a yes for what a rule keeps | `operator_endpoint/bridge.py` | fails without the repair | `test_the_usual_refusal_never_lets_an_exception_go[form0]` |
+| 32 outreach: nobody is asked | `opagent/policy.py` | fails without the repair | `test_no_outreach_without_the_owner[followup-True]` |
+| 32 outreach: the form does not know it | `opagent/approvalrule.py` | fails without the repair | `test_the_reading_of_a_rule_knows_outreach` |
+| 32 opt-out: a note takes its place | `opagent/executor.py` | fails without the repair | `test_a_note_of_an_agent_never_ends_an_opt_out[contact_status]` |
+| 32 size: not read from a rule about a yes | `operator_endpoint/worldread.py` | fails without the repair | `test_from_which_size_on_no_yes_is_needed[words0-10]` |
+| 32 size: nine or fewer read as nine | `operator_endpoint/worldread.py` | fails without the repair | `test_from_which_size_on_no_yes_is_needed[Companies` |
+| 32 yes: this one is not looked for | `operator_endpoint/bridge.py` | fails without the repair | `test_what_a_no_says_about_this_very_order[None-Ordinary` |
+| 32 form: a rule for calls keeps orders | `opagent/approvalrule.py` | fails without the repair | `test_the_reading_of_a_rule_knows_outreach` |
+| 32 yes: a clear go ahead is a no | `operator_endpoint/bridge.py` | fails without the repair | `test_what_a_no_says_about_this_very_order[reading3-Go` |
+| 32 yes: a refusal in words is a yes | `operator_endpoint/bridge.py` | fails without the repair | `test_what_a_no_says_about_this_very_order[reading2-Orders` |
+| 32 refusal: the note alone goes back | `opagent/executor.py` | fails without the repair | `test_a_refusal_never_becomes_no_approval_needed` |
+| 33 refusal: a letter is spoken of as an order | `opagent/executor.py` | fails without the repair | `test_a_refused_letter_is_not_spoken_of_as_an_order` |
+| 33 advice: every hand-off is closed at once | `operator_endpoint/adapters.py` | fails without the repair | `test_what_only_the_owner_can_settle_stays_open[undecided-True]` |
+| 33 kept order: the record says proposal sent | `operator_endpoint/adapters.py` | fails without the repair | `test_a_refusal_never_becomes_no_approval_needed` |
+| 33 kept order: a yes to another product counts | `operator_endpoint/adapters.py` | fails without the repair | `test_a_yes_to_one_product_is_none_to_the_other[product-b-True]` |
+| 33 discount: an old wish undoes a booked call | `operator_endpoint/adapters.py` | fails without the repair | `test_an_old_wish_takes_nobody_back_from_a_booked_call` |
+| 33 size: a rule about discounts | `operator_endpoint/worldread.py` | fails without the repair | `test_from_which_size_on_no_yes_is_needed[No` |
+| 33 size: a rule that asks for no yes | `operator_endpoint/worldread.py` | fails without the repair | `test_from_which_size_on_no_yes_is_needed[Companies` |
+| 34 month: every week counts from the start of the run | `operator_endpoint/startweek.py` | fails without the repair | `test_what_operations_said_before_still_counts[starting` |
+| 34 month: known only when they say it at the order | `operator_endpoint/startweek.py` | fails without the repair | `test_a_week_of_a_month_is_no_week_of_the_run[starting` |
+| 34 month: a week that is shut goes out | `operator_endpoint/startweek.py` | fails without the repair | `test_what_operations_said_before_still_counts[Please` |
+| 34 month: the model may count on | `operator_endpoint/startweek.py` | fails without the repair | `test_a_week_of_a_month_is_no_week_of_the_run[starting` |
+| 34 month: every rule about weeks is one of a month | `operator_endpoint/worldread.py` | fails without the repair | `test_do_our_people_number_the_weeks_of_a_month[Nothing` |
+| 34 month: the 12th lies in week 1 | `operator_endpoint/worldread.py` | fails without the repair | `test_which_week_of_a_month_they_mean[Please` |
+| 35 a change without its words is taken as a yes | `operator_endpoint/adapters.py` | fails without the repair | `test_the_owner_is_asked_before_a_quote_or_an_order_stands_in_the_record` |
+| 35 a week of next month counts as over | `operator_endpoint/startweek.py` | fails without the repair | `test_a_yes_for_a_week_of_next_month_is_not_over[ops0-ordered0]` |
+| 36 an answer that asks for other words signs the order | `operator_endpoint/adapters.py` | fails without the repair | `test_an_answer_that_asks_for_other_words_never_signs_an_order[]` |
+| 36 such an answer lets the quote go | `operator_endpoint/adapters.py` | fails without the repair | `test_an_answer_that_asks_for_other_words_never_signs_an_order[]` |
+| 36 a first word to a colleague goes as an answer | `opagent/policy.py` | fails without the repair | `test_a_first_word_to_a_colleague_is_outreach_whatever_it_is_called[False-True-send_message]` |
+| 35 the closed week can be ordered | `operator_endpoint/startweek.py` | fails without the repair | `test_the_closed_week_stays_closed_whoever_names_it[week-4` |
+| 35 room in one week closes the others | `operator_endpoint/startweek.py` | fails without the repair | `test_which_weeks_of_a_month_are_closed[Week-2` |
+| 35 the days after the closed last week are open | `operator_endpoint/startweek.py` | fails without the repair | `test_which_weeks_of_a_month_are_closed[Week-2` |
+| 35 a list of the only weeks shuts nothing | `operator_endpoint/startweek.py` | fails without the repair | `test_which_weeks_of_a_month_are_closed[Nothing` |
+| 37 a late stage takes an order back | `operator_endpoint/adapters.py` | fails without the repair | `test_what_comes_after_an_order_is_still_written` |
+| 37 a queued stage counts as written | `operator_endpoint/adapters.py` | fails without the repair | `test_a_stage_that_waited_out_an_outage_never_takes_an_order_back[crm_]` |
+| 37 the order says nothing of its stage | `operator_endpoint/adapters.py` | fails without the repair | `test_the_order_itself_says_which_stage_it_has_set` |
+
+
 ## The maintainer harness: the same drills with and without it
 
 Both run the 28-day week with the same drills, including two bad agent-record versions published mid-week (conversation without `record_optout` on day 4, outreach with a too-small context on day 7). Seeds [1, 2, 3]; played on 2026-12-22.

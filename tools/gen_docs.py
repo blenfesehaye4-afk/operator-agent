@@ -491,6 +491,12 @@ def failures() -> str:
                           f"{b['summary']['pass_k_cases']}/{b['summary']['cases']}" if b else "-",
                           f"{cur['summary']['pass_k_cases']}/{cur['summary']['cases']}" if cur else "-"])
     out.append(table(["Fix", "Before = without", "Case", "Before", "After", "Suite pass^k before", "Suite after"], frows))
+    late = jload(ROOT / "evals" / "results" / "late-repairs.json")
+    if late:
+        out.append("\n## The repairs after graded run 1, each taken out again\n")
+        out.append(f"{late['fail_without_it']} of {late['repairs']} fail a test when the repair is taken out of today's code (`python tools/late_repairs.py`, {late['generated_utc'][:10]}, `evals/results/late-repairs.json`); one of them only by a third test file: the first two did not notice that our own test market took any subject for a request to the owner again. With every repair in "
+                   "place the same test files pass (`evals/results/pytest.json`). One play each: these tests have no chance in them. They show that the repair is what makes the difference, not how often the case comes up in a market.\n")
+        out.append(table(["Repair taken out", "File", "Result", "Test that fails"], [[r["repair"][4:], f"`{r['file']}`", r["result"], f"`{r['test'].split('::')[-1][:110]}`" if r.get("test") else "-"] for r in late["rows"]]) + "\n")
     w_on, w_off = ev["weeks"].get("final-main") or ev["weeks"].get("main"), ev["weeks"].get("final-no-maintainer") or ev["weeks"].get("main-no-maintainer")
     if w_on and w_off:
         out.append("\n## The maintainer harness: the same drills with and without it\n")
@@ -615,7 +621,7 @@ def claims(run_id: str) -> str:
                   "`tests/test_maintainer.py`"])
     c.append([f"Evals: pass^{cur['k']} = {cur['summary'].get('pass_k_cases')} of {cur['summary'].get('cases')} cases on "
               "the current version (scripted model); before-and-after for "
-              f"{len({v[0] for v in __import__('evals.run', fromlist=['VERSIONS']).VERSIONS.values() if v[0]})} fixes. The later repairs (from 23 December) have a test each and no measured before (G298)",
+              f"{len({v[0] for v in __import__('evals.run', fromlist=['VERSIONS']).VERSIONS.values() if v[0]})} fixes. The later repairs have a test each; a measured before exists only for changes made after graded run 1 (`evals/results/late-repairs.json`, G298)",
               "`evals/results/cases-*.json`, `evals/RESULTS.md`, FAILURES.md"])
     cc = (ev["cases"].get("current") or {}).get("cases", {})
     act = [(sid, cid) for sid, cid, _k, _d in SCENARIOS]
@@ -715,7 +721,7 @@ def claims(run_id: str) -> str:
                   f"`records/practice-market/README.md`, `records/practice-market/run-1.json` to `run-{len(r)}.json` (the grade as Sim Hours gave it), `tools/practice_runs.py --check`"])
     r = pr.rows(pr.GRADED)
     if r:
-        c.append([f"Graded market of Sim Hours (28 days, six customers), every run in its order, scores given by Sim Hours: **{graded_scores().replace(', then', ',')}**. Only the first run was on a market that we had not "
+        c.append([f"Graded market of Sim Hours (28 days, six customers), every run in its order, scores given by Sim Hours: **{graded_scores().replace(', then', ',')}**. Run 2 is the submitted one; run 3 was played after it with the same code. Only the first run was on a market that we had not "
                   "seen; the agent was repaired after it (G252 to G260). In run 3 one customer's second letter about a discount got no answer (G292)",
                   f"`records/graded-market/README.md`, `records/graded-market/run-1.json`{f' to `run-{len(r)}.json`' if len(r) > 1 else ''} (the grade as Sim Hours gave it), `tools/practice_runs.py --check`"])
     rows, closed_rows = known_gaps()
@@ -838,6 +844,9 @@ def graded_scores() -> str:
     return ", then ".join([str(d["grade"]["composite"]) for d in pr.rows(pr.GRADED)] + ([pr.waiting()] if pr.waiting() else []))
 
 
+SUBMITTED = 2            # the graded run that was handed in with "Submit as final" on 26 Dec 2026; run 3 was played after it and not handed in
+
+
 def graded_runs() -> str:
     """One line for each graded run, from its record; which runs were played by the code that stands here is looked up, not typed."""
     import practice_runs as pr
@@ -846,7 +855,7 @@ def graded_runs() -> str:
     for d in pr.rows(pr.GRADED):
         which = "the version in this repository" if d["code"] == here else "an earlier version"
         same = next((x["run"] for x in pr.rows(pr.GRADED) if x["run"] < d["run"] and x["code"] == d["code"]), None)
-        out.append(f"- **Run {d['run']}: {d['grade']['composite']} of 100**, played by {which} (`{d['code']}`)" + (f", the same code as run {same}" if same else "") + ".")
+        out.append(f"- **Run {d['run']}: {d['grade']['composite']} of 100**, played by {which} (`{d['code']}`)" + (f", the same code as run {same}" if same else "") + (". **This is the submitted run.**" if d["run"] == SUBMITTED else "") + ("" if d["run"] == SUBMITTED else "."))
     if pr.waiting():
         out.append(f"- **Run 3: {pr.waiting()}**, played by the version in this repository, the same code as run 2.")
     return "\n".join(out)

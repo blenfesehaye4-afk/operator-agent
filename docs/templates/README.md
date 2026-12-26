@@ -11,11 +11,11 @@ Factory contract v1 front door. No real person, address or payment is involved. 
 agents stand behind `operator_endpoint/`: there the products, prices and rules come from that world's brief, so they may sell
 something else than a harness.
 
-**The graded runs in Sim Hours, all of them, in their order.** This repository holds the version that played graded run 2, and run 3 after it.
+**The graded runs in Sim Hours, all of them, in their order.** **Run 2 is the run we submitted.** This repository holds the version that played it; run 3 was played after it with the same code.
 
 {{graded_runs}}
 
-Run 3 is our final attempt. Runs 2 and 3 used the same code.
+Run 2 is the submitted run ("Submit as final"). Run 3 was our last attempt: the same code, played after run 2, and also 99. It was not submitted.
 
 **So the 99 does not show how the agent would do on a new market.** All three runs were on the same market, and we repaired the agent between
 runs 1 and 2, for the cases it had lost there. Run 3 only shows that the result repeats; in it one customer's second letter got no answer, which the
@@ -46,7 +46,8 @@ grade does not count (G292). The only score on a market it had not seen is the 5
 ```
 
 The real-model week uses Claude through the Claude Code CLI on the owner's subscription
-(`python -m sim.week --run-id sw-claude-1 --model claude`); our own 28-day sales week has **not** been run with it. What real
+(`python -m sim.week --run-id sw-claude-1 --model claude`); of our own 28-day sales week it has played only the first 7 days,
+twice (`traces/split-claude-several-s1/`, `traces/split-claude-one-s1/`). What else real
 Claude has played are the practice markets in `records/practice-weeks/`, through the endpoint.
 
 ## Final rubric row -> evidence
